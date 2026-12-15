@@ -120,7 +120,7 @@ Estimation après arrêt = 2478 + 155,2 = 2633,2 Mo (2,57 Gio). Plafond privé =
 
 Règle appliquée : 2 × 1,2 Gio + 1 Gio de marge = 3,4 Gio (3482 Mo). Les deux estimations physiques (2,43 et 2,57 Gio) sont en dessous. Les deux plafonds privés (3,08 et 3,24 Gio) sont aussi en dessous. Écart du relevé B : 848 Mo sous l'estimation physique, 168 Mo encore sous le plafond privé.
 
-Les plus gros working sets vus en même temps, hors 24128 : Chrome 548 Mo et 539 Mo, Explorer 413 Mo, Cursor 361 Mo, puis d'autres processus Chrome entre 200 et 410 Mo. Ils n'ont pas été fermés.
+Les plus gros working sets vus en même temps, hors 24128 : Chrome 548 Mo et 539 Mo, Explorer 413 Mo, éditeur 361 Mo, puis d'autres processus Chrome entre 200 et 410 Mo. Ils n'ont pas été fermés.
 
 Conséquence : 24128 n'a pas été arrêté. Deux workers n'ont pas été démarrés. Pas de passage à 3 ou 4.
 

@@ -36,8 +36,10 @@ agent-tools/
 # --- DICOM and derived volumes (keep empty-folder markers only) ---
 data/raw/**
 !data/raw/.gitkeep
+!data/raw/catalogue_series.csv
 data/processed/**
 !data/processed/.gitkeep
+!data/processed/*.meta.json
 data/tmp_zip/**
 !data/tmp_zip/.gitkeep
 
@@ -69,9 +71,8 @@ data/tmp_zip/**
 *.tgz
 *.rar
 
-# --- Rendered slices and other image outputs ---
-# These are pixel data (QC slices, error maps, sinograms), not code.
-outputs/**/*.png
+# Scientific PNG figures are published (QC, dose comparison, resolution).
+# Other rendered image formats stay on disk.
 outputs/**/*.jpg
 outputs/**/*.jpeg
 outputs/**/*.tif

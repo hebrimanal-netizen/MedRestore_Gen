@@ -82,7 +82,7 @@ Aucun processus de génération n'a aujourd'hui ces variables. Le `python -c` de
 À laisser où elles sont :
 
 - Le binaire `python.exe`, `python311.dll`, les DLL du runtime et `site-packages` sous `C:\Users\info\AppData\Local\Programs\Python\Python311\`.
-- Le lanceur de Cursor et les journaux de cette session, sous le profil utilisateur sur C:.
+- Le lanceur de terminal et les journaux de cette session, sous le profil utilisateur sur C:.
 - Le fichier d'échange de Windows sur C:. Il n'a pas été ouvert ni mesuré ici.
 - TEMP du compte et TEMP machine, tant que Windows et les autres programmes s'en servent.
 

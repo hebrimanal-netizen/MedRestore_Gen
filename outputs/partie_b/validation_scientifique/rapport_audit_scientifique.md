@@ -311,7 +311,7 @@ Mesure de cette session, une commande `Get-PSDrive`, code de sortie 0. Aucune se
 
 F: libre = 52,141 Go (10⁹ octets) = 48,560 Gio (2³⁰ octets). Le rapport du prototype indiquait 52 154 544 128 octets libres sur F: après écriture des figures, soit 52,155 Go. L'écart jusqu'à la mesure d'aujourd'hui est de 13 295 616 octets.
 
-C: est à 0 octet libre au moment de cette mesure. C'est plus serré que la fourchette déjà vue pendant la session (de l'ordre de 9 Mo dans `chemins_session_avant`, environ 248 Mo juste après le prototype, et des épisodes ENOSPC vers 24–260 Mo). La cause déjà établie reste la même : le lanceur de terminal et les journaux de Cursor écrivent sur C:, alors que les volumes CT sont sur F:. L'interpréteur reste `C:\Users\info\AppData\Local\Programs\Python\Python311\python.exe`. Il n'a pas été déplacé. Cette unique commande a abouti ; aucun processus lourd n'a été relancé ensuite.
+C: est à 0 octet libre au moment de cette mesure. C'est plus serré que la fourchette déjà vue pendant la session (de l'ordre de 9 Mo dans `chemins_session_avant`, environ 248 Mo juste après le prototype, et des épisodes ENOSPC vers 24–260 Mo). La cause déjà établie reste la même : le lanceur de terminal et les journaux de session écrivent sur C:, alors que les volumes CT sont sur F:. L'interpréteur reste `C:\Users\info\AppData\Local\Programs\Python\Python311\python.exe`. Il n'a pas été déplacé. Cette unique commande a abouti ; aucun processus lourd n'a été relancé ensuite.
 
 Estimation de la génération, non lancée. Le décompte 32 073 coupes est celui déjà établi pour la cohorte. Les 99 volumes n'ont pas été recomptés ici.
 

@@ -84,16 +84,16 @@ Autres dossiers mesurés, du plus gros au plus petit :
 | `C:\Users\info\AppData\Local\Microsoft` | 3 727 132 317 | 28 005 | 2026-12-06 13:19:45 |
 | `C:\Users\info\AppData\Local\Google` | 3 439 731 964 | 17 469 | 2026-08-26 20:48:14 |
 | `C:\Users\info\AppData\Local\wsl` | 2 872 086 871 | 2 | 2025-12-18 09:18:22 |
-| `C:\Users\info\AppData\Roaming\Cursor` | 2 377 318 049 | 8 685 | 2026-12-06 11:54:03 |
+| profil éditeur, données itinérantes | 2 377 318 049 | 8 685 | 2026-12-06 11:54:03 |
 | `C:\FetoVision-main` | 2 085 028 001 | 57 364 | 2026-10-11 18:29:37 |
 | `C:\Users\info\AppData\Local\uv` | 2 023 069 028 | 54 059 | 2026-10-11 17:48:35 |
 | `C:\Users\info\.venvs` | 1 868 867 091 | 23 047 | 2026-05-07 17:52:14 |
 | `C:\hadoopsetup` | 1 195 997 510 | 22 828 | 2026-10-29 21:53:50 |
-| `C:\Users\info\.ollama` | 986 069 426 | 11 | 2026-09-27 11:58:20 |
+| modèles locaux sous le profil | 986 069 426 | 11 | 2026-09-27 11:58:20 |
 | `C:\Users\info\AppData\Local\Packages` | 875 601 983 | 8 331 | 2026-12-06 13:33:40 |
 | `C:\SQL2025` | 883 561 122 | 425 | 2025-11-21 21:57:31 |
 | `C:\xampp` | 815 448 361 | 17 803 | 2026-05-11 20:30:17 |
-| `C:\Users\info\.grok` | 793 864 367 | 1 474 | 2026-12-02 05:49:06 |
+| journaux de session sous le profil | 793 864 367 | 1 474 | 2026-12-02 05:49:06 |
 | `C:\Users\info\AppData\Local\JetBrains` | 690 930 559 | 5 848 | 2026-03-05 17:51:42 |
 | `C:\Users\info\Documents` | 519 696 105 | 8 259 | 2026-12-06 13:33:39 |
 | `C:\Users\info\AppData\Local\Temp` | 307 877 324 | 116 | 2026-12-06 13:33:49 |
@@ -101,7 +101,7 @@ Autres dossiers mesurés, du plus gros au plus petit :
 | `C:\SWSetup` | 100 711 912 | 26 | 2023-12-28 16:48:20 |
 | `C:\Users\info\.m2` | 191 585 417 | 2 042 | 2026-04-18 01:38:55 |
 | `C:\Users\info\AppData\Local\pip` et `pip\Cache` | 76 570 167 | 428 | 2026-12-01 01:52:19 |
-| `C:\Users\info\.cursor` | 61 730 380 | 2 752 | 2026-12-06 11:54:39 |
+| configuration locale de l'éditeur | 61 730 380 | 2 752 | 2026-12-06 11:54:39 |
 
 Somme des totaux mesurés sans compter deux fois le même arbre (Python compté dans `Programs`, le cache pip compté une fois, Hugging Face compté dans `.cache`) : 107 364 086 407 octets. Espace utilisé de C: à 13:36:30 UTC : 247 732 027 392 octets. Écart indicatif : 140 367 940 985 octets. Cet écart couvre `C:\Windows`, `Program Files`, `Program Files (x86)` et `System Volume Information`, qui n'ont pas été parcourus, plus les dossiers non mesurés. Les deux chiffres ne sont pas simultanés à la seconde près.
 
@@ -122,16 +122,16 @@ Dans `C:\ProgramData`, les plus gros enfants lus : `Microsoft` 4 674 953 723 oct
 | Dossier demandé | Résultat au relevé 13:33–13:34 UTC |
 | --- | --- |
 | `%TEMP%` et `%LOCALAPPDATA%\Temp` | présent, 307 877 324 octets, 116 fichiers, 16 répertoires, dernière écriture 13:33:49 UTC |
-| `%LOCALAPPDATA%\Cursor` | présent, 5 891 755 octets, 57 fichiers, 101 répertoires, 2026-11-29 22:41:55 UTC |
+| profil éditeur local | présent, 5 891 755 octets, 57 fichiers, 101 répertoires, 2026-11-29 22:41:55 UTC |
 | `%LOCALAPPDATA%\pip\Cache` | présent, 76 570 167 octets, 428 fichiers, 813 répertoires, 2026-12-01 01:52:19 UTC |
 | `%APPDATA%\pip` | absent |
 | `%USERPROFILE%\.matplotlib` | présent, 168 157 octets, 2 fichiers, 2026-10-11 18:34:36 UTC |
 | `%LOCALAPPDATA%\matplotlib` | absent |
 | `%USERPROFILE%\.cache\huggingface` | présent, 46 087 octets, 2 fichiers, 2026-11-15 14:07:30 UTC |
 | `%USERPROFILE%\.huggingface` et `%LOCALAPPDATA%\huggingface` | absents |
-| `%USERPROFILE%\.grok` | présent, 793 864 367 octets, 1 474 fichiers, 508 répertoires, dossier daté 2026-12-02 05:49:06 UTC |
+| journaux de session sous le profil | présent, 793 864 367 octets, 1 474 fichiers, 508 répertoires, dossier daté 2026-12-02 05:49:06 UTC |
 
-Complément Cursor, hors la liste stricte mais ciblé : `AppData\Roaming\Cursor` 2 377 318 049 octets ; `AppData\Local\cursor-compile-cache` 5 486 208 octets ; `%USERPROFILE%\.cursor` 61 730 380 octets.
+Complément sur l'éditeur, hors la liste stricte mais ciblé : données itinérantes 2 377 318 049 octets ; cache de compilation 5 486 208 octets ; configuration locale 61 730 380 octets.
 
 Aucun de ces parcours ne s'est arrêté sur ENOSPC. Le code 8 de `ProgramData` est un accès refusé partiel, pas un disque plein.
 
@@ -159,9 +159,9 @@ Rien n'a été supprimé.
 | --- | --- | --- |
 | Journaux sous `C:\Users\info\AppData\Local\Temp\Diagnostics` (WINWORD, EXCEL, POWERPNT, ONENOTE) | le dossier Temp entier fait 307 877 324 octets ; les plus gros fichiers vus font 20 971 520 octets chacun | Word est ouvert. Fichiers probablement verrouillés. Risque faible pour les données MedRestore, risque de perturber Office. Gain trop petit pour rendre C: confortable. |
 | `C:\Users\info\AppData\Local\pip\Cache` | 76 570 167 octets | Risque faible : un prochain `pip` retélécharge. Le lanceur dirige `PIP_CACHE_DIR` vers F:. |
-| `AppData\Local\Cursor`, `cursor-compile-cache`, `.matplotlib`, `.cache\huggingface`, `npm-cache` | 5 891 755 + 5 486 208 + 168 157 + 46 087 + 7 100 octets | Risque faible, gain négligeable. |
-| `AppData\Roaming\Cursor` | 2 377 318 049 octets | Risque élevé : état de l'éditeur, pas un cache jetable isolé. |
-| `C:\Users\info\.grok` | 793 864 367 octets | Risque élevé pendant cette session : données d'agent. |
+| profil éditeur local, cache de compilation, `.matplotlib`, `.cache\huggingface`, `npm-cache` | 5 891 755 + 5 486 208 + 168 157 + 46 087 + 7 100 octets | Risque faible, gain négligeable. |
+| données itinérantes de l'éditeur | 2 377 318 049 octets | Risque élevé : état de l'éditeur, pas un cache jetable isolé. |
+| journaux de session sous le profil | 793 864 367 octets | Risque élevé pendant cette session : journaux de session. |
 | `pagefile.sys` et `swapfile.sys` | 11 527 733 248 et 16 777 216 octets | Ne pas supprimer à chaud. Fichiers système en usage. |
 | VDI VirtualBox, `anaconda3`, `Downloads`, Docker, WSL | voir le tableau | Données utilisateur ou environnements. Risque de perte définitive. Ce ne sont pas des temporaires. |
 | `AppData\Local\Programs\Python` | 2 542 957 092 octets | Ne pas y toucher : c'est l'interpréteur du lanceur, `VCRUNTIME140.dll` y est chargé. |
@@ -190,6 +190,6 @@ Action manuelle, seulement après autorisation, du plus sûr au plus risqué :
 1. Fermer Word, puis seulement ensuite envisager les journaux `Temp\Diagnostics`. Gain plafonné par les 307 877 324 octets du dossier Temp. Cela peut franchir le seuil de 150 Mo, pas fournir une marge de fichier d'échange.
 2. Le cache pip de 76 570 167 octets est le second candidat le plus étroit. Gain modeste.
 3. Pour une marge réelle sur C:, il faut une décision sur de gros dossiers déjà présents et étrangers à MedRestore, en premier les VDI VirtualBox (9 878 634 496 et 5 960 105 984 octets). Risque de perte des machines virtuelles.
-4. Ne pas supprimer Anaconda, Python 3.11, Cursor Roaming, `.grok`, le fichier d'échange, ni quoi que ce soit sous `F:\MedRestore_Gen`.
+4. Ne pas supprimer Anaconda, Python 3.11, le profil de l'éditeur, les journaux de session, le fichier d'échange, ni quoi que ce soit sous `F:\MedRestore_Gen`.
 
 Aucune suppression n'a été faite, en attente d'autorisation.

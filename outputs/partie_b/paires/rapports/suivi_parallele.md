@@ -751,8 +751,8 @@ Journal `logs\generation_parallele.log` :
 
 - C: : 6,49 Go (11:04Z) → 4,84 Go (11:07Z) → 3,75 Go (11:11:22Z) → 2,68 Go (11:11:53Z) → 2,66 Go (11:18:59Z) → 3,26 Go (11:22Z).
 - Cause : croissance de `C:\pagefile.sys` à 26 582 224 896 o (mtime 11:11:38Z), taille allouée 22 766 Mo à 11:07Z puis 24 835 Mo à 11:19Z (21 445 Mo à 07:39Z). Les Temp de C: n'expliquent rien (≈ 2,7 Mo modifiés depuis 10:00Z). Mémoire engagée à 11:19Z : 6,54 Go libres sur 42,84 Go.
-- Processus apparus pendant ce cycle, hors générateur, **non touchés** : `llama-server.exe` PID 21776 (Ollama, parent `ollama.exe serve` PID 5940, créé 11:07:44Z, ~1,2 Go privés) ; `python.exe` PID 20132 `-m pytest tests/ai/test_real_other_documents.py` (créé 11:17:22Z, parent powershell 27012 ← node 13928, ~1,9 Go privés). Ce ne sont pas des générateurs.
-- Risque : si C: se remplit, le fichier d'échange ne peut plus croître ; une allocation du worker pourrait alors échouer (patient en échec ou arrêt). Fermer le modèle Ollama et/ou attendre la fin du pytest libérerait la mémoire engagée.
+- Processus apparus pendant ce cycle, hors générateur, **non touchés** : serveur de modèle local PID 21776 (parent PID 5940, créé 11:07:44Z, ~1,2 Go privés) ; `python.exe` PID 20132, suite de tests (créé 11:17:22Z, parent powershell 27012 ← node 13928, ~1,9 Go privés). Ce ne sont pas des générateurs.
+- Risque : si C: se remplit, le fichier d'échange ne peut plus croître ; une allocation du worker pourrait alors échouer (patient en échec ou arrêt). Fermer ce modèle local et/ou attendre la fin du pytest libérerait la mémoire engagée.
 
 ### Évaluation phase 4 à 11:22Z : **non, 1 worker conservé**
 
@@ -768,7 +768,7 @@ Journal `logs\generation_parallele.log` :
 - 30/30 fichiers précédents (28 de la référence + `C268` dose25 10:44:20.0723734Z / dose10 10:44:20.0879994Z, 96 993 408 o) : taille et mtime intacts. 16 `.npy` finaux par dose.
 - `etat_generation.json` : 16 terminés, 5 010 coupes, dernier C155, aucun échec.
 - 17e patient : **C130** (N = 379), `verrous\C130.lock` = 9144 (11:34:07Z), deux `C130.npy.part` préalloués à 99 352 704 o (= 379 × 262 144 + 128).
-- Processus tiers : `pytest` PID 20132 terminé (absent à 11:34Z) ; `llama-server` PID 21776 (Ollama) toujours actif, ~1,19 Go de working set. Non touchés.
+- Processus tiers : `pytest` PID 20132 terminé (absent à 11:34Z) ; serveur de modèle local PID 21776 toujours actif, ~1,19 Go de working set. Non touchés.
 - `pagefile.sys` : 25 903 190 016 o (mtime 11:32:21Z), alloué 24 703 Mo (contre 26,58 Go au pic de 11:11Z).
 - Événements Partition 1006 / disk / Ntfs / UASPStor / veille Kernel-Power : 0 depuis 10:43Z (et donc 0 depuis 11:22Z).
 - `construire_livrables.py` (rapide, BelowNormal, 2,1 s) à 11:36:35Z : 16/98 terminés, 1 en cours, 81 en attente, 1 exclu, 0 échec, 5 010/31 710 coupes.

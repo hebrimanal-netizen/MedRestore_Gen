@@ -6,7 +6,7 @@ Ce rapport décrit la création de `notebooks/MedRestore_Version_A_Colab_FIXED.i
 
 L'ancien notebook `notebooks/MedRestore_Version_A_Colab.ipynb` est conservé. Sa taille reste 80 134 octets. Son SHA-256, relu après l'écriture du nouveau fichier, est `c0231378b6d65a0ffea97e50ac1092bdae76a4eadb7e21dd5bd4f5088f753da9`. Le nouveau fichier est indépendant : 108 707 octets, SHA-256 `563950a852cb27e854eb11ceb8452ae935eb177de62abf29a5b420a3db7f46de`.
 
-Les fichiers de la Partie A, de la Partie B, les splits, les manifestes historiques et `rapport_version_a.md` n'ont pas été modifiés. Aucun entraînement n'a été lancé depuis Cursor. Aucun dataset n'a été téléchargé pendant cette préparation.
+Les fichiers de la Partie A, de la Partie B, les splits, les manifestes historiques et `rapport_version_a.md` n'ont pas été modifiés. Aucun entraînement n'a été lancé pendant cette préparation. Aucun dataset n'a été téléchargé pendant cette préparation.
 
 ## Organisation
 

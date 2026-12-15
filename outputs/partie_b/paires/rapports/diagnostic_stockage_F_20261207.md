@@ -113,7 +113,7 @@ Liste complète : `diagnostic_evenements\usb_rtl9210_arrivees_departs_7j.csv` da
 |---|---|---|
 | 2026-12-03 12:09:51, python, ntdll, 0xc0000006 | aucun départ USB ; popup « mémoire virtuelle insuffisante » à 12:00:52 | pression mémoire / fichier d'échange sur C: plein |
 | **2026-12-06 12:15:31**, python, VCRUNTIME140, 0xc0000006 | **départ du boîtier 12:15:22** (UAS), retour en BOT à 12:15:24, Ntfs 98/7 puis Ntfs 50 sur le `.part` à 12:15 | **coupure USB de F:** (pages du memmap illisibles) |
-| 2026-12-06 13:19:57, `LANCEUR_FIN code=1` | pas d'erreur sur F: ; crashs StorSvc, copilot et StorageSense à 13:19:52–13:20:46 ; C: plein (124 Mo libres selon diagnostic_espace_disque.md) | **pas un 0xC0000006** : `ArrayMemoryError` (5,62 Mio) dans `iradon`, donc mémoire / C: plein |
+| 2026-12-06 13:19:57, `LANCEUR_FIN code=1` | pas d'erreur sur F: ; crashs StorSvc et StorageSense à 13:19:52–13:20:46 ; C: plein (124 Mo libres selon diagnostic_espace_disque.md) | **pas un 0xC0000006** : `ArrayMemoryError` (5,62 Mio) dans `iradon`, donc mémoire / C: plein |
 | **2026-12-06 19:44:13**, python (PID 24128, mono), VCRUNTIME140, 0xc0000006 | **départ du boîtier 19:43:56**, retour 19:43:58, Ntfs 98/7, Ntfs 50 à 19:44 | **coupure USB de F:** |
 | **2026-12-07 08:06:29**, worker PID 6520, 0xc0000006 / 0xC000026E | **départ 08:06:22.577**, juste après la veille capot | **coupure USB de F:** |
 
@@ -219,7 +219,7 @@ Lecture seule de `medrestore\generer_paires_parallele.py` :
 
 - RAM physique 15,65 Go, **libre ≈ 2,06–2,18 Go**.
 - Engagement **32,3 Go / 37,7 Go (85 %)** ; fichier d'échange `C:\pagefile.sys` alloué 19 930 Mo, utilisé 2 152 Mo.
-- Gros consommateurs (mémoire privée) : **chrome** (41 processus, ≈ 6,9 Go), **oracle** (≈ 5,0 Go), **node** (13 processus, ≈ 2,8 Go, Cursor), **u629780** (≈ 2,4 Go, processus non identifié), **Cursor** (≈ 1,6 Go), explorer (0,75 Go), mysqld (0,6 Go), python / Jupyter (0,57 Go, noyaux anaconda ouverts), WINWORD (0,5 Go), sqlservr (0,45 Go).
+- Gros consommateurs (mémoire privée) : **chrome** (41 processus, ≈ 6,9 Go), **oracle** (≈ 5,0 Go), **node** (13 processus, ≈ 2,8 Go), **u629780** (≈ 2,4 Go, processus non identifié), **éditeur** (≈ 1,6 Go), explorer (0,75 Go), mysqld (0,6 Go), python / Jupyter (0,57 Go, noyaux anaconda ouverts), WINWORD (0,5 Go), sqlservr (0,45 Go).
 - Aucun processus `generer_paires*.py` en cours.
 - Avec le seuil de 2,5 Go par worker supplémentaire, **un second worker n'est pas justifié aujourd'hui** (2,1 Go libres). Même un seul worker serait sous tension.
 

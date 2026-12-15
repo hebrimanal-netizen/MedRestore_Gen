@@ -8,8 +8,8 @@ image, Versions B and C diffuse the residual `r0 = x - y`, and Version C adds a
 Sobel contour penalty.
 
 This repository publishes the code, the configurations, the patient-level
-splits, the method notes, and small metadata reports. It does **not** publish
-DICOM files, NumPy volumes, checkpoints, or rendered slices.
+splits, the method notes, metadata reports, and scientific PNG figures.
+It does **not** publish DICOM files, NumPy volumes, or checkpoints.
 
 No source-code license has been selected. See [License](#license).
 
@@ -239,16 +239,32 @@ Kept on the local disk, excluded by `.gitignore`, not deleted:
 
 | Path | Why |
 |---|---|
-| `data/raw/` | 32 073 DICOM slices, about 16 GB |
-| `data/processed/` | 99 NPY volumes, about 8 GB |
-| `outputs/**/*.npy`, `*.part`, `*.pt`, `*.zip`, `*.png` | Pair volumes, partial writes, checkpoints, transfer archives, rendered CT |
+| `data/raw/` DICOM tree | 32 073 DICOM slices, about 16 GB. `data/raw/catalogue_series.csv` is published. |
+| `data/processed/*.npy` | 99 NPY volumes, about 8 GB. `*.meta.json` manifests are published. |
+| `outputs/**/*.npy`, `*.part`, `*.pt`, `*.zip` | Pair volumes, partial writes, checkpoints, transfer archives |
 | `outputs/cloud_preparation/envoi_*/` | Dataset packs prepared for upload |
 | `temp/` | Local scratch, caches, draft notebooks, about 15 GB |
 | `secrets/` | `kaggle.json` and its readme. The token was not copied into git |
+| `notebooks/Partie_B_Simulation_CT.ipynb` and `notebooks/Partie_B_Simulation_et_Analyse_du_Bruit_CT.ipynb` | Saved outputs embed CT figures. Output-stripped copies are in `notebooks/github_clean/`. The originals stay on disk. |
 
-`data/splits/` (research IDs) and small CSV, JSON, and Markdown reports are
-included when they do not embed pixels. Rendered figures were left out even
-when a PNG was only a few hundred kilobytes: they are images of the scans.
+`data/splits/` uses research IDs. `data/raw/catalogue_series.csv` is the series
+catalogue (research IDs `Cxxx` and `Lxxx`, no names). `data/processed/*.meta.json`
+is the per-volume manifest: shape, HU summary, slice geometry. The `.npy` arrays
+are not included.
+
+Scientific PNG figures are included. They document preprocessing and the
+simulated dose. They are not a DICOM dump and they are not restoration scores
+of a trained model.
+
+| Folder | Contents |
+|---|---|
+| `outputs/figures/` | 99 windowing plates `Cxxx_avant_apres.png`, 99 HU histograms, one cohort plate |
+| `outputs/comparaison_resolution/` | Resolution comparison and error map |
+| `outputs/partie_b/figures/` | Dose comparison and simulation PSNR / SSIM |
+| `outputs/partie_b/figures_analyse_bruit_20261208/` | Noise analysis for C219, slice 172 |
+| `outputs/partie_b/pilote/figures/` | Six-slice pilot |
+| `outputs/partie_b/prototype_C219_slice172/` | One-slice prototype |
+| `outputs/partie_c/version_a/figures/` | Untrained smoke sampler. Not a trained result. |
 
 ## Installation
 
@@ -364,7 +380,7 @@ data/raw, data/processed    Present locally, not in git
 notebooks/                  Sources. Two executed notebooks are replaced by github_clean/
 scripts/cloud/              GPU check, PyTorch install note, Kaggle packaging
 docs/                       Method notes for B and C, GPU note, PFE report sources
-outputs/                    Reports and indexes that are text. Weights and NPY are not in git
+outputs/                    Reports, indexes, and PNG figures. Weights and NPY are not in git
 AUDIT_COMPLET_MEDRESTORE_GEN.md
 ```
 
