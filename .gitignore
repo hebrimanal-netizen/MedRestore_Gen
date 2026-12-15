@@ -95,7 +95,8 @@ outputs/logs/audit_avant_pilote_20261203_061746.txt
 notebooks/Partie_B_Simulation_CT.ipynb
 notebooks/Partie_B_Simulation_et_Analyse_du_Bruit_CT.ipynb
 
-# --- OS ---
+# --- OS and office locks ---
+~$*
 Thumbs.db
 Desktop.ini
 .DS_Store

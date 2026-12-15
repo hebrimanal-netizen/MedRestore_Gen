@@ -16,7 +16,7 @@ Nombre de figures : 51.
 - généré : 27
 - indisponible : 9
 
-Intégration Word : pas encore exécutée.
+Figures intégrées dans le DOCX : 51.
 
 ## Figure 1.1 — Architecture générale de MedRestore Gen
 

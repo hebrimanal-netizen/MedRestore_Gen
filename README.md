@@ -265,7 +265,7 @@ of a trained model.
 | `outputs/partie_b/pilote/figures/` | Six-slice pilot |
 | `outputs/partie_b/prototype_C219_slice172/` | One-slice prototype |
 | `outputs/partie_c/version_a/figures/` | Untrained smoke sampler. Not a trained result. |
-| `docs/rapport_scientifique/final/figures/` | 51 plates listed in `INVENTAIRE_FIGURES.md` (15 December 2026). The Word file named there was not on disk. |
+| `docs/rapport_scientifique/final/` | Illustrated report of 15 December 2026: `MedRestore_Gen_Rapport_Illustre.docx`, `MedRestore_Gen_Rapport_Illustre.pdf`, `INVENTAIRE_FIGURES.md`, and 51 plates. |
 
 ## Installation
 
