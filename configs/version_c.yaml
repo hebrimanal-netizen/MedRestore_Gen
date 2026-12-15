@@ -1,0 +1,51 @@
+# Version C — DDPM résiduel conditionnel avec contrainte de contours.
+# Même formulation résiduelle que Version B.
+# Cible DDPM : epsilon_theta(r_t, y, t). Reconstruction : x_hat = y + r_hat_0.
+# Perte : L = L_diff + lambda_contours * L_contour_Sobel.
+# Même calendrier que Version B : T = 1000, linéaire, beta 1e-4 à 0,02.
+# Patches 128 x 128. L'entraînement n'est pas lancé par ce fichier seul.
+# lambda_contours = 0.01, choisi sur validation seulement, réseau non entraîné,
+# graine 42, t/epsilon figés. Critère écrit avant les mesures :
+# outputs/cloud/version_c/calibration_lambda/critere_avant_mesures.md
+# Justification : outputs/cloud/version_c/calibration_lambda/justification.md
+# bf16_materiel_seulement : sur T4, auto ne doit pas activer un BF16 émulé.
+
+graine: 42
+appareil: auto
+taille_image: 128
+taille_source: 256
+batch: 4
+workers: 0
+pin_memory: true
+canaux_base: 32
+multiplicateurs: [1, 2, 4, 4]
+blocs_residuels: 2
+attention_au_goulot: true
+dimension_temps: 128
+pas_diffusion: 1000
+calendrier: lineaire
+beta_debut: 0.0001
+beta_fin: 0.02
+espace: image
+clip_r0: true
+borne_r0: 1.0
+optimiseur: adamw
+taux_apprentissage: 0.0001
+weight_decay: 0.01
+epoques: 20
+patience: 8
+clip_gradient: 1.0
+precision_mixte: true
+precision_mode: auto
+pas_journal: 20
+reserve_gio: 8
+intervalle_sauvegarde_secondes: 3600
+pas_ddim_figures: 50
+dossier_sortie: outputs/cloud/version_c
+formulation: version_c_epsilon_residuel_contours
+cible_ddpm: epsilon
+cible_residuelle: r0 = x - y
+reconstruction: x_hat = y + r_hat_0
+lambda_contours: 0.01
+methode_contours: sobel
+bf16_materiel_seulement: true

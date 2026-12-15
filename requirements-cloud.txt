@@ -1,0 +1,13 @@
+# Dépendances Python du poste distant, sans PyTorch.
+# La roue PyTorch CUDA s'installe à part, avec l'index documenté
+# dans docs/CLOUD_GPU_SETUP.md. Ne pas ajouter torch ici :
+# un pip install torch nu prend la variante publiée sur PyPI,
+# qui n'est pas forcément celle adaptée au GPU loué.
+
+numpy>=1.26
+PyYAML>=6
+scikit-image>=0.22
+scipy>=1.11
+matplotlib>=3.8
+tqdm>=4.66
+pillow>=10

@@ -1,0 +1,13 @@
+{
+  "patient_id": "C130",
+  "termine": true,
+  "generation_complete_cohorte": false,
+  "n_coupes": 379,
+  "split": "train",
+  "schema": "lignes_index",
+  "fichiers": {
+    "dose25": "F:\\MedRestore_Gen\\outputs\\partie_b\\paires\\y\\dose25\\C130.npy",
+    "dose10": "F:\\MedRestore_Gen\\outputs\\partie_b\\paires\\y\\dose10\\C130.npy"
+  },
+  "utc": "2026-12-07T19:57:14.191950+00:00"
+}

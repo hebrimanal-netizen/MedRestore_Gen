@@ -1,0 +1,732 @@
+2026-12-01T23:12:09+00:00  Démarrage. F: 58360201216 octets libres (54.352 Gio). C: 399228928 octets libres. Réserve 10737418240 octets.
+2026-12-01T23:12:27+00:00  Catalogue LDCT : 698 séries, 99 thorax pleine dose.
+2026-12-01T23:12:30+00:00  Contrôle LIDC sans téléchargement : LIDC-IDRI-0001 ImageCount=133 telecharge=False
+2026-12-01T23:12:30+00:00  partition existante conservée, graine 42, effectifs {'train': 69, 'validation': 15, 'test': 15}
+2026-12-01T23:12:30+00:00  Erreur fatale :
+Traceback (most recent call last):
+  File "F:\MedRestore_Gen\medrestore\donnees_partition.py", line 1608, in executer_pipeline
+    boucler_series(series, description_attendue, prefixe_attendu, etat, journal)  # Une série à la fois.
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\MedRestore_Gen\medrestore\donnees_partition.py", line 1756, in boucler_series
+    if etat["horodatage_premier_pixel"] is None:  # Premier patient dont on ouvre les pixels ou le ZIP.
+       ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'horodatage_premier_pixel'
+
+2026-12-01T23:12:45+00:00  Rapport écrit : F:\MedRestore_Gen\outputs\rapports\rapport_verification.json
+2026-12-01T23:12:45+00:00  Coupes enregistrées 0, tests échoués 2
+2026-12-01T23:13:05+00:00  Démarrage. F: 58359955456 octets libres (54.352 Gio). C: 382705664 octets libres. Réserve 10737418240 octets.
+2026-12-01T23:13:15+00:00  Catalogue LDCT : 698 séries, 99 thorax pleine dose.
+2026-12-01T23:13:18+00:00  Contrôle LIDC sans téléchargement : LIDC-IDRI-0001 ImageCount=133 telecharge=False
+2026-12-01T23:13:18+00:00  partition existante conservée, graine 42, effectifs {'train': 69, 'validation': 15, 'test': 15}
+2026-12-01T23:13:18+00:00  Patient C001 (validation), 314 coupes annoncées, série 1.2.840.113713.4.100.1.2.719060684113555115309634524032775
+2026-12-01T23:13:19+00:00    314 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:13:33+00:00    volume [314, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:13:33+00:00  Patient C002 (train), 280 coupes annoncées, série 1.2.840.113713.4.100.1.2.313767519612442010219922297622038
+2026-12-01T23:13:34+00:00    280 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:13:46+00:00    volume [280, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:13:46+00:00  Patient C004 (train), 361 coupes annoncées, série 1.2.840.113713.4.100.1.2.387637025611714728906566427473627
+2026-12-01T23:13:48+00:00    361 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:14:03+00:00    volume [361, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:14:03+00:00  Patient C009 (test), 281 coupes annoncées, série 1.2.840.113713.4.100.1.2.316946223112946138824621070652856
+2026-12-01T23:14:04+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:14:07+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:14:14+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:14:23+00:00    échec C009 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.316946223112946138824621070652856
+2026-12-01T23:14:23+00:00  Patient C012 (test), 351 coupes annoncées, série 1.2.840.113713.4.100.1.2.209025642610450817922674359193580
+2026-12-01T23:14:25+00:00    351 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:14:40+00:00    volume [351, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:14:40+00:00  Patient C016 (train), 319 coupes annoncées, série 1.2.840.113713.4.100.1.2.207579364412972853520932542751981
+2026-12-01T23:14:42+00:00    319 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:14:56+00:00    volume [319, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:14:56+00:00  Patient C019 (train), 257 coupes annoncées, série 1.2.840.113713.4.100.1.2.739921031148706242333597318058430
+2026-12-01T23:14:58+00:00    257 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:15:10+00:00    volume [257, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:15:10+00:00  Patient C021 (train), 378 coupes annoncées, série 1.2.840.113713.4.100.1.2.149008847111441589325785468462518
+2026-12-01T23:15:12+00:00    378 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:15:27+00:00    volume [378, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:15:27+00:00  Patient C023 (train), 283 coupes annoncées, série 1.2.840.113713.4.100.1.2.273263567312677996132381541690641
+2026-12-01T23:15:29+00:00    283 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:15:41+00:00    volume [283, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:15:41+00:00  Patient C027 (train), 298 coupes annoncées, série 1.2.840.113713.4.100.1.2.257266627111133439114157152103450
+2026-12-01T23:15:43+00:00    298 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:15:57+00:00    volume [298, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:15:57+00:00  Patient C030 (train), 303 coupes annoncées, série 1.2.840.113713.4.100.1.2.258662068711022721136295479642665
+2026-12-01T23:15:58+00:00    303 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:16:11+00:00    volume [303, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:16:11+00:00  Patient C031 (test), 301 coupes annoncées, série 1.2.840.113713.4.100.1.2.187772685111246166113111157415527
+2026-12-01T23:16:12+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:16:15+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:16:22+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:16:31+00:00    échec C031 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.187772685111246166113111157415527
+2026-12-01T23:16:31+00:00  Patient C037 (train), 309 coupes annoncées, série 1.2.840.113713.4.100.1.2.846547103125283460111543827035667
+2026-12-01T23:16:33+00:00    309 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:16:45+00:00    volume [309, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:16:45+00:00  Patient C042 (test), 284 coupes annoncées, série 1.2.840.113713.4.100.1.2.102231245012172091608068171903880
+2026-12-01T23:16:46+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:16:49+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:16:56+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:17:05+00:00    échec C042 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.102231245012172091608068171903880
+2026-12-01T23:17:05+00:00  Patient C049 (test), 304 coupes annoncées, série 1.2.840.113713.4.100.1.2.329802272211375346910918194201214
+2026-12-01T23:17:06+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:17:09+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:17:16+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:17:25+00:00    échec C049 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.329802272211375346910918194201214
+2026-12-01T23:17:25+00:00  Patient C050 (train), 394 coupes annoncées, série 1.2.840.113713.4.100.1.2.398710534012550405217812294984094
+2026-12-01T23:17:27+00:00    394 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:17:46+00:00    volume [394, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:17:46+00:00  Patient C052 (train), 342 coupes annoncées, série 1.2.840.113713.4.100.1.2.232787806510266700534236637653576
+2026-12-01T23:17:47+00:00    342 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:18:03+00:00    volume [342, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:18:03+00:00  Patient C067 (test), 365 coupes annoncées, série 1.2.840.113713.4.100.1.2.384834650812486783201584733463211
+2026-12-01T23:18:04+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:18:08+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:18:14+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:18:23+00:00    échec C067 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.384834650812486783201584733463211
+2026-12-01T23:18:23+00:00  Patient C070 (train), 313 coupes annoncées, série 1.2.840.113713.4.100.1.2.145578294413072072341956376753102
+2026-12-01T23:18:25+00:00    313 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:18:39+00:00    volume [313, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:18:39+00:00  Patient C072 (train), 329 coupes annoncées, série 1.2.840.113713.4.100.1.2.291645947012841557435962551591665
+2026-12-01T23:18:41+00:00    329 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:18:56+00:00    volume [329, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:18:56+00:00  Patient C074 (train), 278 coupes annoncées, série 1.2.840.113713.4.100.1.2.372687643115073970094127169016616
+2026-12-01T23:18:57+00:00    278 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:19:09+00:00    volume [278, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:19:09+00:00  Patient C077 (train), 386 coupes annoncées, série 1.2.840.113713.4.100.1.2.176586985013246272417163250480792
+2026-12-01T23:19:11+00:00    386 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:19:29+00:00    volume [386, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:19:29+00:00  Patient C078 (train), 309 coupes annoncées, série 1.2.840.113713.4.100.1.2.245323006311577624324595603322226
+2026-12-01T23:19:31+00:00    309 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:19:48+00:00    volume [309, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:19:48+00:00  Patient C081 (train), 356 coupes annoncées, série 1.2.840.113713.4.100.1.2.329801375913025849009284166500924
+2026-12-01T23:19:50+00:00    356 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:20:07+00:00    volume [356, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:20:07+00:00  Patient C092 (train), 296 coupes annoncées, série 1.2.840.113713.4.100.1.2.235167672013352608114397927682546
+2026-12-01T23:20:08+00:00    296 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:20:21+00:00    volume [296, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:20:21+00:00  Patient C095 (validation), 322 coupes annoncées, série 1.2.840.113713.4.100.1.2.255599314712439552039996309944048
+2026-12-01T23:20:22+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:20:25+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:20:32+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:20:41+00:00    échec C095 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.255599314712439552039996309944048
+2026-12-01T23:20:41+00:00  Patient C098 (train), 299 coupes annoncées, série 1.2.840.113713.4.100.1.2.387356844512134604137219094022023
+2026-12-01T23:20:42+00:00    299 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:20:54+00:00    volume [299, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:20:54+00:00  Patient C099 (validation), 332 coupes annoncées, série 1.2.840.113713.4.100.1.2.147348386611240432106134934163270
+2026-12-01T23:20:55+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:20:59+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:21:05+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:21:14+00:00    échec C099 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.147348386611240432106134934163270
+2026-12-01T23:21:14+00:00  Patient C100 (test), 284 coupes annoncées, série 1.2.840.113713.4.100.1.2.389537411113789572829993458100507
+2026-12-01T23:21:15+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:21:19+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:21:25+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:21:34+00:00    échec C100 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.389537411113789572829993458100507
+2026-12-01T23:21:34+00:00  Patient C102 (validation), 299 coupes annoncées, série 1.2.840.113713.4.100.1.2.400368885912156405624347045442292
+2026-12-01T23:21:35+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:21:39+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:21:46+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:21:55+00:00    échec C102 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.400368885912156405624347045442292
+2026-12-01T23:21:55+00:00  Patient C107 (train), 391 coupes annoncées, série 1.2.840.113713.4.100.1.2.200902210013285639440059153150880
+2026-12-01T23:21:57+00:00    391 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:22:12+00:00    volume [391, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:22:12+00:00  Patient C111 (test), 305 coupes annoncées, série 1.2.840.113713.4.100.1.2.113396186111027793636927093062126
+2026-12-01T23:22:12+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:22:16+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:22:23+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:22:32+00:00    échec C111 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.113396186111027793636927093062126
+2026-12-01T23:22:32+00:00  Patient C113 (train), 288 coupes annoncées, série 1.2.840.113713.4.100.1.2.270444597713191530731275334822704
+2026-12-01T23:22:33+00:00    288 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:22:45+00:00    volume [288, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:22:45+00:00  Patient C115 (train), 287 coupes annoncées, série 1.2.840.113713.4.100.1.2.235607282513978999415315608941443
+2026-12-01T23:22:46+00:00    287 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:22:58+00:00    volume [287, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:22:58+00:00  Patient C120 (train), 347 coupes annoncées, série 1.2.840.113713.4.100.1.2.271665081312473733501898597623396
+2026-12-01T23:23:00+00:00    347 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:23:14+00:00    volume [347, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:23:14+00:00  Patient C121 (test), 392 coupes annoncées, série 1.2.840.113713.4.100.1.2.242689427112434372742656526692811
+2026-12-01T23:23:15+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:23:19+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:23:25+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:23:34+00:00    échec C121 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.242689427112434372742656526692811
+2026-12-01T23:23:34+00:00  Patient C124 (train), 383 coupes annoncées, série 1.2.840.113713.4.100.1.2.105436135911293108519239896713941
+2026-12-01T23:23:36+00:00    383 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:23:53+00:00    volume [383, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:23:53+00:00  Patient C125 (train), 338 coupes annoncées, série 1.2.840.113713.4.100.1.2.235866214110562337003665660463352
+2026-12-01T23:23:55+00:00    338 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:24:11+00:00    volume [338, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:24:11+00:00  Patient C126 (train), 309 coupes annoncées, série 1.2.840.113713.4.100.1.2.401720868913971533839814544661951
+2026-12-01T23:24:12+00:00    309 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:24:27+00:00    volume [309, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:24:27+00:00  Patient C128 (train), 345 coupes annoncées, série 1.2.840.113713.4.100.1.2.268957077311876203115653958830214
+2026-12-01T23:24:29+00:00    345 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:24:45+00:00    volume [345, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:24:45+00:00  Patient C129 (train), 309 coupes annoncées, série 1.2.840.113713.4.100.1.2.348451931413135076420695231121564
+2026-12-01T23:24:47+00:00    309 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:24:59+00:00    volume [309, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:24:59+00:00  Patient C130 (train), 379 coupes annoncées, série 1.2.840.113713.4.100.1.2.221186158511789440634602014030091
+2026-12-01T23:25:01+00:00    379 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:25:19+00:00    volume [379, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:25:19+00:00  Patient C135 (train), 355 coupes annoncées, série 1.2.840.113713.4.100.1.2.323731316211472438311521043553667
+2026-12-01T23:25:21+00:00    355 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:25:36+00:00    volume [355, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:25:36+00:00  Patient C137 (train), 308 coupes annoncées, série 1.2.840.113713.4.100.1.2.349139919125394140217433255301784
+2026-12-01T23:25:38+00:00    308 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:25:51+00:00    volume [308, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:25:51+00:00  Patient C140 (train), 262 coupes annoncées, série 1.2.840.113713.4.100.1.2.361453309910864992503378415522123
+2026-12-01T23:25:53+00:00    262 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:26:05+00:00    volume [262, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:26:05+00:00  Patient C141 (train), 294 coupes annoncées, série 1.2.840.113713.4.100.1.2.888905722106733761166355852914218
+2026-12-01T23:26:06+00:00    294 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:26:20+00:00    volume [294, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:26:20+00:00  Patient C145 (train), 316 coupes annoncées, série 1.2.840.113713.4.100.1.2.332029262210606042701376029452792
+2026-12-01T23:26:22+00:00    316 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:26:37+00:00    volume [316, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:26:37+00:00  Patient C150 (train), 331 coupes annoncées, série 1.2.840.113713.4.100.1.2.928558021245508972751329195206505
+2026-12-01T23:26:39+00:00    331 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:26:54+00:00    volume [331, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:26:54+00:00  Patient C151 (train), 297 coupes annoncées, série 1.2.840.113713.4.100.1.2.132983281411746817430108757832565
+2026-12-01T23:26:56+00:00    297 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:27:11+00:00    volume [297, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:27:11+00:00  Patient C155 (train), 274 coupes annoncées, série 1.2.840.113713.4.100.1.2.271391191011123972429578600193805
+2026-12-01T23:27:12+00:00    274 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:27:25+00:00    volume [274, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:27:25+00:00  Patient C157 (train), 322 coupes annoncées, série 1.2.840.113713.4.100.1.2.205011541711665574510814099221924
+2026-12-01T23:27:27+00:00    322 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:27:41+00:00    volume [322, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:27:41+00:00  Patient C158 (train), 363 coupes annoncées, série 1.2.840.113713.4.100.1.2.295243655811811801628361565740123
+2026-12-01T23:27:43+00:00    363 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:27:58+00:00    volume [363, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:27:58+00:00  Patient C160 (train), 315 coupes annoncées, série 1.2.840.113713.4.100.1.2.328238847312169938523329808662968
+2026-12-01T23:28:00+00:00    315 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:28:15+00:00    volume [315, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:28:15+00:00  Patient C162 (validation), 343 coupes annoncées, série 1.2.840.113713.4.100.1.2.285597639013755363124422854570376
+2026-12-01T23:28:16+00:00    343 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:28:32+00:00    volume [343, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:28:32+00:00  Patient C166 (test), 396 coupes annoncées, série 1.2.840.113713.4.100.1.2.600480085131041675207429416604805
+2026-12-01T23:28:32+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:28:36+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:28:43+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:28:52+00:00    échec C166 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.600480085131041675207429416604805
+2026-12-01T23:28:52+00:00  Patient C169 (train), 277 coupes annoncées, série 1.2.840.113713.4.100.1.2.817087157107384678169403456420070
+2026-12-01T23:28:53+00:00    277 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:29:06+00:00    volume [277, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:29:06+00:00  Patient C170 (train), 359 coupes annoncées, série 1.2.840.113713.4.100.1.2.232177215311469131825040971793639
+2026-12-01T23:29:08+00:00    359 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:29:25+00:00    volume [359, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:29:25+00:00  Patient C174 (validation), 321 coupes annoncées, série 1.2.840.113713.4.100.1.2.405066569211980138322394804860952
+2026-12-01T23:29:27+00:00    321 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:29:40+00:00    volume [321, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:29:40+00:00  Patient C175 (train), 308 coupes annoncées, série 1.2.840.113713.4.100.1.2.236711153711814377716009558170904
+2026-12-01T23:29:42+00:00    308 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:29:56+00:00    volume [308, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:29:56+00:00  Patient C179 (train), 334 coupes annoncées, série 1.2.840.113713.4.100.1.2.339094857613126590639222050560955
+2026-12-01T23:29:58+00:00    334 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:30:15+00:00    volume [334, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:30:15+00:00  Patient C180 (train), 347 coupes annoncées, série 1.2.840.113713.4.100.1.2.137028257812958981309207699782144
+2026-12-01T23:30:17+00:00    347 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:30:36+00:00    volume [347, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:30:36+00:00  Patient C181 (train), 307 coupes annoncées, série 1.2.840.113713.4.100.1.2.246583417713371497727438570553618
+2026-12-01T23:30:38+00:00    307 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:30:52+00:00    volume [307, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:30:52+00:00  Patient C182 (train), 274 coupes annoncées, série 1.2.840.113713.4.100.1.2.346027513712205900737483805911832
+2026-12-01T23:30:54+00:00    274 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:31:07+00:00    volume [274, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:31:07+00:00  Patient C186 (train), 289 coupes annoncées, série 1.2.840.113713.4.100.1.2.192384343117961802180729105632910
+2026-12-01T23:31:08+00:00    289 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:31:21+00:00    volume [289, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:31:21+00:00  Patient C189 (validation), 307 coupes annoncées, série 1.2.840.113713.4.100.1.2.170051883012379717522769045761786
+2026-12-01T23:31:22+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:31:26+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:31:33+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:31:42+00:00    échec C189 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.170051883012379717522769045761786
+2026-12-01T23:31:42+00:00  Patient C190 (train), 303 coupes annoncées, série 1.2.840.113713.4.100.1.2.127857038111023080605846212461820
+2026-12-01T23:31:43+00:00    303 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:31:57+00:00    volume [303, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:31:57+00:00  Patient C193 (train), 365 coupes annoncées, série 1.2.840.113713.4.100.1.2.109930339711772912328483675443193
+2026-12-01T23:31:59+00:00    365 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:32:16+00:00    volume [365, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:32:16+00:00  Patient C202 (train), 326 coupes annoncées, série 1.2.840.113713.4.100.1.2.236648402011131374007078475951842
+2026-12-01T23:32:18+00:00    326 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:32:33+00:00    volume [326, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:32:33+00:00  Patient C203 (train), 302 coupes annoncées, série 1.2.840.113713.4.100.1.2.265387504011040018606447517961936
+2026-12-01T23:32:35+00:00    302 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:32:47+00:00    volume [302, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:32:47+00:00  Patient C213 (test), 277 coupes annoncées, série 1.2.840.113713.4.100.1.2.672379263115961511408571383338987
+2026-12-01T23:32:48+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:32:52+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:32:58+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:33:07+00:00    échec C213 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.672379263115961511408571383338987
+2026-12-01T23:33:07+00:00  Patient C217 (train), 339 coupes annoncées, série 1.2.840.113713.4.100.1.2.112558442412884266710380921940986
+2026-12-01T23:33:09+00:00    339 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:33:24+00:00    volume [339, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:33:24+00:00  Patient C218 (validation), 357 coupes annoncées, série 1.2.840.113713.4.100.1.2.216458163011462804912983277370039
+2026-12-01T23:33:25+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:33:29+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:33:35+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:33:44+00:00    échec C218 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.216458163011462804912983277370039
+2026-12-01T23:33:44+00:00  Patient C219 (train), 344 coupes annoncées, série 1.2.840.113713.4.100.1.2.621301228127713668110547010400225
+2026-12-01T23:33:46+00:00    344 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:34:02+00:00    volume [344, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:34:02+00:00  Patient C221 (train), 324 coupes annoncées, série 1.2.840.113713.4.100.1.2.735420065129712175135589570712127
+2026-12-01T23:34:04+00:00    324 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:34:18+00:00    volume [324, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:34:18+00:00  Patient C224 (train), 332 coupes annoncées, série 1.2.840.113713.4.100.1.2.726469688125456121254815581214371
+2026-12-01T23:34:20+00:00    332 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:34:36+00:00    volume [332, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:34:36+00:00  Patient C227 (test), 303 coupes annoncées, série 1.2.840.113713.4.100.1.2.144050573412469248334495359323888
+2026-12-01T23:34:37+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:34:40+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:34:47+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:34:56+00:00    échec C227 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.144050573412469248334495359323888
+2026-12-01T23:34:56+00:00  Patient C231 (train), 289 coupes annoncées, série 1.2.840.113713.4.100.1.2.229990908114964071396935336321778
+2026-12-01T23:34:58+00:00    289 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:35:11+00:00    volume [289, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:35:11+00:00  Patient C232 (validation), 353 coupes annoncées, série 1.2.840.113713.4.100.1.2.207960908311125684618760964262783
+2026-12-01T23:35:12+00:00    essai 1/3 échoué : HTTP Error 500: 
+2026-12-01T23:35:15+00:00    essai 2/3 échoué : HTTP Error 500: 
+2026-12-01T23:35:22+00:00    essai 3/3 échoué : HTTP Error 500: 
+2026-12-01T23:35:31+00:00    échec C232 : téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.207960908311125684618760964262783
+2026-12-01T23:35:31+00:00  Patient C234 (train), 380 coupes annoncées, série 1.2.840.113713.4.100.1.2.165913523612905297439361534772889
+2026-12-01T23:35:33+00:00    380 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:35:50+00:00    volume [380, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:35:50+00:00  Patient C238 (train), 229 coupes annoncées, série 1.2.840.113713.4.100.1.2.819630896133178165313655155203044
+2026-12-01T23:35:52+00:00    229 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-01T23:36:03+00:00    volume [229, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-01T23:36:03+00:00  Patient C241 (train), 366 coupes annoncées, série 1.2.840.113713.4.100.1.2.689648218118981057242176988822189
+2026-12-01T23:45:31+00:00  Démarrage. F: 58349441024 octets libres (54.342 Gio). C: 24633344 octets libres. Réserve 10737418240 octets.
+2026-12-01T23:45:54+00:00  Catalogue LDCT : 698 séries, 99 thorax pleine dose.
+2026-12-01T23:45:57+00:00  Contrôle LIDC sans téléchargement : LIDC-IDRI-0001 ImageCount=133 telecharge=False
+2026-12-01T23:45:59+00:00  partition existante conservée, graine 42, effectifs {'train': 69, 'validation': 15, 'test': 15}
+2026-12-01T23:45:59+00:00  Ordre de reprise : 24 patients sans volume compatible d'abord, puis 75 volumes déjà présents.
+2026-12-01T23:45:59+00:00  Patient C009 (test), 281 coupes annoncées, série 1.2.840.113713.4.100.1.2.316946223112946138824621070652856
+2026-12-01T23:46:00+00:00    essai 1/4 échoué : HTTP Error 500: 
+2026-12-01T23:46:21+00:00    essai 2/4 échoué : HTTP Error 500: 
+2026-12-01T23:47:01+00:00    essai 3/4 échoué : HTTP Error 500: 
+2026-12-01T23:48:02+00:00    essai 4/4 échoué : HTTP Error 500: 
+2026-12-01T23:49:22+00:00    endpoint v1 épuisé : téléchargement impossible après 4 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.316946223112946138824621070652856
+2026-12-01T23:49:23+00:00    essai 1/4 échoué : HTTP Error 500: 
+2026-12-01T23:49:44+00:00    essai 2/4 échoué : HTTP Error 500: 
+2026-12-01T23:50:24+00:00    essai 3/4 échoué : HTTP Error 500: 
+2026-12-01T23:51:25+00:00    essai 4/4 échoué : HTTP Error 500: 
+2026-12-01T23:52:45+00:00    endpoint v2 épuisé : téléchargement impossible après 4 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.316946223112946138824621070652856
+2026-12-01T23:52:45+00:00    échec C009 : téléchargement impossible après v1 et v2 : v1: téléchargement impossible après 4 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.316946223112946138824621070652856 | v2: téléchargement impossible après 4 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.316946223112946138824621070652856
+2026-12-01T23:52:45+00:00    échec réseau de la première série : les suivantes sont quand même tentées
+2026-12-01T23:52:45+00:00  Patient C031 (test), 301 coupes annoncées, série 1.2.840.113713.4.100.1.2.187772685111246166113111157415527
+2026-12-01T23:52:46+00:00    essai 1/4 échoué : HTTP Error 500: 
+2026-12-01T23:53:06+00:00    essai 2/4 échoué : HTTP Error 500: 
+2026-12-01T23:53:47+00:00    essai 3/4 échoué : HTTP Error 500: 
+2026-12-01T23:54:48+00:00    essai 4/4 échoué : HTTP Error 500: 
+2026-12-01T23:56:08+00:00    endpoint v1 épuisé : téléchargement impossible après 4 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.187772685111246166113111157415527
+2026-12-01T23:56:08+00:00    essai 1/4 échoué : HTTP Error 500: 
+2026-12-01T23:56:29+00:00    essai 2/4 échoué : HTTP Error 500: 
+2026-12-01T23:57:10+00:00    essai 3/4 échoué : HTTP Error 500: 
+2026-12-02T06:13:39+00:00  Reprise ciblée. Aucun processus python donnees_partition n'était actif. Le journal s'arrêtait le 2026-12-01T23:57:10+00:00 sur l'essai 3/4 v2 de C031 (HTTP 500), sans écriture de ZIP. Ce processus déjà arrêté n'a pas été tué. Cette passe ne tente que les patients sans DICOM complet, API v1, 4 essais, attentes 15/30/60 s. Pas de partie B/C/D. Partition non recalculée.
+2026-12-02T06:13:39+00:00  Cibles lues dans l'inventaire disque : 24 patients sans DICOM.
+2026-12-02T06:13:39+00:00  Patient C009 (1/24), ImageCount 281, FileSize 147981100, libre 58349236224 octets.
+2026-12-02T06:13:39+00:00      échec C009 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C031 (2/24), ImageCount 301, FileSize 158517170, libre 58349236224 octets.
+2026-12-02T06:13:39+00:00      échec C031 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C042 (3/24), ImageCount 284, FileSize 149564990, libre 58349236224 octets.
+2026-12-02T06:13:39+00:00      échec C042 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C049 (4/24), ImageCount 304, FileSize 160102566, libre 58349236224 octets.
+2026-12-02T06:13:39+00:00      échec C049 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C067 (5/24), ImageCount 365, FileSize 192209282, libre 58349236224 octets.
+2026-12-02T06:13:39+00:00      échec C067 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C095 (6/24), ImageCount 322, FileSize 169568388, libre 58349236224 octets.
+2026-12-02T06:13:39+00:00      échec C095 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C099 (7/24), ImageCount 332, FileSize 174831190, libre 58349232128 octets.
+2026-12-02T06:13:39+00:00      échec C099 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C100 (8/24), ImageCount 284, FileSize 149563102, libre 58349232128 octets.
+2026-12-02T06:13:39+00:00      échec C100 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C102 (9/24), ImageCount 299, FileSize 157464454, libre 58349232128 octets.
+2026-12-02T06:13:39+00:00      échec C102 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C111 (10/24), ImageCount 305, FileSize 160614462, libre 58349232128 octets.
+2026-12-02T06:13:39+00:00      échec C111 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C121 (11/24), ImageCount 392, FileSize 206427330, libre 58349228032 octets.
+2026-12-02T06:13:39+00:00      échec C121 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C166 (12/24), ImageCount 396, FileSize 208538786, libre 58349228032 octets.
+2026-12-02T06:13:39+00:00      échec C166 : name 'URL_API' is not defined
+2026-12-02T06:13:39+00:00  Patient C189 (13/24), ImageCount 307, FileSize 161673228, libre 58349228032 octets.
+2026-12-02T06:13:39+00:00      échec C189 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Patient C213 (14/24), ImageCount 277, FileSize 145876214, libre 58349228032 octets.
+2026-12-02T06:13:40+00:00      échec C213 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Patient C218 (15/24), ImageCount 357, FileSize 187997192, libre 58349228032 octets.
+2026-12-02T06:13:40+00:00      échec C218 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Patient C227 (16/24), ImageCount 303, FileSize 159564076, libre 58349228032 octets.
+2026-12-02T06:13:40+00:00      échec C227 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Patient C232 (17/24), ImageCount 353, FileSize 185893378, libre 58349228032 octets.
+2026-12-02T06:13:40+00:00      échec C232 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Patient C245 (18/24), ImageCount 313, FileSize 164837700, libre 58349228032 octets.
+2026-12-02T06:13:40+00:00      échec C245 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Patient C249 (19/24), ImageCount 350, FileSize 184309184, libre 58349228032 octets.
+2026-12-02T06:13:40+00:00      échec C249 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Patient C257 (20/24), ImageCount 357, FileSize 187997434, libre 58349228032 octets.
+2026-12-02T06:13:40+00:00      échec C257 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Patient C258 (21/24), ImageCount 322, FileSize 169566422, libre 58349228032 octets.
+2026-12-02T06:13:40+00:00      échec C258 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Patient C261 (22/24), ImageCount 329, FileSize 173255834, libre 58349228032 octets.
+2026-12-02T06:13:40+00:00      échec C261 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Patient C290 (23/24), ImageCount 303, FileSize 159571886, libre 58349228032 octets.
+2026-12-02T06:13:40+00:00      échec C290 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Patient C295 (24/24), ImageCount 303, FileSize 159563634, libre 58349228032 octets.
+2026-12-02T06:13:40+00:00      échec C295 : name 'URL_API' is not defined
+2026-12-02T06:13:40+00:00  Téléchargements ciblés terminés. Contrôles disque et livrables.
+2026-12-02T06:16:31+00:00  Reprise ciblée. Aucun processus python donnees_partition n'était actif. Le journal s'arrêtait le 2026-12-01T23:57:10+00:00 sur l'essai 3/4 v2 de C031 (HTTP 500), sans écriture de ZIP. Ce processus déjà arrêté n'a pas été tué. Cette passe ne tente que les patients sans DICOM complet, API v1, 4 essais, attentes 15/30/60 s. Pas de partie B/C/D. Partition non recalculée.
+2026-12-02T06:16:31+00:00  Cibles lues dans l'inventaire disque : 24 patients sans DICOM.
+2026-12-02T06:16:31+00:00  Patient C009 (1/24), ImageCount 281, FileSize 147981100, libre 58349232128 octets.
+2026-12-02T06:16:31+00:00    jeton public nbia_guest obtenu, valable 7200 s
+2026-12-02T06:16:48+00:00      reçu 21.0 Mo, 1.20 Mo/s
+2026-12-02T06:17:01+00:00      reçu 41.9 Mo, 1.38 Mo/s
+2026-12-02T06:17:11+00:00      reçu 62.9 Mo, 1.55 Mo/s
+2026-12-02T06:17:17+00:00      ZIP écrit, essai 1/4, 77710949 octets, sha256 c7b1c2fcc3a79adf…
+2026-12-02T06:17:27+00:00      281 DICOM CT lus, ImageCount 281
+2026-12-02T06:17:27+00:00  Patient C009 (test), 281 coupes annoncées, série 1.2.840.113713.4.100.1.2.316946223112946138824621070652856
+2026-12-02T06:17:27+00:00    281 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:17:38+00:00    volume [281, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:17:38+00:00      C009 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:17:38+00:00  Patient C031 (2/24), ImageCount 301, FileSize 158517170, libre 58125905920 octets.
+2026-12-02T06:17:50+00:00      reçu 21.0 Mo, 1.85 Mo/s
+2026-12-02T06:17:59+00:00      reçu 41.9 Mo, 2.08 Mo/s
+2026-12-02T06:18:09+00:00      reçu 62.9 Mo, 2.07 Mo/s
+2026-12-02T06:18:19+00:00      reçu 83.9 Mo, 2.07 Mo/s
+2026-12-02T06:18:19+00:00      ZIP écrit, essai 1/4, 83964775 octets, sha256 11eb4b274dc0a181…
+2026-12-02T06:18:29+00:00      301 DICOM CT lus, ImageCount 301
+2026-12-02T06:18:29+00:00  Patient C031 (test), 301 coupes annoncées, série 1.2.840.113713.4.100.1.2.187772685111246166113111157415527
+2026-12-02T06:18:30+00:00    301 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:18:40+00:00    volume [301, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:18:40+00:00      C031 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:18:40+00:00  Patient C042 (3/24), ImageCount 284, FileSize 149564990, libre 57886216192 octets.
+2026-12-02T06:18:51+00:00      reçu 21.0 Mo, 2.00 Mo/s
+2026-12-02T06:18:59+00:00      reçu 41.9 Mo, 2.25 Mo/s
+2026-12-02T06:19:22+00:00      reçu 62.9 Mo, 1.51 Mo/s
+2026-12-02T06:19:28+00:00      ZIP écrit, essai 1/4, 79273710 octets, sha256 91d2d63172d38e1b…
+2026-12-02T06:19:37+00:00      284 DICOM CT lus, ImageCount 284
+2026-12-02T06:19:37+00:00  Patient C042 (test), 284 coupes annoncées, série 1.2.840.113713.4.100.1.2.102231245012172091608068171903880
+2026-12-02T06:19:38+00:00    284 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:19:49+00:00    volume [284, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:19:49+00:00      C042 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:19:49+00:00  Patient C049 (4/24), ImageCount 304, FileSize 160102566, libre 57660526592 octets.
+2026-12-02T06:20:03+00:00      reçu 21.0 Mo, 1.52 Mo/s
+2026-12-02T06:20:09+00:00      reçu 41.9 Mo, 2.16 Mo/s
+2026-12-02T06:20:18+00:00      reçu 62.9 Mo, 2.22 Mo/s
+2026-12-02T06:20:26+00:00      reçu 83.9 Mo, 2.30 Mo/s
+2026-12-02T06:20:26+00:00      ZIP écrit, essai 1/4, 84161443 octets, sha256 d3ca71c18472551d…
+2026-12-02T06:20:36+00:00      304 DICOM CT lus, ImageCount 304
+2026-12-02T06:20:36+00:00  Patient C049 (test), 304 coupes annoncées, série 1.2.840.113713.4.100.1.2.329802272211375346910918194201214
+2026-12-02T06:20:37+00:00    304 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:20:48+00:00    volume [304, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:20:48+00:00      C049 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:20:48+00:00  Patient C067 (5/24), ImageCount 365, FileSize 192209282, libre 57419005952 octets.
+2026-12-02T06:21:01+00:00      reçu 21.0 Mo, 1.62 Mo/s
+2026-12-02T06:21:11+00:00      reçu 41.9 Mo, 1.87 Mo/s
+2026-12-02T06:21:23+00:00      reçu 62.9 Mo, 1.83 Mo/s
+2026-12-02T06:21:32+00:00      reçu 83.9 Mo, 1.92 Mo/s
+2026-12-02T06:21:41+00:00      reçu 104.9 Mo, 2.01 Mo/s
+2026-12-02T06:21:48+00:00      ZIP écrit, essai 1/4, 122643813 octets, sha256 2e1d7214ba9e0c31…
+2026-12-02T06:22:00+00:00      365 DICOM CT lus, ImageCount 365
+2026-12-02T06:22:00+00:00  Patient C067 (test), 365 coupes annoncées, série 1.2.840.113713.4.100.1.2.384834650812486783201584733463211
+2026-12-02T06:22:01+00:00    365 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:22:13+00:00    volume [365, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:22:13+00:00      C067 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:22:13+00:00  Patient C095 (6/24), ImageCount 322, FileSize 169568388, libre 57128742912 octets.
+2026-12-02T06:22:20+00:00      reçu 21.0 Mo, 3.05 Mo/s
+2026-12-02T06:22:26+00:00      reçu 41.9 Mo, 3.34 Mo/s
+2026-12-02T06:22:31+00:00      reçu 62.9 Mo, 3.54 Mo/s
+2026-12-02T06:22:39+00:00      reçu 83.9 Mo, 3.30 Mo/s
+2026-12-02T06:22:46+00:00      reçu 104.9 Mo, 3.21 Mo/s
+2026-12-02T06:22:48+00:00      ZIP écrit, essai 1/4, 108639080 octets, sha256 623e990bce72e63a…
+2026-12-02T06:22:59+00:00      322 DICOM CT lus, ImageCount 322
+2026-12-02T06:22:59+00:00  Patient C095 (validation), 322 coupes annoncées, série 1.2.840.113713.4.100.1.2.255599314712439552039996309944048
+2026-12-02T06:23:00+00:00    322 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:23:11+00:00    volume [322, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:23:11+00:00      C095 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:23:11+00:00  Patient C099 (7/24), ImageCount 332, FileSize 174831190, libre 56872771584 octets.
+2026-12-02T06:23:20+00:00      reçu 21.0 Mo, 2.31 Mo/s
+2026-12-02T06:23:28+00:00      reçu 41.9 Mo, 2.41 Mo/s
+2026-12-02T06:23:38+00:00      reçu 62.9 Mo, 2.37 Mo/s
+2026-12-02T06:23:47+00:00      reçu 83.9 Mo, 2.32 Mo/s
+2026-12-02T06:23:55+00:00      reçu 104.9 Mo, 2.39 Mo/s
+2026-12-02T06:24:00+00:00      ZIP écrit, essai 1/4, 116766496 octets, sha256 4c2d0fd65b1dec45…
+2026-12-02T06:24:11+00:00      332 DICOM CT lus, ImageCount 332
+2026-12-02T06:24:11+00:00  Patient C099 (validation), 332 coupes annoncées, série 1.2.840.113713.4.100.1.2.147348386611240432106134934163270
+2026-12-02T06:24:12+00:00    332 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:24:23+00:00    volume [332, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:24:23+00:00      C099 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:24:23+00:00  Patient C100 (8/24), ImageCount 284, FileSize 149563102, libre 56608591872 octets.
+2026-12-02T06:25:10+00:00      reçu 21.0 Mo, 0.45 Mo/s
+2026-12-02T06:25:17+00:00      reçu 41.9 Mo, 0.78 Mo/s
+2026-12-02T06:25:22+00:00      reçu 62.9 Mo, 1.07 Mo/s
+2026-12-02T06:25:29+00:00      ZIP écrit, essai 1/4, 78017568 octets, sha256 331332caeddf67c5…
+2026-12-02T06:25:38+00:00      284 DICOM CT lus, ImageCount 284
+2026-12-02T06:25:38+00:00  Patient C100 (test), 284 coupes annoncées, série 1.2.840.113713.4.100.1.2.389537411113789572829993458100507
+2026-12-02T06:25:39+00:00    284 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:25:48+00:00    volume [284, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:25:48+00:00      C100 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:25:48+00:00  Patient C102 (9/24), ImageCount 299, FileSize 157464454, libre 56382390272 octets.
+2026-12-02T06:26:01+00:00      reçu 21.0 Mo, 1.54 Mo/s
+2026-12-02T06:26:07+00:00      reçu 41.9 Mo, 2.23 Mo/s
+2026-12-02T06:26:14+00:00      reçu 62.9 Mo, 2.41 Mo/s
+2026-12-02T06:26:21+00:00      reçu 83.9 Mo, 2.52 Mo/s
+2026-12-02T06:26:21+00:00      ZIP écrit, essai 1/4, 84275397 octets, sha256 cf17d77de62c4771…
+2026-12-02T06:26:31+00:00      299 DICOM CT lus, ImageCount 299
+2026-12-02T06:26:31+00:00  Patient C102 (validation), 299 coupes annoncées, série 1.2.840.113713.4.100.1.2.400368885912156405624347045442292
+2026-12-02T06:26:32+00:00    299 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:26:42+00:00    volume [299, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:26:42+00:00      C102 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:26:42+00:00  Patient C111 (10/24), ImageCount 305, FileSize 160614462, libre 56144801792 octets.
+2026-12-02T06:26:55+00:00      reçu 21.0 Mo, 1.61 Mo/s
+2026-12-02T06:26:57+00:00      reçu 41.9 Mo, 2.77 Mo/s
+2026-12-02T06:27:03+00:00      reçu 62.9 Mo, 3.09 Mo/s
+2026-12-02T06:27:10+00:00      reçu 83.9 Mo, 3.05 Mo/s
+2026-12-02T06:27:16+00:00      ZIP écrit, essai 1/4, 103489209 octets, sha256 653eb163e70287f8…
+2026-12-02T06:27:27+00:00      305 DICOM CT lus, ImageCount 305
+2026-12-02T06:27:27+00:00  Patient C111 (test), 305 coupes annoncées, série 1.2.840.113713.4.100.1.2.113396186111027793636927093062126
+2026-12-02T06:27:27+00:00    305 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:27:38+00:00    volume [305, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:27:38+00:00      C111 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:27:38+00:00  Patient C121 (11/24), ImageCount 392, FileSize 206427330, libre 55902281728 octets.
+2026-12-02T06:27:51+00:00      reçu 21.0 Mo, 1.62 Mo/s
+2026-12-02T06:27:55+00:00      reçu 41.9 Mo, 2.51 Mo/s
+2026-12-02T06:28:02+00:00      reçu 62.9 Mo, 2.59 Mo/s
+2026-12-02T06:28:09+00:00      reçu 83.9 Mo, 2.71 Mo/s
+2026-12-02T06:28:16+00:00      reçu 104.9 Mo, 2.74 Mo/s
+2026-12-02T06:28:24+00:00      reçu 125.8 Mo, 2.73 Mo/s
+2026-12-02T06:28:27+00:00      ZIP écrit, essai 1/4, 134665094 octets, sha256 8804a27de472a990…
+2026-12-02T06:28:41+00:00      392 DICOM CT lus, ImageCount 392
+2026-12-02T06:28:41+00:00  Patient C121 (test), 392 coupes annoncées, série 1.2.840.113713.4.100.1.2.242689427112434372742656526692811
+2026-12-02T06:28:42+00:00    392 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:28:56+00:00    volume [392, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:28:56+00:00      C121 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:28:56+00:00  Patient C166 (12/24), ImageCount 396, FileSize 208538786, libre 55590604800 octets.
+2026-12-02T06:29:07+00:00      reçu 21.0 Mo, 1.92 Mo/s
+2026-12-02T06:29:14+00:00      reçu 41.9 Mo, 2.40 Mo/s
+2026-12-02T06:29:23+00:00      reçu 62.9 Mo, 2.37 Mo/s
+2026-12-02T06:29:32+00:00      reçu 83.9 Mo, 2.38 Mo/s
+2026-12-02T06:29:41+00:00      reçu 104.9 Mo, 2.35 Mo/s
+2026-12-02T06:29:52+00:00      reçu 125.8 Mo, 2.26 Mo/s
+2026-12-02T06:30:08+00:00      ZIP écrit, essai 1/4, 134815753 octets, sha256 31ad4a54c175ec34…
+2026-12-02T06:30:21+00:00      396 DICOM CT lus, ImageCount 396
+2026-12-02T06:30:21+00:00  Patient C166 (test), 396 coupes annoncées, série 1.2.840.113713.4.100.1.2.600480085131041675207429416604805
+2026-12-02T06:30:22+00:00    396 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:30:36+00:00    volume [396, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:30:36+00:00      C166 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:30:36+00:00  Patient C189 (13/24), ImageCount 307, FileSize 161673228, libre 55276056576 octets.
+2026-12-02T06:30:46+00:00      reçu 21.0 Mo, 1.98 Mo/s
+2026-12-02T06:30:52+00:00      reçu 41.9 Mo, 2.59 Mo/s
+2026-12-02T06:30:59+00:00      reçu 62.9 Mo, 2.68 Mo/s
+2026-12-02T06:31:06+00:00      reçu 83.9 Mo, 2.74 Mo/s
+2026-12-02T06:31:07+00:00      ZIP écrit, essai 1/4, 86072765 octets, sha256 cf228c9034eb7095…
+2026-12-02T06:31:17+00:00      307 DICOM CT lus, ImageCount 307
+2026-12-02T06:31:17+00:00  Patient C189 (validation), 307 coupes annoncées, série 1.2.840.113713.4.100.1.2.170051883012379717522769045761786
+2026-12-02T06:31:18+00:00    307 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:31:29+00:00    volume [307, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:31:29+00:00      C189 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:31:29+00:00  Patient C213 (14/24), ImageCount 277, FileSize 145876214, libre 55032127488 octets.
+2026-12-02T06:31:38+00:00      reçu 21.0 Mo, 2.45 Mo/s
+2026-12-02T06:31:44+00:00      reçu 41.9 Mo, 2.75 Mo/s
+2026-12-02T06:31:51+00:00      reçu 62.9 Mo, 2.85 Mo/s
+2026-12-02T06:31:57+00:00      ZIP écrit, essai 1/4, 79997295 octets, sha256 32aa15e5605d51c0…
+2026-12-02T06:33:00+00:00  journal joignable apres l arret de C213
+2026-12-02T06:36:39+00:00  Reprise après coupure disque. Le processus précédent s'était déjà arrêté (OSError 22 pendant l'extraction de C213, puis PermissionError sur le journal). Il n'a pas été tué pendant un téléchargement. Les ZIP CRC valides sont réutilisés. Les DICOM déjà écrits sont conservés. API v1, 4 essais, attentes 15/30/60 s. Pas de partie B/C/D. Partition non recalculée.
+2026-12-02T06:36:39+00:00  Cibles lues dans l'inventaire disque : 24 patients sans DICOM.
+2026-12-02T06:36:41+00:00  C009 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:36:43+00:00  C031 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:36:45+00:00  C042 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:36:47+00:00  C049 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:36:49+00:00  C067 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:36:51+00:00  C095 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:36:54+00:00  C099 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:36:55+00:00  C100 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:36:58+00:00  C102 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:37:00+00:00  C111 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:37:02+00:00  C121 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:37:05+00:00  C166 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:37:07+00:00  C189 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:37:07+00:00  Patient C213 (14/24), ImageCount 277, FileSize 145876214, libre 54878900224 octets.
+2026-12-02T06:37:08+00:00      ZIP local CRC valide, 79997295 octets : pas de nouveau téléchargement
+2026-12-02T06:37:13+00:00      extraction : 137 nouveaux fichiers, 141 déjà présents conservés
+2026-12-02T06:37:14+00:00      277 DICOM CT lus, ImageCount 277
+2026-12-02T06:37:14+00:00  Patient C213 (test), 277 coupes annoncées, série 1.2.840.113713.4.100.1.2.672379263115961511408571383338987
+2026-12-02T06:37:15+00:00    277 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:37:26+00:00    volume [277, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:37:26+00:00      C213 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:37:26+00:00  Patient C218 (15/24), ImageCount 357, FileSize 187997192, libre 54812946432 octets.
+2026-12-02T06:37:27+00:00    jeton public nbia_guest obtenu, valable 7200 s
+2026-12-02T06:37:40+00:00      reçu 21.0 Mo, 1.48 Mo/s
+2026-12-02T06:37:47+00:00      reçu 41.9 Mo, 1.95 Mo/s
+2026-12-02T06:37:58+00:00      reçu 62.9 Mo, 1.94 Mo/s
+2026-12-02T06:38:03+00:00  Fin de partie A. Aucun processus donnees_partition actif. 88 patients déjà complets non retéléchargés. C213 : ZIP conservé et 139 DICOM conservés, extraction reprise. Pas de partie B/C/D. Partition non recalculée.
+2026-12-02T06:38:03+00:00  C213 déjà complet : pas de nouveau téléchargement
+2026-12-02T06:38:03+00:00  Patient C218 (2/11), DICOM 0/357
+2026-12-02T06:38:03+00:00      ZIP local 72351744 octets, extraction sans retéléchargement
+2026-12-02T06:38:03+00:00      échec C218 : BadZipFile: File is not a zip file
+2026-12-02T06:38:03+00:00  Patient C227 (3/11), DICOM 0/303
+2026-12-02T06:38:04+00:00    jeton public nbia_guest obtenu, valable 7200 s
+2026-12-02T06:38:08+00:00      reçu 83.9 Mo, 1.96 Mo/s
+2026-12-02T06:38:17+00:00      reçu 104.9 Mo, 2.03 Mo/s
+2026-12-02T06:38:25+00:00      attente 15 s
+2026-12-02T06:38:47+00:00      reçu 21.0 Mo, 1.84 Mo/s
+2026-12-02T06:38:53+00:00      reçu 41.9 Mo
+2026-12-02T06:38:53+00:00      reçu 41.9 Mo, 2.16 Mo/s
+2026-12-02T06:38:57+00:00      reçu 62.9 Mo, 2.78 Mo/s
+2026-12-02T06:39:01+00:00      reçu 83.9 Mo, 3.14 Mo/s
+2026-12-02T06:39:06+00:00      reçu 104.9 Mo, 3.29 Mo/s
+2026-12-02T06:39:09+00:00      reçu 83.9 Mo
+2026-12-02T06:39:10+00:00      ZIP écrit, essai 2/4, 116968722 octets, sha256 58c6b6bc07bd51f4…
+2026-12-02T06:39:16+00:00      ZIP écrit, essai 2/4, 105002709 octets, sha256 e12c7537cbec15df
+2026-12-02T06:39:27+00:00      extraction : 358 nouveaux fichiers, 0 déjà présents conservés
+2026-12-02T06:39:28+00:00      357 DICOM CT lus, ImageCount 357
+2026-12-02T06:39:28+00:00  Patient C218 (validation), 357 coupes annoncées, série 1.2.840.113713.4.100.1.2.216458163011462804912983277370039
+2026-12-02T06:39:29+00:00    357 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:39:31+00:00      extraction +303 fichiers, DICOM 303/303
+2026-12-02T06:39:31+00:00      ZIP supprimé après décompte égal à ImageCount
+2026-12-02T06:39:31+00:00  Patient C227 (test), 303 coupes annoncées, série 1.2.840.113713.4.100.1.2.144050573412469248334495359323888
+2026-12-02T06:39:32+00:00    303 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:39:48+00:00    volume [357, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:39:48+00:00      C218 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:39:48+00:00  C227 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T06:39:48+00:00  Patient C232 (17/24), ImageCount 353, FileSize 185893378, libre 54288359424 octets.
+2026-12-02T06:39:49+00:00    volume [303, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:39:49+00:00      C227 prétraité, forme [303, 256, 256], écart LUT 0.0
+2026-12-02T06:39:49+00:00  Patient C232 (4/11), DICOM 0/353
+2026-12-02T06:39:57+00:00      reçu 21.0 Mo, 2.59 Mo/s
+2026-12-02T06:40:03+00:00      reçu 41.9 Mo, 2.93 Mo/s
+2026-12-02T06:40:05+00:00      reçu 41.9 Mo
+2026-12-02T06:40:09+00:00      reçu 62.9 Mo, 3.12 Mo/s
+2026-12-02T06:40:14+00:00      reçu 83.9 Mo, 3.31 Mo/s
+2026-12-02T06:40:14+00:00      reçu 83.9 Mo
+2026-12-02T06:40:19+00:00      reçu 104.9 Mo, 3.47 Mo/s
+2026-12-02T06:40:21+00:00      ZIP écrit, essai 1/4, 116575951 octets, sha256 f670f673e8494dd3
+2026-12-02T06:40:22+00:00      essai 1/4 échoué : empreinte disque différente de l'empreinte du flux
+2026-12-02T06:40:22+00:00      échec C232 : [WinError 32] Le processus ne peut pas accéder au fichier car ce fichier est utilisé par un autre processus: 'F:\\MedRestore_Gen\\data\\raw\\C232\\1.2.840.113713.4.100.1.2.207960908311125684618760964262783.zip'
+2026-12-02T06:40:22+00:00  Patient C245 (18/24), ImageCount 313, FileSize 164837700, libre 54171541504 octets.
+2026-12-02T06:40:34+00:00      extraction +353 fichiers, DICOM 353/353
+2026-12-02T06:40:34+00:00      ZIP supprimé après décompte égal à ImageCount
+2026-12-02T06:40:34+00:00  Patient C232 (validation), 353 coupes annoncées, série 1.2.840.113713.4.100.1.2.207960908311125684618760964262783
+2026-12-02T06:40:35+00:00    353 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:40:44+00:00      reçu 21.0 Mo, 0.95 Mo/s
+2026-12-02T06:40:48+00:00      reçu 41.9 Mo, 1.60 Mo/s
+2026-12-02T06:40:51+00:00    volume [353, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:40:51+00:00      C232 prétraité, forme [353, 256, 256], écart LUT 0.0
+2026-12-02T06:40:51+00:00  Patient C245 (5/11), DICOM 0/313
+2026-12-02T06:40:51+00:00      ZIP local 49283072 octets, extraction sans retéléchargement
+2026-12-02T06:40:51+00:00      échec C245 : BadZipFile: File is not a zip file
+2026-12-02T06:40:51+00:00  Patient C249 (6/11), DICOM 0/350
+2026-12-02T06:40:57+00:00      reçu 62.9 Mo, 1.78 Mo/s
+2026-12-02T06:41:03+00:00      reçu 41.9 Mo
+2026-12-02T06:41:05+00:00      reçu 83.9 Mo, 1.92 Mo/s
+2026-12-02T06:41:06+00:00      ZIP écrit, essai 1/4, 86530943 octets, sha256 dfa3fa47153a7b0b…
+2026-12-02T06:41:14+00:00      reçu 83.9 Mo
+2026-12-02T06:41:18+00:00      extraction : 314 nouveaux fichiers, 0 déjà présents conservés
+2026-12-02T06:41:19+00:00      313 DICOM CT lus, ImageCount 313
+2026-12-02T06:41:19+00:00  Patient C245 (test), 313 coupes annoncées, série 1.2.840.113713.4.100.1.2.252206051312036013205625947364230
+2026-12-02T06:41:21+00:00    313 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:41:37+00:00    volume [313, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:41:37+00:00      C245 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:41:37+00:00  Patient C249 (19/24), ImageCount 350, FileSize 184309184, libre 53659107328 octets.
+2026-12-02T06:41:43+00:00      reçu 21.0 Mo, 3.58 Mo/s
+2026-12-02T06:41:45+00:00      reçu 41.9 Mo, 5.24 Mo/s
+2026-12-02T06:41:48+00:00      reçu 62.9 Mo, 6.11 Mo/s
+2026-12-02T06:41:51+00:00      reçu 83.9 Mo, 6.27 Mo/s
+2026-12-02T06:41:54+00:00      reçu 104.9 Mo, 6.22 Mo/s
+2026-12-02T06:41:58+00:00      ZIP écrit, essai 1/4, 118279537 octets, sha256 78c3570f65f2b9b9…
+2026-12-02T06:42:11+00:00      extraction : 351 nouveaux fichiers, 0 déjà présents conservés
+2026-12-02T06:42:13+00:00      350 DICOM CT lus, ImageCount 350
+2026-12-02T06:42:13+00:00  Patient C249 (validation), 350 coupes annoncées, série 1.2.840.113713.4.100.1.2.252280333311533171303489466001860
+2026-12-02T06:42:14+00:00    350 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T06:42:33+00:00    volume [350, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T06:42:33+00:00      C249 prétraité, écart LUT max 0.0 HU
+2026-12-02T06:42:33+00:00  Patient C257 (20/24), ImageCount 357, FileSize 187997434, libre 53480607744 octets.
+2026-12-02T06:43:21+00:00      reçu 21.0 Mo, 0.43 Mo/s
+2026-12-02T06:43:47+00:00      reçu 41.9 Mo, 0.56 Mo/s
+2026-12-02T06:44:03+00:00      reçu 62.9 Mo, 0.70 Mo/s
+2026-12-02T06:58:34+00:00      essai 2/4 échoué : <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-02T06:58:34+00:00      attente 30 s avant l'essai 3/4
+2026-12-02T06:59:18+00:00      reçu 21.0 Mo, 1.51 Mo/s
+2026-12-02T06:59:37+00:00      reçu 41.9 Mo, 1.25 Mo/s
+2026-12-02T06:59:48+00:00      reçu 62.9 Mo, 1.43 Mo/s
+2026-12-02T06:59:57+00:00      reçu 83.9 Mo, 1.58 Mo/s
+2026-12-02T07:00:08+00:00      reçu 104.9 Mo, 1.64 Mo/s
+2026-12-02T07:00:21+00:00      reçu 125.8 Mo, 1.64 Mo/s
+2026-12-02T07:00:22+00:00      ZIP écrit, essai 3/4, 127469560 octets, sha256 1acefa605d5ff428…
+2026-12-02T07:00:35+00:00      extraction : 358 nouveaux fichiers, 0 déjà présents conservés
+2026-12-02T07:01:59+00:00  Reprise après coupure disque. Le processus précédent s'était déjà arrêté (OSError 22 pendant l'extraction de C213, puis PermissionError sur le journal). Il n'a pas été tué pendant un téléchargement. Les ZIP CRC valides sont réutilisés. Les DICOM déjà écrits sont conservés. API v1, 4 essais, attentes 15/30/60 s. Pas de partie B/C/D. Partition non recalculée.
+2026-12-02T07:01:59+00:00  Cibles lues dans l'inventaire disque : 24 patients sans DICOM.
+2026-12-02T07:02:01+00:00  C009 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:03+00:00  C031 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:05+00:00  C042 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:08+00:00  C049 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:10+00:00  C067 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:13+00:00  C095 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:15+00:00  C099 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:17+00:00  C100 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:19+00:00  C102 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:22+00:00  C111 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:24+00:00  C121 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:27+00:00  C166 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:30+00:00  C189 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:32+00:00  C213 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:34+00:00  C218 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:37+00:00  C227 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:37+00:00  C232 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:39+00:00  C245 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:42+00:00  C249 déjà complet sur le disque : pas de nouveau téléchargement.
+2026-12-02T07:02:42+00:00  C257 DICOM complets, volume absent ou invalide : prétraitement seulement.
+2026-12-02T07:02:42+00:00  Patient C257 (test), 357 coupes annoncées, série 1.2.840.113713.4.100.1.2.329509500912022682919616341990303
+2026-12-02T07:02:44+00:00    357 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T07:03:07+00:00    volume [357, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T07:03:07+00:00      C257 prétraité, écart LUT max 0.0 HU
+2026-12-02T07:03:07+00:00  Patient C258 (21/24), ImageCount 322, FileSize 169566422, libre 53196632064 octets.
+2026-12-02T07:03:09+00:00    jeton public nbia_guest obtenu, valable 7200 s
+2026-12-02T07:03:34+00:00      reçu 21.0 Mo, 0.80 Mo/s
+2026-12-02T07:03:53+00:00      reçu 41.9 Mo, 0.92 Mo/s
+2026-12-02T07:04:15+00:00      reçu 62.9 Mo, 0.92 Mo/s
+2026-12-02T07:04:26+00:00      reçu 83.9 Mo, 1.06 Mo/s
+2026-12-02T07:04:37+00:00      reçu 104.9 Mo, 1.16 Mo/s
+2026-12-02T07:04:42+00:00      ZIP écrit, essai 1/4, 112601027 octets, sha256 6cee0d6b84b30408…
+2026-12-02T07:04:54+00:00      extraction : 323 nouveaux fichiers, 0 déjà présents conservés
+2026-12-02T07:04:55+00:00      322 DICOM CT lus, ImageCount 322
+2026-12-02T07:04:55+00:00  Patient C258 (validation), 322 coupes annoncées, série 1.2.840.113713.4.100.1.2.279970905712444447140272797803288
+2026-12-02T07:04:56+00:00    322 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T07:05:13+00:00    volume [322, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T07:05:13+00:00      C258 prétraité, écart LUT max 0.0 HU
+2026-12-02T07:05:13+00:00  Patient C261 (22/24), ImageCount 329, FileSize 173255834, libre 52940644352 octets.
+2026-12-02T07:05:27+00:00      reçu 21.0 Mo, 1.45 Mo/s
+2026-12-02T07:05:37+00:00      reçu 41.9 Mo, 1.70 Mo/s
+2026-12-02T07:05:49+00:00      reçu 62.9 Mo, 1.74 Mo/s
+2026-12-02T07:06:02+00:00      reçu 83.9 Mo, 1.72 Mo/s
+2026-12-02T07:06:14+00:00      reçu 104.9 Mo, 1.71 Mo/s
+2026-12-02T07:06:18+00:00      ZIP écrit, essai 1/4, 111026253 octets, sha256 5acfd3b5a7bca9a8…
+2026-12-02T07:06:30+00:00      extraction : 330 nouveaux fichiers, 0 déjà présents conservés
+2026-12-02T07:06:31+00:00      329 DICOM CT lus, ImageCount 329
+2026-12-02T07:06:31+00:00  Patient C261 (validation), 329 coupes annoncées, série 1.2.840.113713.4.100.1.2.427796375412129674226212968163704
+2026-12-02T07:06:32+00:00    329 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T07:06:48+00:00    volume [329, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T07:06:48+00:00      C261 prétraité, écart LUT max 0.0 HU
+2026-12-02T07:06:48+00:00  Patient C290 (23/24), ImageCount 303, FileSize 159571886, libre 52679127040 octets.
+2026-12-02T07:07:07+00:00      reçu 21.0 Mo, 1.12 Mo/s
+2026-12-02T07:07:19+00:00      reçu 41.9 Mo, 1.37 Mo/s
+2026-12-02T07:07:36+00:00      reçu 62.9 Mo, 1.31 Mo/s
+2026-12-02T07:07:49+00:00      reçu 83.9 Mo, 1.37 Mo/s
+2026-12-02T07:07:50+00:00      ZIP écrit, essai 1/4, 86360540 octets, sha256 2fd55ab862ed3fb3…
+2026-12-02T07:08:00+00:00      extraction : 304 nouveaux fichiers, 0 déjà présents conservés
+2026-12-02T07:08:01+00:00      303 DICOM CT lus, ImageCount 303
+2026-12-02T07:08:01+00:00  Patient C290 (test), 303 coupes annoncées, série 1.2.840.113713.4.100.1.2.113304191111205095014399445840251
+2026-12-02T07:08:02+00:00    303 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T07:08:18+00:00    volume [303, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T07:08:18+00:00      C290 prétraité, écart LUT max 0.0 HU
+2026-12-02T07:08:18+00:00  Patient C295 (24/24), ImageCount 303, FileSize 159563634, libre 52438355968 octets.
+2026-12-02T07:08:47+00:00      reçu 21.0 Mo, 0.73 Mo/s
+2026-12-02T07:09:08+00:00      reçu 41.9 Mo, 0.84 Mo/s
+2026-12-02T07:09:15+00:00      reçu 62.9 Mo, 1.10 Mo/s
+2026-12-02T07:09:22+00:00      reçu 83.9 Mo, 1.30 Mo/s
+2026-12-02T07:09:30+00:00      reçu 104.9 Mo, 1.46 Mo/s
+2026-12-02T07:09:30+00:00      ZIP écrit, essai 1/4, 104991598 octets, sha256 19b15c75c896003a…
+2026-12-02T07:09:41+00:00      extraction : 304 nouveaux fichiers, 0 déjà présents conservés
+2026-12-02T07:09:42+00:00      303 DICOM CT lus, ImageCount 303
+2026-12-02T07:09:42+00:00  Patient C295 (validation), 303 coupes annoncées, série 1.2.840.113713.4.100.1.2.161539449134480846128006801318696
+2026-12-02T07:09:43+00:00    303 DICOM CT déjà extraits, égaux à ImageCount : pas de nouveau téléchargement
+2026-12-02T07:09:58+00:00    volume [303, 256, 256] écrit, DICOM conservés, ZIP présent=False, écart LUT max 0.0 HU
+2026-12-02T07:09:58+00:00      C295 prétraité, écart LUT max 0.0 HU
+2026-12-02T07:09:58+00:00  Téléchargements ciblés terminés. Contrôles disque et livrables.
+2026-12-02T07:15:12+00:00  Livrables écrits. Statut terminee. Validés 99/99. Échecs aucun. F: 52187414528 octets.

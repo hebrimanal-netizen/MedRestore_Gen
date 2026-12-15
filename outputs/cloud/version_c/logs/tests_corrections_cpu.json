@@ -1,0 +1,98 @@
+{
+  "appareil": "cpu",
+  "entrainement_lance": false,
+  "test_ouvert": false,
+  "tests": {
+    "py_compile": {
+      "statut": "reussi",
+      "detail": {
+        "fichiers": [
+          "__init__.py",
+          "checkpoint.py",
+          "dataset.py",
+          "diffusion.py",
+          "evaluer.py",
+          "losses.py",
+          "metrics.py",
+          "model.py",
+          "train.py",
+          "utils.py",
+          "validate.py"
+        ]
+      }
+    },
+    "imports_isolation": {
+      "statut": "reussi",
+      "detail": {
+        "imports_a_b": []
+      }
+    },
+    "choisir_precision_cpu": {
+      "statut": "reussi",
+      "detail": {
+        "precision": "desactive_cpu",
+        "bf16_materiel_seulement": true,
+        "lambda_contours": 0.01
+      }
+    },
+    "sobel_fp32_hors_autocast": {
+      "statut": "reussi",
+      "detail": {
+        "dtype_sobel": "torch.float32",
+        "dtype_perte": "torch.float32"
+      }
+    },
+    "metriques_et_refus_d": {
+      "statut": "reussi",
+      "detail": {
+        "erreur_contours": 0.9372093081474304,
+        "refus_sans_d": true,
+        "taux_avec_d_synthetique": 1.0,
+        "d_officiel": null
+      }
+    },
+    "evaluer_refuse_sans_flag": {
+      "statut": "reussi",
+      "detail": {
+        "code": 1,
+        "sortie": "Ã‰valuation non lancÃ©e. Le test exige --evaluation-finale, aprÃ¨s le choix sur validation."
+      }
+    },
+    "reconstruction": {
+      "statut": "reussi",
+      "detail": {
+        "erreur_max": 5.960464477539063e-08,
+        "formule": "x_hat = y + r_hat_0",
+        "split": "validation"
+      }
+    },
+    "backward_validation": {
+      "statut": "reussi",
+      "detail": {
+        "gradients": 228,
+        "finis": true,
+        "L_diff": 1.61407470703125,
+        "L_contour": 71.42510223388672,
+        "L": 2.3283257484436035,
+        "lambda_contours": 0.01,
+        "patients": [
+          "C001",
+          "C001",
+          "C001",
+          "C001"
+        ]
+      }
+    },
+    "fichiers_a_b_inchanges": {
+      "statut": "reussi",
+      "detail": {
+        "fichiers_ab_compares": 90,
+        "dataset_compares": 396,
+        "sha256_inchanges": true,
+        "mtime_inchanges": true,
+        "imports_a_b": []
+      }
+    }
+  },
+  "tous_reussis": true
+}

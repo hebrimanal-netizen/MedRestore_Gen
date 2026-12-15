@@ -1,0 +1,3 @@
+Dossier de checkpoints Version C. Aucun modèle n'a encore été entraîné.
+dernier.pt et meilleur.pt seront écrits ici uniquement après --entrainement-complet.
+Ce dossier n'appartient ni à Version A ni à Version B.

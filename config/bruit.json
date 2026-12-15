@@ -1,0 +1,91 @@
+{
+  "patient_id": "C219",
+  "index_dans_npy": 172,
+  "une_seule_coupe": true,
+  "n0_reference": 27000,
+  "n0_statut": "initial_non_valide",
+  "doses": [
+    {
+      "dose_code": 25,
+      "N0": 6750,
+      "graine": [
+        42,
+        219,
+        172,
+        25
+      ]
+    },
+    {
+      "dose_code": 10,
+      "N0": 2700,
+      "graine": [
+        42,
+        219,
+        172,
+        10
+      ]
+    }
+  ],
+  "mu_eau_cm_inv": 0.2,
+  "espacement_ligne_apres_mm": 1.40625,
+  "espacement_colonne_apres_mm": 1.40625,
+  "pas_cm": 0.140625,
+  "theta": {
+    "debut": 0,
+    "fin": 180,
+    "n": 360,
+    "endpoint": false,
+    "unite": "degres"
+  },
+  "circle": false,
+  "masque_circulaire_applique": false,
+  "regle_circle": {
+    "taille_coin": 8,
+    "seuil_coin_x": 0.05,
+    "seuil_fraction_exterieur": 0.01,
+    "coins_8x8": {
+      "haut_gauche": {
+        "min": 0.0,
+        "max": 0.022437499836087227,
+        "moyenne": 0.007388166242890293
+      },
+      "haut_droit": {
+        "min": 0.0,
+        "max": 0.02107812464237213,
+        "moyenne": 0.005832013819599524
+      },
+      "bas_gauche": {
+        "min": 0.0,
+        "max": 0.6124609708786011,
+        "moyenne": 0.169745449515176
+      },
+      "bas_droit": {
+        "min": 0.0,
+        "max": 0.6140937209129333,
+        "moyenne": 0.1032243647314317
+      }
+    },
+    "fraction_exterieur_sup_seuil": 0.2604750088621056
+  },
+  "radon": {
+    "preserve_range": true,
+    "circle": false
+  },
+  "iradon": {
+    "filter_name": "ramp",
+    "output_size": 256,
+    "interpolation": "linear",
+    "circle": false,
+    "preserve_range": true
+  },
+  "formules": {
+    "HU": "x*2000-1000",
+    "mu_rel": "max(HU/1000+1, 0)",
+    "f": "mu_rel*mu_eau*pas_cm",
+    "p_bruite": "-log(maximum(counts,1)/N0)",
+    "retour": "mu_rel clip >=0, HU, fenetre [-1000,1000], (HU+1000)/2000 clip [0,1]"
+  },
+  "graine": "default_rng(SeedSequence([42, 219, 172, dose_code]))",
+  "approximation": "mu_rel = max(HU/1000+1, 0), f = mu_rel*mu_eau*pas_cm. Pas une calibration.",
+  "data_range_psnr_ssim": 1.0
+}

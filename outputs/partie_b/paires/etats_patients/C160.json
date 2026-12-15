@@ -1,0 +1,13 @@
+{
+  "patient_id": "C160",
+  "termine": true,
+  "generation_complete_cohorte": false,
+  "n_coupes": 315,
+  "split": "train",
+  "schema": "lignes_index",
+  "fichiers": {
+    "dose25": "F:\\MedRestore_Gen\\outputs\\partie_b\\paires\\y\\dose25\\C160.npy",
+    "dose10": "F:\\MedRestore_Gen\\outputs\\partie_b\\paires\\y\\dose10\\C160.npy"
+  },
+  "utc": "2026-12-06T21:32:44.735683+00:00"
+}

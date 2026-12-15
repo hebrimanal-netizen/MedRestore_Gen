@@ -1,0 +1,19 @@
+{
+  "id": "hebrimanal/medrestore-va-train",
+  "title": "MedRestore VA Train",
+  "code_file": "lancer_kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "machine_shape": "NvidiaTeslaT4",
+  "docker_image": "gcr.io/kaggle-gpu-images/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "docker_image_pinning_type": "latest",
+  "dataset_sources": [
+    "hebrimanal/medrestore-va-train-val"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

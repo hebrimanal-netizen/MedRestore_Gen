@@ -1,0 +1,532 @@
+{
+  "parametres": {
+    "data_range": 1.0,
+    "psnr": "skimage.metrics.peak_signal_noise_ratio(clean, dose, data_range=1.0)",
+    "ssim": "skimage.metrics.structural_similarity(clean, dose, data_range=1.0)",
+    "rmse": "sqrt(mean((dose - clean)**2)) sur l'image normalisée",
+    "N0_dose25": 6750,
+    "N0_dose10": 2700,
+    "N0_manifeste_echantillon": [
+      [
+        "10",
+        2700
+      ],
+      [
+        "25",
+        6750
+      ]
+    ],
+    "mu_eau_cm_inv": 0.2,
+    "theta": "linspace(0, 180, 360, endpoint=False)",
+    "reconstruction": "iradon ramp, output_size 256, interpolation linear, circle False, clip [0, 1]",
+    "hu_fenetre": [
+      -1000,
+      1000
+    ],
+    "normalisation": "x = (HU + 1000) / 2000",
+    "ecart_type": "écart-type échantillon, ddof=1",
+    "test": "Wilcoxon bilatéral sur les moyennes par patient, dose25 contre dose10. Pas un test coupe par coupe. Pas de correction de multiplicité.",
+    "precision_json": "flottants des statistiques arrondis a 8 decimales ; p-values de Wilcoxon conservees en precision scipy, car un arrondi a 8 decimales les annulait"
+  },
+  "couverture": {
+    "patients_complets_lus": 34,
+    "patients_echantillon_lus": 64,
+    "patients_alignes": 98,
+    "coupes_complets_alignees": 11011,
+    "coupes_echantillon_alignees": 6400,
+    "echantillon_formes_100": true,
+    "total_coupes_alignees": 17411,
+    "paires_evaluees_dose25": 17411,
+    "paires_evaluees_dose10": 17411,
+    "images_simulees_evaluees": 34822,
+    "patients_exclus": [],
+    "coupes_exclues": 0,
+    "detail_coupes_exclues": [],
+    "recouvrement_groupes": [],
+    "c158_dans_les_volumes": false,
+    "c158_split": "train",
+    "fichiers_partiels_non_comptes": [
+      "C157.npy.part",
+      "C157.npy.part"
+    ],
+    "couverture_98_patients_associes": true,
+    "duree_passage_secondes": 879.937,
+    "voxels_hors_0_1": {
+      "clean": 0,
+      "dose25": 0,
+      "dose10": 0
+    }
+  },
+  "statistiques": {
+    "par_dose": {
+      "dose25": {
+        "psnr": {
+          "n": 17411,
+          "moyenne": 23.28326837,
+          "mediane": 23.87195897,
+          "ecart_type": 3.89959447,
+          "min": 13.73659716,
+          "max": 45.69168793
+        },
+        "ssim": {
+          "n": 17411,
+          "moyenne": 0.415144,
+          "mediane": 0.42355291,
+          "ecart_type": 0.15720599,
+          "min": 0.09651658,
+          "max": 0.917485
+        },
+        "rmse": {
+          "n": 17411,
+          "moyenne": 0.07600237,
+          "mediane": 0.06403273,
+          "ecart_type": 0.03643857,
+          "min": 0.00519297,
+          "max": 0.20566962
+        }
+      },
+      "dose10": {
+        "psnr": {
+          "n": 17411,
+          "moyenne": 19.92669837,
+          "mediane": 20.09254408,
+          "ecart_type": 3.54524624,
+          "min": 12.85379853,
+          "max": 41.84868332
+        },
+        "ssim": {
+          "n": 17411,
+          "moyenne": 0.28894648,
+          "mediane": 0.28228382,
+          "ecart_type": 0.12498026,
+          "min": 0.07118647,
+          "max": 0.81674934
+        },
+        "rmse": {
+          "n": 17411,
+          "moyenne": 0.10947494,
+          "mediane": 0.0989402,
+          "ecart_type": 0.04466048,
+          "min": 0.00808287,
+          "max": 0.22767224
+        }
+      }
+    },
+    "par_groupe_et_dose": {
+      "complet": {
+        "dose25": {
+          "psnr": {
+            "n": 11011,
+            "moyenne": 23.09357062,
+            "mediane": 23.77522162,
+            "ecart_type": 4.00378007,
+            "min": 13.73659716,
+            "max": 45.69168793
+          },
+          "ssim": {
+            "n": 11011,
+            "moyenne": 0.41009209,
+            "mediane": 0.42016329,
+            "ecart_type": 0.15810714,
+            "min": 0.10256456,
+            "max": 0.917485
+          },
+          "rmse": {
+            "n": 11011,
+            "moyenne": 0.07810806,
+            "mediane": 0.06474987,
+            "ecart_type": 0.03839952,
+            "min": 0.00519297,
+            "max": 0.20566962
+          }
+        },
+        "dose10": {
+          "psnr": {
+            "n": 11011,
+            "moyenne": 19.819364,
+            "mediane": 20.04303257,
+            "ecart_type": 3.55539482,
+            "min": 12.85379853,
+            "max": 41.84868332
+          },
+          "ssim": {
+            "n": 11011,
+            "moyenne": 0.28580995,
+            "mediane": 0.27985232,
+            "ecart_type": 0.12392991,
+            "min": 0.07118647,
+            "max": 0.81674934
+          },
+          "rmse": {
+            "n": 11011,
+            "moyenne": 0.11088019,
+            "mediane": 0.09950579,
+            "ecart_type": 0.04540389,
+            "min": 0.00808287,
+            "max": 0.22767224
+          }
+        }
+      },
+      "echantillon": {
+        "dose25": {
+          "psnr": {
+            "n": 6400,
+            "moyenne": 23.60963742,
+            "mediane": 24.01607383,
+            "ecart_type": 3.69107054,
+            "min": 14.32064644,
+            "max": 35.14570819
+          },
+          "ssim": {
+            "n": 6400,
+            "moyenne": 0.42383567,
+            "mediane": 0.4310779,
+            "ecart_type": 0.15527143,
+            "min": 0.09651658,
+            "max": 0.80549363
+          },
+          "rmse": {
+            "n": 6400,
+            "moyenne": 0.0723796,
+            "mediane": 0.06297908,
+            "ecart_type": 0.03247643,
+            "min": 0.01748697,
+            "max": 0.19229486
+          }
+        },
+        "dose10": {
+          "psnr": {
+            "n": 6400,
+            "moyenne": 20.11136379,
+            "mediane": 20.21442125,
+            "ecart_type": 3.52034328,
+            "min": 13.20179889,
+            "max": 31.79936333
+          },
+          "ssim": {
+            "n": 6400,
+            "moyenne": 0.29434277,
+            "mediane": 0.28688193,
+            "ecart_type": 0.12659499,
+            "min": 0.07480254,
+            "max": 0.66200503
+          },
+          "rmse": {
+            "n": 6400,
+            "moyenne": 0.10705725,
+            "mediane": 0.09756161,
+            "ecart_type": 0.0432484,
+            "min": 0.02570584,
+            "max": 0.21873086
+          }
+        }
+      }
+    },
+    "par_split_et_dose": {
+      "train": {
+        "dose25": {
+          "psnr": {
+            "n": 14411,
+            "moyenne": 23.25913887,
+            "mediane": 23.94220821,
+            "ecart_type": 3.98214097,
+            "min": 13.73659716,
+            "max": 45.69168793
+          },
+          "ssim": {
+            "n": 14411,
+            "moyenne": 0.4151198,
+            "mediane": 0.42444758,
+            "ecart_type": 0.1595383,
+            "min": 0.09651658,
+            "max": 0.917485
+          },
+          "rmse": {
+            "n": 14411,
+            "moyenne": 0.07656839,
+            "mediane": 0.06351694,
+            "ecart_type": 0.03758477,
+            "min": 0.00519297,
+            "max": 0.20566962
+          }
+        },
+        "dose10": {
+          "psnr": {
+            "n": 14411,
+            "moyenne": 19.94677022,
+            "mediane": 20.16464903,
+            "ecart_type": 3.58333731,
+            "min": 12.85379853,
+            "max": 41.84868332
+          },
+          "ssim": {
+            "n": 14411,
+            "moyenne": 0.28973099,
+            "mediane": 0.28265196,
+            "ecart_type": 0.12639195,
+            "min": 0.07118647,
+            "max": 0.81674934
+          },
+          "rmse": {
+            "n": 14411,
+            "moyenne": 0.10942562,
+            "mediane": 0.09812226,
+            "ecart_type": 0.04522457,
+            "min": 0.00808287,
+            "max": 0.22767224
+          }
+        }
+      },
+      "validation": {
+        "dose25": {
+          "psnr": {
+            "n": 1500,
+            "moyenne": 23.7774129,
+            "mediane": 24.16219136,
+            "ecart_type": 3.46518984,
+            "min": 15.43601551,
+            "max": 31.06377532
+          },
+          "ssim": {
+            "n": 1500,
+            "moyenne": 0.43405622,
+            "mediane": 0.44460025,
+            "ecart_type": 0.14556687,
+            "min": 0.12860645,
+            "max": 0.75725317
+          },
+          "rmse": {
+            "n": 1500,
+            "moyenne": 0.07016251,
+            "mediane": 0.06192848,
+            "ecart_type": 0.02905809,
+            "min": 0.02797765,
+            "max": 0.16912166
+          }
+        },
+        "dose10": {
+          "psnr": {
+            "n": 1500,
+            "moyenne": 20.18418374,
+            "mediane": 20.34792339,
+            "ecart_type": 3.39942502,
+            "min": 13.44977272,
+            "max": 28.03813482
+          },
+          "ssim": {
+            "n": 1500,
+            "moyenne": 0.30051838,
+            "mediane": 0.30249241,
+            "ecart_type": 0.11949122,
+            "min": 0.08883106,
+            "max": 0.6081817
+          },
+          "rmse": {
+            "n": 1500,
+            "moyenne": 0.1055583,
+            "mediane": 0.09607361,
+            "ecart_type": 0.04095708,
+            "min": 0.03963631,
+            "max": 0.2125746
+          }
+        }
+      },
+      "test": {
+        "dose25": {
+          "psnr": {
+            "n": 1500,
+            "moyenne": 23.02094401,
+            "mediane": 23.01496362,
+            "ecart_type": 3.44285695,
+            "min": 15.52359129,
+            "max": 35.14570819
+          },
+          "ssim": {
+            "n": 1500,
+            "moyenne": 0.39646434,
+            "mediane": 0.3938448,
+            "ecart_type": 0.14304551,
+            "min": 0.12063874,
+            "max": 0.80549363
+          },
+          "rmse": {
+            "n": 1500,
+            "moyenne": 0.07640429,
+            "mediane": 0.07067272,
+            "ecart_type": 0.03098296,
+            "min": 0.01748697,
+            "max": 0.16742505
+          }
+        },
+        "dose10": {
+          "psnr": {
+            "n": 1500,
+            "moyenne": 19.476376,
+            "mediane": 19.30384146,
+            "ecart_type": 3.27334524,
+            "min": 13.3660086,
+            "max": 31.79936333
+          },
+          "ssim": {
+            "n": 1500,
+            "moyenne": 0.26983755,
+            "mediane": 0.25989507,
+            "ecart_type": 0.11430763,
+            "min": 0.07712525,
+            "max": 0.64769796
+          },
+          "rmse": {
+            "n": 1500,
+            "moyenne": 0.11386547,
+            "mediane": 0.10834477,
+            "ecart_type": 0.04233453,
+            "min": 0.02570584,
+            "max": 0.21463452
+          }
+        }
+      }
+    }
+  },
+  "wilcoxon_moyennes_patient": {
+    "global": {
+      "n_patients": 98,
+      "tests": {
+        "psnr": {
+          "statistique": 0.0,
+          "p_value": 8.33039747348591e-18,
+          "moyenne_difference_patient": 3.4256811,
+          "mediane_difference_patient": 3.45885358
+        },
+        "ssim": {
+          "statistique": 0.0,
+          "p_value": 8.33039747348591e-18,
+          "moyenne_difference_patient": 0.12759909,
+          "mediane_difference_patient": 0.13082813
+        },
+        "rmse": {
+          "statistique": 0.0,
+          "p_value": 8.33039747348591e-18,
+          "moyenne_difference_patient": -0.03408376,
+          "mediane_difference_patient": -0.03365049
+        }
+      }
+    },
+    "complet": {
+      "n_patients": 34,
+      "tests": {
+        "psnr": {
+          "statistique": 0.0,
+          "p_value": 1.1641532182693481e-10,
+          "moyenne_difference_patient": 3.28903634,
+          "mediane_difference_patient": 3.3690308
+        },
+        "ssim": {
+          "statistique": 0.0,
+          "p_value": 1.1641532182693481e-10,
+          "moyenne_difference_patient": 0.1240343,
+          "mediane_difference_patient": 0.12740597
+        },
+        "rmse": {
+          "statistique": 0.0,
+          "p_value": 1.1641532182693481e-10,
+          "moyenne_difference_patient": -0.03296585,
+          "mediane_difference_patient": -0.03335843
+        }
+      }
+    },
+    "echantillon": {
+      "n_patients": 64,
+      "tests": {
+        "psnr": {
+          "statistique": 0.0,
+          "p_value": 3.5254980732707397e-12,
+          "moyenne_difference_patient": 3.49827363,
+          "mediane_difference_patient": 3.5354047
+        },
+        "ssim": {
+          "statistique": 0.0,
+          "p_value": 3.5254980732707397e-12,
+          "moyenne_difference_patient": 0.12949289,
+          "mediane_difference_patient": 0.13171274
+        },
+        "rmse": {
+          "statistique": 0.0,
+          "p_value": 3.5254980732707397e-12,
+          "moyenne_difference_patient": -0.03467766,
+          "mediane_difference_patient": -0.03368458
+        }
+      }
+    },
+    "par_split": {
+      "train": {
+        "n_patients": 68,
+        "tests": {
+          "psnr": {
+            "statistique": 0.0,
+            "p_value": 7.64105456650688e-13,
+            "moyenne_difference_patient": 3.36249691,
+            "mediane_difference_patient": 3.3850745
+          },
+          "ssim": {
+            "statistique": 0.0,
+            "p_value": 7.64105456650688e-13,
+            "moyenne_difference_patient": 0.12650356,
+            "mediane_difference_patient": 0.12895437
+          },
+          "rmse": {
+            "statistique": 0.0,
+            "p_value": 7.64105456650688e-13,
+            "moyenne_difference_patient": -0.03304933,
+            "mediane_difference_patient": -0.0329188
+          }
+        }
+      },
+      "validation": {
+        "n_patients": 15,
+        "tests": {
+          "psnr": {
+            "statistique": 0.0,
+            "p_value": 6.103515625e-05,
+            "moyenne_difference_patient": 3.59322917,
+            "mediane_difference_patient": 3.65618653
+          },
+          "ssim": {
+            "statistique": 0.0,
+            "p_value": 6.103515625e-05,
+            "moyenne_difference_patient": 0.13353784,
+            "mediane_difference_patient": 0.13545581
+          },
+          "rmse": {
+            "statistique": 0.0,
+            "p_value": 6.103515625e-05,
+            "moyenne_difference_patient": -0.03539579,
+            "mediane_difference_patient": -0.03594144
+          }
+        }
+      },
+      "test": {
+        "n_patients": 15,
+        "tests": {
+          "psnr": {
+            "statistique": 0.0,
+            "p_value": 6.103515625e-05,
+            "moyenne_difference_patient": 3.54456801,
+            "mediane_difference_patient": 3.63547707
+          },
+          "ssim": {
+            "statistique": 0.0,
+            "p_value": 6.103515625e-05,
+            "moyenne_difference_patient": 0.12662679,
+            "mediane_difference_patient": 0.13092001
+          },
+          "rmse": {
+            "statistique": 0.0,
+            "p_value": 6.103515625e-05,
+            "moyenne_difference_patient": -0.03746118,
+            "mediane_difference_patient": -0.03565927
+          }
+        }
+      }
+    }
+  }
+}

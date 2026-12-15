@@ -1,0 +1,19 @@
+{
+  "statut": "en_cours",
+  "patients_termines": 34,
+  "patients_attendus": 99,
+  "coupes_terminees": 11011,
+  "coupes_attendues": 32073,
+  "fichiers_dose25": 34,
+  "fichiers_dose10": 34,
+  "dernier": "C296",
+  "utc": "2026-12-08T08:34:45.215725+00:00",
+  "generation_complete_cohorte": false,
+  "patients_exclus_en_attente": {
+    "C158": {
+      "statut": "EXCLU_EN_ATTENTE",
+      "motif": "exclu par --exclure, en attente de décision scientifique"
+    }
+  },
+  "patients_en_echec": {}
+}

@@ -1,0 +1,81 @@
+{
+  "appareil": "cpu",
+  "cuda": false,
+  "equations": {
+    "pas": 1000,
+    "beta_0": 9.999999747378752e-05,
+    "beta_dernier": 0.019999999552965164,
+    "alpha_bar_0": 0.9998999834060669,
+    "alpha_bar_dernier": 4.0358307160204276e-05,
+    "perte_identite": 1.0144034624099731,
+    "forme_ddpm": [
+      1,
+      1,
+      8,
+      8
+    ],
+    "forme_ddim": [
+      1,
+      1,
+      8,
+      8
+    ]
+  },
+  "coupes_index": 17411,
+  "coupes_train": 14411,
+  "coupes_validation": 1500,
+  "patients_train": 68,
+  "patients_validation": 15,
+  "patients_test_non_charges": 15,
+  "parametres": 5908321,
+  "forme_lot": [
+    1,
+    128,
+    128
+  ],
+  "patient_lot": "C002",
+  "indice_lot": 0,
+  "groupe_lot": "complet",
+  "pertes_trois_pas": [
+    1.621748685836792,
+    1.415692925453186,
+    1.2650136947631836
+  ],
+  "pertes_validation": {
+    "dose25": 1.1862579584121704,
+    "toutes": 1.1927099823951721,
+    "dose10": 1.1991620063781738
+  },
+  "echantillon_ddpm_T8": {
+    "psnr": 7.2022435026104334,
+    "ssim": 0.005751150067186689,
+    "rmse": 0.4364030957221985,
+    "finie": true,
+    "forme": [
+      1,
+      1,
+      128,
+      128
+    ]
+  },
+  "duree_ddpm_T8_s": 2.86133990000053,
+  "echantillon_ddim_4_sur_T1000": {
+    "psnr": 7.558416916051305,
+    "ssim": 0.00366514092647624,
+    "rmse": 0.41886991262435913,
+    "finie": true,
+    "forme": [
+      1,
+      1,
+      128,
+      128
+    ]
+  },
+  "duree_ddim_s": 1.5567990999988979,
+  "reprise_poids": true,
+  "meilleur_precedent": true,
+  "echeance_horaire": true,
+  "arret_precoce": true,
+  "figure": "F:\\MedRestore_Gen\\outputs\\partie_c\\version_a\\figures\\fumee_clean_bruitee_restauree.png",
+  "entrainement_complet": false
+}

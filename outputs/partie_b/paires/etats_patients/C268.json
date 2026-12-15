@@ -1,0 +1,13 @@
+{
+  "patient_id": "C268",
+  "termine": true,
+  "generation_complete_cohorte": false,
+  "n_coupes": 370,
+  "split": "train",
+  "schema": "lignes_index",
+  "fichiers": {
+    "dose25": "F:\\MedRestore_Gen\\outputs\\partie_b\\paires\\y\\dose25\\C268.npy",
+    "dose10": "F:\\MedRestore_Gen\\outputs\\partie_b\\paires\\y\\dose10\\C268.npy"
+  },
+  "utc": "2026-12-07T11:13:41.861470+00:00"
+}

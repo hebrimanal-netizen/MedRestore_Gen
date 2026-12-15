@@ -1,0 +1,7 @@
+﻿TEMP=F:\MedRestore_Gen\temp
+TMP=F:\MedRestore_Gen\temp
+gettempdir=F:\MedRestore_Gen\temp
+MPL=F:\MedRestore_Gen\outputs\logs\tmp
+C_AVANT=264712192
+C_APRES_TEST=264704000
+F_AVANT=51596750848

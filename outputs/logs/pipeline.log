@@ -1,0 +1,1722 @@
+Début partie A. Libre F: 79149195264 octets. Python 3.11.9. numpy 2.4.6, pydicom 3.0.2, pillow 12.3.0, matplotlib 3.11.2
+Contrôle algébrique : conforme
+Interrogation du catalogue public LDCT...
+Partition gelée : {'train': 69, 'validation': 15, 'test': 15}
+Patient C219 (train), série 1.2.840.113713.4.100.1.2.621301228127713668110547010400225, 344 coupes annoncées
+  espace libre avant téléchargement : 79149010944 octets, besoin estimé 502479136 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 121.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.621301228127713668110547010400225
+  lecture 1/344
+  lecture 26/344
+  lecture 51/344
+  lecture 76/344
+  lecture 101/344
+  lecture 126/344
+  lecture 151/344
+  lecture 176/344
+  lecture 201/344
+  lecture 226/344
+  lecture 251/344
+  lecture 276/344
+  lecture 301/344
+  lecture 326/344
+PATIENT_OK C219 part=train dicom=344 enregistrees=344 npy_octets=90177664 libre_octets=78876033024
+Patient C001 (validation), série 1.2.840.113713.4.100.1.2.719060684113555115309634524032775, 314 coupes annoncées
+  espace libre avant téléchargement : 78876033024 octets, besoin estimé 463054344 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 88.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.719060684113555115309634524032775
+  lecture 1/314
+  lecture 26/314
+  lecture 51/314
+  lecture 76/314
+  lecture 101/314
+  lecture 126/314
+  lecture 151/314
+  lecture 176/314
+  lecture 201/314
+  lecture 226/314
+  lecture 251/314
+  lecture 276/314
+  lecture 301/314
+PATIENT_OK C001 part=validation dicom=314 enregistrees=314 npy_octets=82313344 libre_octets=78626938880
+Patient C012 (test), série 1.2.840.113713.4.100.1.2.209025642610450817922674359193580, 351 coupes annoncées
+  espace libre avant téléchargement : 78626938880 octets, besoin estimé 511685096 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 114.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.209025642610450817922674359193580
+  lecture 1/351
+  lecture 26/351
+  lecture 51/351
+  lecture 76/351
+  lecture 101/351
+  lecture 126/351
+  lecture 151/351
+  lecture 176/351
+  lecture 201/351
+  lecture 226/351
+  lecture 251/351
+  lecture 276/351
+  lecture 301/351
+  lecture 326/351
+  lecture 351/351
+PATIENT_OK C012 part=test dicom=351 enregistrees=351 npy_octets=92012672 libre_octets=78348484608
+Patient C180 (train), série 1.2.840.113713.4.100.1.2.137028257812958981309207699782144, 347 coupes annoncées
+  espace libre avant téléchargement : 78348484608 octets, besoin estimé 506443160 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 98.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.137028257812958981309207699782144
+  lecture 1/347
+  lecture 26/347
+  lecture 51/347
+  lecture 76/347
+  lecture 101/347
+  lecture 126/347
+  lecture 151/347
+  lecture 176/347
+  lecture 201/347
+  lecture 226/347
+  lecture 251/347
+  lecture 276/347
+  lecture 301/347
+  lecture 326/347
+PATIENT_OK C180 part=train dicom=347 enregistrees=347 npy_octets=90964096 libre_octets=78073274368
+Patient C267 (train), série 1.2.840.113713.4.100.1.2.131522482912143271517793212242223, 333 coupes annoncées
+  espace libre avant téléchargement : 78073274368 octets, besoin estimé 488007256 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 118.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.131522482912143271517793212242223
+  lecture 1/333
+  lecture 26/333
+  lecture 51/333
+  lecture 76/333
+  lecture 101/333
+  lecture 126/333
+  lecture 151/333
+  lecture 176/333
+  lecture 201/333
+  lecture 226/333
+  lecture 251/333
+  lecture 276/333
+  lecture 301/333
+  lecture 326/333
+PATIENT_OK C267 part=train dicom=333 enregistrees=333 npy_octets=87294080 libre_octets=77809008640
+Patient C027 (train), série 1.2.840.113713.4.100.1.2.257266627111133439114157152103450, 298 coupes annoncées
+  espace libre avant téléchargement : 77809008640 octets, besoin estimé 441973748 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 98.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.257266627111133439114157152103450
+  lecture 1/298
+  lecture 26/298
+  lecture 51/298
+  lecture 76/298
+  lecture 101/298
+  lecture 126/298
+  lecture 151/298
+  lecture 176/298
+  lecture 201/298
+  lecture 226/298
+  lecture 251/298
+  lecture 276/298
+PATIENT_OK C027 part=train dicom=298 enregistrees=298 npy_octets=78119040 libre_octets=77571956736
+Patient C115 (train), série 1.2.840.113713.4.100.1.2.235607282513978999415315608941443, 287 coupes annoncées
+  espace libre avant téléchargement : 77571952640 octets, besoin estimé 427521524 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 80.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.235607282513978999415315608941443
+  lecture 1/287
+  lecture 26/287
+  lecture 51/287
+  lecture 76/287
+  lecture 101/287
+  lecture 126/287
+  lecture 151/287
+  lecture 176/287
+  lecture 201/287
+  lecture 226/287
+  lecture 251/287
+  lecture 276/287
+PATIENT_OK C115 part=train dicom=287 enregistrees=287 npy_octets=75235456 libre_octets=77344251904
+Patient C098 (train), série 1.2.840.113713.4.100.1.2.387356844512134604137219094022023, 299 coupes annoncées
+  espace libre avant téléchargement : 77344251904 octets, besoin estimé 443301744 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 83.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.387356844512134604137219094022023
+  lecture 1/299
+  lecture 26/299
+  lecture 51/299
+  lecture 76/299
+  lecture 101/299
+  lecture 126/299
+  lecture 151/299
+  lecture 176/299
+  lecture 201/299
+  lecture 226/299
+  lecture 251/299
+  lecture 276/299
+PATIENT_OK C098 part=train dicom=299 enregistrees=299 npy_octets=78381184 libre_octets=77108056064
+Patient C002 (train), série 1.2.840.113713.4.100.1.2.313767519612442010219922297622038, 280 coupes annoncées
+  espace libre avant téléchargement : 77108056064 octets, besoin estimé 418303592 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 95.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.313767519612442010219922297622038
+  lecture 1/280
+  lecture 26/280
+  lecture 51/280
+  lecture 76/280
+  lecture 101/280
+  lecture 126/280
+  lecture 151/280
+  lecture 176/280
+  lecture 201/280
+  lecture 226/280
+  lecture 251/280
+  lecture 276/280
+PATIENT_OK C002 part=train dicom=280 enregistrees=280 npy_octets=73400448 libre_octets=76885766144
+Patient C224 (train), série 1.2.840.113713.4.100.1.2.726469688125456121254815581214371, 332 coupes annoncées
+  espace libre avant téléchargement : 76885766144 octets, besoin estimé 486691660 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 112.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.726469688125456121254815581214371
+  lecture 1/332
+  lecture 26/332
+  lecture 51/332
+  lecture 76/332
+  lecture 101/332
+  lecture 126/332
+  lecture 151/332
+  lecture 176/332
+  lecture 201/332
+  lecture 226/332
+  lecture 251/332
+  lecture 276/332
+  lecture 301/332
+  lecture 326/332
+PATIENT_OK C224 part=train dicom=332 enregistrees=332 npy_octets=87031936 libre_octets=76622315520
+Patient C050 (train), série 1.2.840.113713.4.100.1.2.398710534012550405217812294984094, 394 coupes annoncées
+  espace libre avant téléchargement : 76622315520 octets, besoin estimé 568246252 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 124.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.398710534012550405217812294984094
+  lecture 1/394
+  lecture 26/394
+  lecture 51/394
+  lecture 76/394
+  lecture 101/394
+  lecture 126/394
+  lecture 151/394
+  lecture 176/394
+  lecture 201/394
+  lecture 226/394
+  lecture 251/394
+  lecture 276/394
+  lecture 301/394
+  lecture 326/394
+  lecture 351/394
+  lecture 376/394
+PATIENT_OK C050 part=train dicom=394 enregistrees=394 npy_octets=103284864 libre_octets=76309278720
+Patient C182 (train), série 1.2.840.113713.4.100.1.2.346027513712205900737483805911832, 274 coupes annoncées
+  espace libre avant téléchargement : 76309278720 octets, besoin estimé 410424632 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 75.5 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.346027513712205900737483805911832
+  lecture 1/274
+  lecture 26/274
+  lecture 51/274
+  lecture 76/274
+  lecture 101/274
+  lecture 126/274
+  lecture 151/274
+  lecture 176/274
+  lecture 201/274
+  lecture 226/274
+  lecture 251/274
+PATIENT_OK C182 part=train dicom=274 enregistrees=274 npy_octets=71827584 libre_octets=76091867136
+Patient C238 (train), série 1.2.840.113713.4.100.1.2.819630896133178165313655155203044, 229 coupes annoncées
+  espace libre avant téléchargement : 76091867136 octets, besoin estimé 351230364 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 63.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.819630896133178165313655155203044
+  lecture 1/229
+  lecture 26/229
+  lecture 51/229
+  lecture 76/229
+  lecture 101/229
+  lecture 126/229
+  lecture 151/229
+  lecture 176/229
+  lecture 201/229
+  lecture 226/229
+PATIENT_OK C238 part=train dicom=229 enregistrees=229 npy_octets=60031104 libre_octets=75910078464
+Patient C030 (train), série 1.2.840.113713.4.100.1.2.258662068711022721136295479642665, 303 coupes annoncées
+  espace libre avant téléchargement : 75910078464 octets, besoin estimé 448636976 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 89.5 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.258662068711022721136295479642665
+  lecture 1/303
+  lecture 26/303
+  lecture 51/303
+  lecture 76/303
+  lecture 101/303
+  lecture 126/303
+  lecture 151/303
+  lecture 176/303
+  lecture 201/303
+  lecture 226/303
+  lecture 251/303
+  lecture 276/303
+  lecture 301/303
+PATIENT_OK C030 part=train dicom=303 enregistrees=303 npy_octets=79429760 libre_octets=75669405696
+Patient C160 (train), série 1.2.840.113713.4.100.1.2.328238847312169938523329808662968, 315 coupes annoncées
+  espace libre avant téléchargement : 75669405696 octets, besoin estimé 464335276 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 106.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.328238847312169938523329808662968
+  lecture 1/315
+  lecture 26/315
+  lecture 51/315
+  lecture 76/315
+  lecture 101/315
+  lecture 126/315
+  lecture 151/315
+  lecture 176/315
+  lecture 201/315
+  lecture 226/315
+  lecture 251/315
+  lecture 276/315
+  lecture 301/315
+PATIENT_OK C160 part=train dicom=315 enregistrees=315 npy_octets=82575488 libre_octets=74657902592
+Patient C266 (train), série 1.2.840.113713.4.100.1.2.855930458105006257191647122733494, 331 coupes annoncées
+  espace libre avant téléchargement : 74657890304 octets, besoin estimé 485399148 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 91.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.855930458105006257191647122733494
+  lecture 1/331
+  lecture 26/331
+  lecture 51/331
+  lecture 76/331
+  lecture 101/331
+  lecture 126/331
+  lecture 151/331
+  lecture 176/331
+  lecture 201/331
+  lecture 226/331
+  lecture 251/331
+  lecture 276/331
+  lecture 301/331
+  lecture 326/331
+PATIENT_OK C266 part=train dicom=331 enregistrees=331 npy_octets=86769792 libre_octets=73748787200
+Patient C158 (train), série 1.2.840.113713.4.100.1.2.295243655811811801628361565740123, 363 coupes annoncées
+  espace libre avant téléchargement : 73748553728 octets, besoin estimé 527472524 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 119.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.295243655811811801628361565740123
+  lecture 1/363
+  lecture 26/363
+  lecture 51/363
+  lecture 76/363
+  lecture 101/363
+  lecture 126/363
+  lecture 151/363
+  lecture 176/363
+  lecture 201/363
+  lecture 226/363
+  lecture 251/363
+  lecture 276/363
+  lecture 301/363
+  lecture 326/363
+  lecture 351/363
+PATIENT_OK C158 part=train dicom=363 enregistrees=363 npy_octets=95158400 libre_octets=73404227584
+Patient C268 (train), série 1.2.840.113713.4.100.1.2.164313718211784072633742516941559, 370 coupes annoncées
+  espace libre avant téléchargement : 73404223488 octets, besoin estimé 536677656 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 123.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.164313718211784072633742516941559
+  lecture 1/370
+  lecture 26/370
+  lecture 51/370
+  lecture 76/370
+  lecture 101/370
+  lecture 126/370
+  lecture 151/370
+  lecture 176/370
+  lecture 201/370
+  lecture 226/370
+  lecture 251/370
+  lecture 276/370
+  lecture 301/370
+  lecture 326/370
+  lecture 351/370
+PATIENT_OK C268 part=train dicom=370 enregistrees=370 npy_octets=96993408 libre_octets=73110163456
+Patient C155 (train), série 1.2.840.113713.4.100.1.2.271391191011123972429578600193805, 274 coupes annoncées
+  espace libre avant téléchargement : 73110163456 octets, besoin estimé 410415828 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 77.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.271391191011123972429578600193805
+  lecture 1/274
+  lecture 26/274
+  lecture 51/274
+  lecture 76/274
+  lecture 101/274
+  lecture 126/274
+  lecture 151/274
+  lecture 176/274
+  lecture 201/274
+  lecture 226/274
+  lecture 251/274
+PATIENT_OK C155 part=train dicom=274 enregistrees=274 npy_octets=71827584 libre_octets=72891953152
+Patient C130 (train), série 1.2.840.113713.4.100.1.2.221186158511789440634602014030091, 379 coupes annoncées
+  espace libre avant téléchargement : 72891953152 octets, besoin estimé 548518380 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 124.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.221186158511789440634602014030091
+  lecture 1/379
+  lecture 26/379
+  lecture 51/379
+  lecture 76/379
+  lecture 101/379
+  lecture 126/379
+  lecture 151/379
+  lecture 176/379
+  lecture 201/379
+  lecture 226/379
+  lecture 251/379
+  lecture 276/379
+  lecture 301/379
+  lecture 326/379
+  lecture 351/379
+  lecture 376/379
+PATIENT_OK C130 part=train dicom=379 enregistrees=379 npy_octets=99352704 libre_octets=72591024128
+Patient C193 (train), série 1.2.840.113713.4.100.1.2.109930339711772912328483675443193, 365 coupes annoncées
+  espace libre avant téléchargement : 72591024128 octets, besoin estimé 530101948 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  reçu 126 Mo
+  téléchargement terminé, essai 1, 127.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.109930339711772912328483675443193
+  lecture 1/365
+  lecture 26/365
+  lecture 51/365
+  lecture 76/365
+  lecture 101/365
+  lecture 126/365
+  lecture 151/365
+  lecture 176/365
+  lecture 201/365
+  lecture 226/365
+  lecture 251/365
+  lecture 276/365
+  lecture 301/365
+  lecture 326/365
+  lecture 351/365
+PATIENT_OK C193 part=train dicom=365 enregistrees=365 npy_octets=95682688 libre_octets=72300896256
+Patient C107 (train), série 1.2.840.113713.4.100.1.2.200902210013285639440059153150880, 391 coupes annoncées
+  espace libre avant téléchargement : 72300892160 octets, besoin estimé 564300884 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  reçu 126 Mo
+  téléchargement terminé, essai 1, 128.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.200902210013285639440059153150880
+  lecture 1/391
+  lecture 26/391
+  lecture 51/391
+  lecture 76/391
+  lecture 101/391
+  lecture 126/391
+  lecture 151/391
+  lecture 176/391
+  lecture 201/391
+  lecture 226/391
+  lecture 251/391
+  lecture 276/391
+  lecture 301/391
+  lecture 326/391
+  lecture 351/391
+  lecture 376/391
+PATIENT_OK C107 part=train dicom=391 enregistrees=391 npy_octets=102498432 libre_octets=71990472704
+Patient C170 (train), série 1.2.840.113713.4.100.1.2.232177215311469131825040971793639, 359 coupes annoncées
+  espace libre avant téléchargement : 71990472704 octets, besoin estimé 522209064 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 123.5 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.232177215311469131825040971793639
+  lecture 1/359
+  lecture 26/359
+  lecture 51/359
+  lecture 76/359
+  lecture 101/359
+  lecture 126/359
+  lecture 151/359
+  lecture 176/359
+  lecture 201/359
+  lecture 226/359
+  lecture 251/359
+  lecture 276/359
+  lecture 301/359
+  lecture 326/359
+  lecture 351/359
+PATIENT_OK C170 part=train dicom=359 enregistrees=359 npy_octets=94109824 libre_octets=71705108480
+Patient C221 (train), série 1.2.840.113713.4.100.1.2.735420065129712175135589570712127, 324 coupes annoncées
+  espace libre avant téléchargement : 71705108480 octets, besoin estimé 476185092 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 92.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.735420065129712175135589570712127
+  lecture 1/324
+  lecture 26/324
+  lecture 51/324
+  lecture 76/324
+  lecture 101/324
+  lecture 126/324
+  lecture 151/324
+  lecture 176/324
+  lecture 201/324
+  lecture 226/324
+  lecture 251/324
+  lecture 276/324
+  lecture 301/324
+PATIENT_OK C221 part=train dicom=324 enregistrees=324 npy_octets=84934784 libre_octets=71447326720
+Patient C141 (train), série 1.2.840.113713.4.100.1.2.888905722106733761166355852914218, 294 coupes annoncées
+  espace libre avant téléchargement : 71447326720 octets, besoin estimé 436729496 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 82.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.888905722106733761166355852914218
+  lecture 1/294
+  lecture 26/294
+  lecture 51/294
+  lecture 76/294
+  lecture 101/294
+  lecture 126/294
+  lecture 151/294
+  lecture 176/294
+  lecture 201/294
+  lecture 226/294
+  lecture 251/294
+  lecture 276/294
+PATIENT_OK C141 part=train dicom=294 enregistrees=294 npy_octets=77070464 libre_octets=71213801472
+Patient C113 (train), série 1.2.840.113713.4.100.1.2.270444597713191530731275334822704, 288 coupes annoncées
+  espace libre avant téléchargement : 71213801472 octets, besoin estimé 428840476 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 80.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.270444597713191530731275334822704
+  lecture 1/288
+  lecture 26/288
+  lecture 51/288
+  lecture 76/288
+  lecture 101/288
+  lecture 126/288
+  lecture 151/288
+  lecture 176/288
+  lecture 201/288
+  lecture 226/288
+  lecture 251/288
+  lecture 276/288
+PATIENT_OK C113 part=train dicom=288 enregistrees=288 npy_octets=75497600 libre_octets=70985015296
+Patient C246 (train), série 1.2.840.113713.4.100.1.2.324534717111862779106837992190598, 363 coupes annoncées
+  espace libre avant téléchargement : 70985015296 octets, besoin estimé 527479532 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 122.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.324534717111862779106837992190598
+  lecture 1/363
+  lecture 26/363
+  lecture 51/363
+  lecture 76/363
+  lecture 101/363
+  lecture 126/363
+  lecture 151/363
+  lecture 176/363
+  lecture 201/363
+  lecture 226/363
+  lecture 251/363
+  lecture 276/363
+  lecture 301/363
+  lecture 326/363
+  lecture 351/363
+PATIENT_OK C246 part=train dicom=363 enregistrees=363 npy_octets=95158400 libre_octets=70696493056
+Patient C203 (train), série 1.2.840.113713.4.100.1.2.265387504011040018606447517961936, 302 coupes annoncées
+  espace libre avant téléchargement : 70696493056 octets, besoin estimé 447234040 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 103.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.265387504011040018606447517961936
+  lecture 1/302
+  lecture 26/302
+  lecture 51/302
+  lecture 76/302
+  lecture 101/302
+  lecture 126/302
+  lecture 151/302
+  lecture 176/302
+  lecture 201/302
+  lecture 226/302
+  lecture 251/302
+  lecture 276/302
+  lecture 301/302
+PATIENT_OK C203 part=train dicom=302 enregistrees=302 npy_octets=79167616 libre_octets=70456516608
+Patient C280 (train), série 1.2.840.113713.4.100.1.2.270717080812090278735336984432482, 369 coupes annoncées
+  espace libre avant téléchargement : 70456516608 octets, besoin estimé 535364888 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  reçu 126 Mo
+  téléchargement terminé, essai 1, 135.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.270717080812090278735336984432482
+  lecture 1/369
+  lecture 26/369
+  lecture 51/369
+  lecture 76/369
+  lecture 101/369
+  lecture 126/369
+  lecture 151/369
+  lecture 176/369
+  lecture 201/369
+  lecture 226/369
+  lecture 251/369
+  lecture 276/369
+  lecture 301/369
+  lecture 326/369
+  lecture 351/369
+PATIENT_OK C280 part=train dicom=369 enregistrees=369 npy_octets=96731264 libre_octets=70162923520
+Patient C023 (train), série 1.2.840.113713.4.100.1.2.273263567312677996132381541690641, 283 coupes annoncées
+  espace libre avant téléchargement : 70162923520 octets, besoin estimé 422254440 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 80.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.273263567312677996132381541690641
+  lecture 1/283
+  lecture 26/283
+  lecture 51/283
+  lecture 76/283
+  lecture 101/283
+  lecture 126/283
+  lecture 151/283
+  lecture 176/283
+  lecture 201/283
+  lecture 226/283
+  lecture 251/283
+  lecture 276/283
+PATIENT_OK C023 part=train dicom=283 enregistrees=283 npy_octets=74186880 libre_octets=69937827840
+Patient C125 (train), série 1.2.840.113713.4.100.1.2.235866214110562337003665660463352, 338 coupes annoncées
+  espace libre avant téléchargement : 69937827840 octets, besoin estimé 494612068 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 93.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.235866214110562337003665660463352
+  lecture 1/338
+  lecture 26/338
+  lecture 51/338
+  lecture 76/338
+  lecture 101/338
+  lecture 126/338
+  lecture 151/338
+  lecture 176/338
+  lecture 201/338
+  lecture 226/338
+  lecture 251/338
+  lecture 276/338
+  lecture 301/338
+  lecture 326/338
+PATIENT_OK C125 part=train dicom=338 enregistrees=338 npy_octets=88604800 libre_octets=69669486592
+Patient C234 (train), série 1.2.840.113713.4.100.1.2.165913523612905297439361534772889, 380 coupes annoncées
+  espace libre avant téléchargement : 69669486592 octets, besoin estimé 549842768 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  reçu 126 Mo
+  téléchargement terminé, essai 1, 133.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.165913523612905297439361534772889
+  lecture 1/380
+  lecture 26/380
+  lecture 51/380
+  lecture 76/380
+  lecture 101/380
+  lecture 126/380
+  lecture 151/380
+  lecture 176/380
+  lecture 201/380
+  lecture 226/380
+  lecture 251/380
+  lecture 276/380
+  lecture 301/380
+  lecture 326/380
+  lecture 351/380
+  lecture 376/380
+PATIENT_OK C234 part=train dicom=380 enregistrees=380 npy_octets=99614848 libre_octets=69367742464
+Patient C186 (train), série 1.2.840.113713.4.100.1.2.192384343117961802180729105632910, 289 coupes annoncées
+  espace libre avant téléchargement : 69367742464 octets, besoin estimé 430164984 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 82.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.192384343117961802180729105632910
+  lecture 1/289
+  lecture 26/289
+  lecture 51/289
+  lecture 76/289
+  lecture 101/289
+  lecture 126/289
+  lecture 151/289
+  lecture 176/289
+  lecture 201/289
+  lecture 226/289
+  lecture 251/289
+  lecture 276/289
+PATIENT_OK C186 part=train dicom=289 enregistrees=289 npy_octets=75759744 libre_octets=69137899520
+Patient C150 (train), série 1.2.840.113713.4.100.1.2.928558021245508972751329195206505, 331 coupes annoncées
+  espace libre avant téléchargement : 69137899520 octets, besoin estimé 485415908 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 91.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.928558021245508972751329195206505
+  lecture 1/331
+  lecture 26/331
+  lecture 51/331
+  lecture 76/331
+  lecture 101/331
+  lecture 126/331
+  lecture 151/331
+  lecture 176/331
+  lecture 201/331
+  lecture 226/331
+  lecture 251/331
+  lecture 276/331
+  lecture 301/331
+  lecture 326/331
+PATIENT_OK C150 part=train dicom=331 enregistrees=331 npy_octets=86769792 libre_octets=68875096064
+Patient C140 (train), série 1.2.840.113713.4.100.1.2.361453309910864992503378415522123, 262 coupes annoncées
+  espace libre avant téléchargement : 68875096064 octets, besoin estimé 394639088 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 72.5 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.361453309910864992503378415522123
+  lecture 1/262
+  lecture 26/262
+  lecture 51/262
+  lecture 76/262
+  lecture 101/262
+  lecture 126/262
+  lecture 151/262
+  lecture 176/262
+  lecture 201/262
+  lecture 226/262
+  lecture 251/262
+PATIENT_OK C140 part=train dicom=262 enregistrees=262 npy_octets=68681856 libre_octets=68666388480
+Patient C135 (train), série 1.2.840.113713.4.100.1.2.323731316211472438311521043553667, 355 coupes annoncées
+  espace libre avant téléchargement : 68666388480 octets, besoin estimé 516945408 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 124.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.323731316211472438311521043553667
+  lecture 1/355
+  lecture 26/355
+  lecture 51/355
+  lecture 76/355
+  lecture 101/355
+  lecture 126/355
+  lecture 151/355
+  lecture 176/355
+  lecture 201/355
+  lecture 226/355
+  lecture 251/355
+  lecture 276/355
+  lecture 301/355
+  lecture 326/355
+  lecture 351/355
+PATIENT_OK C135 part=train dicom=355 enregistrees=355 npy_octets=93061248 libre_octets=68384448512
+Patient C296 (train), série 1.2.840.113713.4.100.1.2.372971528106250946338518080105724, 329 coupes annoncées
+  espace libre avant téléchargement : 68384448512 octets, besoin estimé 482754472 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 110.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.372971528106250946338518080105724
+  lecture 1/329
+  lecture 26/329
+  lecture 51/329
+  lecture 76/329
+  lecture 101/329
+  lecture 126/329
+  lecture 151/329
+  lecture 176/329
+  lecture 201/329
+  lecture 226/329
+  lecture 251/329
+  lecture 276/329
+  lecture 301/329
+  lecture 326/329
+PATIENT_OK C296 part=train dicom=329 enregistrees=329 npy_octets=86245504 libre_octets=68122845184
+Patient C157 (train), série 1.2.840.113713.4.100.1.2.205011541711665574510814099221924, 322 coupes annoncées
+  espace libre avant téléchargement : 68122845184 octets, besoin estimé 473562060 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 90.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.205011541711665574510814099221924
+  lecture 1/322
+  lecture 26/322
+  lecture 51/322
+  lecture 76/322
+  lecture 101/322
+  lecture 126/322
+  lecture 151/322
+  lecture 176/322
+  lecture 201/322
+  lecture 226/322
+  lecture 251/322
+  lecture 276/322
+  lecture 301/322
+PATIENT_OK C157 part=train dicom=322 enregistrees=322 npy_octets=84410496 libre_octets=67867152384
+Patient C252 (train), série 1.2.840.113713.4.100.1.2.937191091110797497134179113411169, 363 coupes annoncées
+  espace libre avant téléchargement : 67867152384 octets, besoin estimé 527476216 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  reçu 126 Mo
+  téléchargement terminé, essai 1, 125.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.937191091110797497134179113411169
+  lecture 1/363
+  lecture 26/363
+  lecture 51/363
+  lecture 76/363
+  lecture 101/363
+  lecture 126/363
+  lecture 151/363
+  lecture 176/363
+  lecture 201/363
+  lecture 226/363
+  lecture 251/363
+  lecture 276/363
+  lecture 301/363
+  lecture 326/363
+  lecture 351/363
+PATIENT_OK C252 part=train dicom=363 enregistrees=363 npy_octets=95158400 libre_octets=67578863616
+Patient C037 (train), série 1.2.840.113713.4.100.1.2.846547103125283460111543827035667, 309 coupes annoncées
+  espace libre avant téléchargement : 67578863616 octets, besoin estimé 456450568 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 85.5 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.846547103125283460111543827035667
+  lecture 1/309
+  lecture 26/309
+  lecture 51/309
+  lecture 76/309
+  lecture 101/309
+  lecture 126/309
+  lecture 151/309
+  lecture 176/309
+  lecture 201/309
+  lecture 226/309
+  lecture 251/309
+  lecture 276/309
+  lecture 301/309
+PATIENT_OK C037 part=train dicom=309 enregistrees=309 npy_octets=81002624 libre_octets=67332673536
+Patient C124 (train), série 1.2.840.113713.4.100.1.2.105436135911293108519239896713941, 383 coupes annoncées
+  espace libre avant téléchargement : 67332673536 octets, besoin estimé 553776580 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  reçu 126 Mo
+  téléchargement terminé, essai 1, 127.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.105436135911293108519239896713941
+  lecture 1/383
+  lecture 26/383
+  lecture 51/383
+  lecture 76/383
+  lecture 101/383
+  lecture 126/383
+  lecture 151/383
+  lecture 176/383
+  lecture 201/383
+  lecture 226/383
+  lecture 251/383
+  lecture 276/383
+  lecture 301/383
+  lecture 326/383
+  lecture 351/383
+  lecture 376/383
+PATIENT_OK C124 part=train dicom=383 enregistrees=383 npy_octets=100401280 libre_octets=67028582400
+Patient C081 (train), série 1.2.840.113713.4.100.1.2.329801375913025849009284166500924, 356 coupes annoncées
+  espace libre avant téléchargement : 67028582400 octets, besoin estimé 518263892 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 117.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.329801375913025849009284166500924
+  lecture 1/356
+  lecture 26/356
+  lecture 51/356
+  lecture 76/356
+  lecture 101/356
+  lecture 126/356
+  lecture 151/356
+  lecture 176/356
+  lecture 201/356
+  lecture 226/356
+  lecture 251/356
+  lecture 276/356
+  lecture 301/356
+  lecture 326/356
+  lecture 351/356
+PATIENT_OK C081 part=train dicom=356 enregistrees=356 npy_octets=93323392 libre_octets=66745614336
+Patient C128 (train), série 1.2.840.113713.4.100.1.2.268957077311876203115653958830214, 345 coupes annoncées
+  espace libre avant téléchargement : 66745614336 octets, besoin estimé 503794548 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 111.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.268957077311876203115653958830214
+  lecture 1/345
+  lecture 26/345
+  lecture 51/345
+  lecture 76/345
+  lecture 101/345
+  lecture 126/345
+  lecture 151/345
+  lecture 176/345
+  lecture 201/345
+  lecture 226/345
+  lecture 251/345
+  lecture 276/345
+  lecture 301/345
+  lecture 326/345
+PATIENT_OK C128 part=train dicom=345 enregistrees=345 npy_octets=90439808 libre_octets=66471628800
+Patient C129 (train), série 1.2.840.113713.4.100.1.2.348451931413135076420695231121564, 309 coupes annoncées
+  espace libre avant téléchargement : 66471628800 octets, besoin estimé 456463636 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 84.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.348451931413135076420695231121564
+  lecture 1/309
+  lecture 26/309
+  lecture 51/309
+  lecture 76/309
+  lecture 101/309
+  lecture 126/309
+  lecture 151/309
+  lecture 176/309
+  lecture 201/309
+  lecture 226/309
+  lecture 251/309
+  lecture 276/309
+  lecture 301/309
+PATIENT_OK C129 part=train dicom=309 enregistrees=309 npy_octets=81002624 libre_octets=66226212864
+Patient C070 (train), série 1.2.840.113713.4.100.1.2.145578294413072072341956376753102, 313 coupes annoncées
+  espace libre avant téléchargement : 66226212864 octets, besoin estimé 461721504 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 86.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.145578294413072072341956376753102
+  lecture 1/313
+  lecture 26/313
+  lecture 51/313
+  lecture 76/313
+  lecture 101/313
+  lecture 126/313
+  lecture 151/313
+  lecture 176/313
+  lecture 201/313
+  lecture 226/313
+  lecture 251/313
+  lecture 276/313
+  lecture 301/313
+PATIENT_OK C070 part=train dicom=313 enregistrees=313 npy_octets=82051200 libre_octets=65977139200
+Patient C190 (train), série 1.2.840.113713.4.100.1.2.127857038111023080605846212461820, 303 coupes annoncées
+  espace libre avant téléchargement : 65977139200 octets, besoin estimé 448550328 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 104.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.127857038111023080605846212461820
+  lecture 1/303
+  lecture 26/303
+  lecture 51/303
+  lecture 76/303
+  lecture 101/303
+  lecture 126/303
+  lecture 151/303
+  lecture 176/303
+  lecture 201/303
+  lecture 226/303
+  lecture 251/303
+  lecture 276/303
+  lecture 301/303
+PATIENT_OK C190 part=train dicom=303 enregistrees=303 npy_octets=79429760 libre_octets=65736114176
+Patient C175 (train), série 1.2.840.113713.4.100.1.2.236711153711814377716009558170904, 308 coupes annoncées
+  espace libre avant téléchargement : 65736110080 octets, besoin estimé 455145144 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 86.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.236711153711814377716009558170904
+  lecture 1/308
+  lecture 26/308
+  lecture 51/308
+  lecture 76/308
+  lecture 101/308
+  lecture 126/308
+  lecture 151/308
+  lecture 176/308
+  lecture 201/308
+  lecture 226/308
+  lecture 251/308
+  lecture 276/308
+  lecture 301/308
+PATIENT_OK C175 part=train dicom=308 enregistrees=308 npy_octets=80740480 libre_octets=65499906048
+Patient C231 (train), série 1.2.840.113713.4.100.1.2.229990908114964071396935336321778, 289 coupes annoncées
+  espace libre avant téléchargement : 65499906048 octets, besoin estimé 430154680 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 82.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.229990908114964071396935336321778
+  lecture 1/289
+  lecture 26/289
+  lecture 51/289
+  lecture 76/289
+  lecture 101/289
+  lecture 126/289
+  lecture 151/289
+  lecture 176/289
+  lecture 201/289
+  lecture 226/289
+  lecture 251/289
+  lecture 276/289
+PATIENT_OK C231 part=train dicom=289 enregistrees=289 npy_octets=75759744 libre_octets=65270329344
+Patient C021 (train), série 1.2.840.113713.4.100.1.2.149008847111441589325785468462518, 378 coupes annoncées
+  espace libre avant téléchargement : 65270329344 octets, besoin estimé 547211116 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  reçu 126 Mo
+  téléchargement terminé, essai 1, 126.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.149008847111441589325785468462518
+  lecture 1/378
+  lecture 26/378
+  lecture 51/378
+  lecture 76/378
+  lecture 101/378
+  lecture 126/378
+  lecture 151/378
+  lecture 176/378
+  lecture 201/378
+  lecture 226/378
+  lecture 251/378
+  lecture 276/378
+  lecture 301/378
+  lecture 326/378
+  lecture 351/378
+  lecture 376/378
+PATIENT_OK C021 part=train dicom=378 enregistrees=378 npy_octets=99090560 libre_octets=64969932800
+Patient C120 (train), série 1.2.840.113713.4.100.1.2.271665081312473733501898597623396, 347 coupes annoncées
+  espace libre avant téléchargement : 64969932800 octets, besoin estimé 506427388 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 118.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.271665081312473733501898597623396
+  lecture 1/347
+  lecture 26/347
+  lecture 51/347
+  lecture 76/347
+  lecture 101/347
+  lecture 126/347
+  lecture 151/347
+  lecture 176/347
+  lecture 201/347
+  lecture 226/347
+  lecture 251/347
+  lecture 276/347
+  lecture 301/347
+  lecture 326/347
+PATIENT_OK C120 part=train dicom=347 enregistrees=347 npy_octets=90964096 libre_octets=64694341632
+Patient C241 (train), série 1.2.840.113713.4.100.1.2.689648218118981057242176988822189, 366 coupes annoncées
+  espace libre avant téléchargement : 64694341632 octets, besoin estimé 531416220 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  reçu 126 Mo
+  téléchargement terminé, essai 1, 127.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.689648218118981057242176988822189
+  lecture 1/366
+  lecture 26/366
+  lecture 51/366
+  lecture 76/366
+  lecture 101/366
+  lecture 126/366
+  lecture 151/366
+  lecture 176/366
+  lecture 201/366
+  lecture 226/366
+  lecture 251/366
+  lecture 276/366
+  lecture 301/366
+  lecture 326/366
+  lecture 351/366
+PATIENT_OK C241 part=train dicom=366 enregistrees=366 npy_octets=95944832 libre_octets=64403148800
+Patient C145 (train), série 1.2.840.113713.4.100.1.2.332029262210606042701376029452792, 316 coupes annoncées
+  espace libre avant téléchargement : 64403148800 octets, besoin estimé 465674112 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 88.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.332029262210606042701376029452792
+  lecture 1/316
+  lecture 26/316
+  lecture 51/316
+  lecture 76/316
+  lecture 101/316
+  lecture 126/316
+  lecture 151/316
+  lecture 176/316
+  lecture 201/316
+  lecture 226/316
+  lecture 251/316
+  lecture 276/316
+  lecture 301/316
+PATIENT_OK C145 part=train dicom=316 enregistrees=316 npy_octets=82837632 libre_octets=64151965696
+Patient C004 (train), série 1.2.840.113713.4.100.1.2.387637025611714728906566427473627, 361 coupes annoncées
+  espace libre avant téléchargement : 64151965696 octets, besoin estimé 524840908 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 120.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.387637025611714728906566427473627
+  lecture 1/361
+  lecture 26/361
+  lecture 51/361
+  lecture 76/361
+  lecture 101/361
+  lecture 126/361
+  lecture 151/361
+  lecture 176/361
+  lecture 201/361
+  lecture 226/361
+  lecture 251/361
+  lecture 276/361
+  lecture 301/361
+  lecture 326/361
+  lecture 351/361
+PATIENT_OK C004 part=train dicom=361 enregistrees=361 npy_octets=94634112 libre_octets=63865290752
+Patient C052 (train), série 1.2.840.113713.4.100.1.2.232787806510266700534236637653576, 342 coupes annoncées
+  espace libre avant téléchargement : 63865290752 octets, besoin estimé 499853944 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 116.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.232787806510266700534236637653576
+  lecture 1/342
+  lecture 26/342
+  lecture 51/342
+  lecture 76/342
+  lecture 101/342
+  lecture 126/342
+  lecture 151/342
+  lecture 176/342
+  lecture 201/342
+  lecture 226/342
+  lecture 251/342
+  lecture 276/342
+  lecture 301/342
+  lecture 326/342
+PATIENT_OK C052 part=train dicom=342 enregistrees=342 npy_octets=89653376 libre_octets=63593668608
+Patient C126 (train), série 1.2.840.113713.4.100.1.2.401720868913971533839814544661951, 309 coupes annoncées
+  espace libre avant téléchargement : 63593664512 octets, besoin estimé 456463924 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 88.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.401720868913971533839814544661951
+  lecture 1/309
+  lecture 26/309
+  lecture 51/309
+  lecture 76/309
+  lecture 101/309
+  lecture 126/309
+  lecture 151/309
+  lecture 176/309
+  lecture 201/309
+  lecture 226/309
+  lecture 251/309
+  lecture 276/309
+  lecture 301/309
+PATIENT_OK C126 part=train dicom=309 enregistrees=309 npy_octets=81002624 libre_octets=63347990528
+Patient C169 (train), série 1.2.840.113713.4.100.1.2.817087157107384678169403456420070, 277 coupes annoncées
+  espace libre avant téléchargement : 63347990528 octets, besoin estimé 414366184 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 78.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.817087157107384678169403456420070
+  lecture 1/277
+  lecture 26/277
+  lecture 51/277
+  lecture 76/277
+  lecture 101/277
+  lecture 126/277
+  lecture 151/277
+  lecture 176/277
+  lecture 201/277
+  lecture 226/277
+  lecture 251/277
+  lecture 276/277
+PATIENT_OK C169 part=train dicom=277 enregistrees=277 npy_octets=72614016 libre_octets=63127412736
+Patient C202 (train), série 1.2.840.113713.4.100.1.2.236648402011131374007078475951842, 326 coupes annoncées
+  espace libre avant téléchargement : 63127412736 octets, besoin estimé 478803596 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 108.4 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.236648402011131374007078475951842
+  lecture 1/326
+  lecture 26/326
+  lecture 51/326
+  lecture 76/326
+  lecture 101/326
+  lecture 126/326
+  lecture 151/326
+  lecture 176/326
+  lecture 201/326
+  lecture 226/326
+  lecture 251/326
+  lecture 276/326
+  lecture 301/326
+  lecture 326/326
+PATIENT_OK C202 part=train dicom=326 enregistrees=326 npy_octets=85459072 libre_octets=62868451328
+Patient C078 (train), série 1.2.840.113713.4.100.1.2.245323006311577624324595603322226, 309 coupes annoncées
+  espace libre avant téléchargement : 62868451328 octets, besoin estimé 456463944 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 87.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.245323006311577624324595603322226
+  lecture 1/309
+  lecture 26/309
+  lecture 51/309
+  lecture 76/309
+  lecture 101/309
+  lecture 126/309
+  lecture 151/309
+  lecture 176/309
+  lecture 201/309
+  lecture 226/309
+  lecture 251/309
+  lecture 276/309
+  lecture 301/309
+PATIENT_OK C078 part=train dicom=309 enregistrees=309 npy_octets=81002624 libre_octets=62623051776
+Patient C179 (train), série 1.2.840.113713.4.100.1.2.339094857613126590639222050560955, 334 coupes annoncées
+  espace libre avant téléchargement : 62623051776 octets, besoin estimé 489332616 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 107.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.339094857613126590639222050560955
+  lecture 1/334
+  lecture 26/334
+  lecture 51/334
+  lecture 76/334
+  lecture 101/334
+  lecture 126/334
+  lecture 151/334
+  lecture 176/334
+  lecture 201/334
+  lecture 226/334
+  lecture 251/334
+  lecture 276/334
+  lecture 301/334
+  lecture 326/334
+PATIENT_OK C179 part=train dicom=334 enregistrees=334 npy_octets=87556224 libre_octets=62357528576
+Patient C092 (train), série 1.2.840.113713.4.100.1.2.235167672013352608114397927682546, 296 coupes annoncées
+  espace libre avant téléchargement : 62357524480 octets, besoin estimé 439364300 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 81.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.235167672013352608114397927682546
+  lecture 1/296
+  lecture 26/296
+  lecture 51/296
+  lecture 76/296
+  lecture 101/296
+  lecture 126/296
+  lecture 151/296
+  lecture 176/296
+  lecture 201/296
+  lecture 226/296
+  lecture 251/296
+  lecture 276/296
+PATIENT_OK C092 part=train dicom=296 enregistrees=296 npy_octets=77594752 libre_octets=62122434560
+Patient C016 (train), série 1.2.840.113713.4.100.1.2.207579364412972853520932542751981, 319 coupes annoncées
+  espace libre avant téléchargement : 62122434560 octets, besoin estimé 469602208 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 105.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.207579364412972853520932542751981
+  lecture 1/319
+  lecture 26/319
+  lecture 51/319
+  lecture 76/319
+  lecture 101/319
+  lecture 126/319
+  lecture 151/319
+  lecture 176/319
+  lecture 201/319
+  lecture 226/319
+  lecture 251/319
+  lecture 276/319
+  lecture 301/319
+PATIENT_OK C016 part=train dicom=319 enregistrees=319 npy_octets=83624064 libre_octets=61869027328
+Patient C019 (train), série 1.2.840.113713.4.100.1.2.739921031148706242333597318058430, 257 coupes annoncées
+  espace libre avant téléchargement : 61869027328 octets, besoin estimé 388060940 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 72.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.739921031148706242333597318058430
+  lecture 1/257
+  lecture 26/257
+  lecture 51/257
+  lecture 76/257
+  lecture 101/257
+  lecture 126/257
+  lecture 151/257
+  lecture 176/257
+  lecture 201/257
+  lecture 226/257
+  lecture 251/257
+PATIENT_OK C019 part=train dicom=257 enregistrees=257 npy_octets=67371136 libre_octets=61664284672
+Patient C077 (train), série 1.2.840.113713.4.100.1.2.176586985013246272417163250480792, 386 coupes annoncées
+  espace libre avant téléchargement : 61664284672 octets, besoin estimé 557730276 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  reçu 126 Mo
+  téléchargement terminé, essai 1, 131.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.176586985013246272417163250480792
+  lecture 1/386
+  lecture 26/386
+  lecture 51/386
+  lecture 76/386
+  lecture 101/386
+  lecture 126/386
+  lecture 151/386
+  lecture 176/386
+  lecture 201/386
+  lecture 226/386
+  lecture 251/386
+  lecture 276/386
+  lecture 301/386
+  lecture 326/386
+  lecture 351/386
+  lecture 376/386
+PATIENT_OK C077 part=train dicom=386 enregistrees=386 npy_octets=101187712 libre_octets=61357543424
+Patient C151 (train), série 1.2.840.113713.4.100.1.2.132983281411746817430108757832565, 297 coupes annoncées
+  espace libre avant téléchargement : 61357543424 octets, besoin estimé 440679564 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 83.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.132983281411746817430108757832565
+  lecture 1/297
+  lecture 26/297
+  lecture 51/297
+  lecture 76/297
+  lecture 101/297
+  lecture 126/297
+  lecture 151/297
+  lecture 176/297
+  lecture 201/297
+  lecture 226/297
+  lecture 251/297
+  lecture 276/297
+PATIENT_OK C151 part=train dicom=297 enregistrees=297 npy_octets=77856896 libre_octets=61121654784
+Patient C181 (train), série 1.2.840.113713.4.100.1.2.246583417713371497727438570553618, 307 coupes annoncées
+  espace libre avant téléchargement : 61121654784 octets, besoin estimé 453823588 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 86.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.246583417713371497727438570553618
+  lecture 1/307
+  lecture 26/307
+  lecture 51/307
+  lecture 76/307
+  lecture 101/307
+  lecture 126/307
+  lecture 151/307
+  lecture 176/307
+  lecture 201/307
+  lecture 226/307
+  lecture 251/307
+  lecture 276/307
+  lecture 301/307
+PATIENT_OK C181 part=train dicom=307 enregistrees=307 npy_octets=80478336 libre_octets=60877832192
+Patient C299 (train), série 1.2.840.113713.4.100.1.2.326060746112352143140519514537624, 349 coupes annoncées
+  espace libre avant téléchargement : 60877832192 octets, besoin estimé 509077904 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 99.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.326060746112352143140519514537624
+  lecture 1/349
+  lecture 26/349
+  lecture 51/349
+  lecture 76/349
+  lecture 101/349
+  lecture 126/349
+  lecture 151/349
+  lecture 176/349
+  lecture 201/349
+  lecture 226/349
+  lecture 251/349
+  lecture 276/349
+  lecture 301/349
+  lecture 326/349
+PATIENT_OK C299 part=train dicom=349 enregistrees=349 npy_octets=91488384 libre_octets=60600774656
+Patient C072 (train), série 1.2.840.113713.4.100.1.2.291645947012841557435962551591665, 329 coupes annoncées
+  espace libre avant téléchargement : 60600774656 octets, besoin estimé 482767224 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 89.4 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.291645947012841557435962551591665
+  lecture 1/329
+  lecture 26/329
+  lecture 51/329
+  lecture 76/329
+  lecture 101/329
+  lecture 126/329
+  lecture 151/329
+  lecture 176/329
+  lecture 201/329
+  lecture 226/329
+  lecture 251/329
+  lecture 276/329
+  lecture 301/329
+  lecture 326/329
+PATIENT_OK C072 part=train dicom=329 enregistrees=329 npy_octets=86245504 libre_octets=60338786304
+Patient C217 (train), série 1.2.840.113713.4.100.1.2.112558442412884266710380921940986, 339 coupes annoncées
+  espace libre avant téléchargement : 60338786304 octets, besoin estimé 495940572 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 94.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.112558442412884266710380921940986
+  lecture 1/339
+  lecture 26/339
+  lecture 51/339
+  lecture 76/339
+  lecture 101/339
+  lecture 126/339
+  lecture 151/339
+  lecture 176/339
+  lecture 201/339
+  lecture 226/339
+  lecture 251/339
+  lecture 276/339
+  lecture 301/339
+  lecture 326/339
+PATIENT_OK C217 part=train dicom=339 enregistrees=339 npy_octets=88866944 libre_octets=60069654528
+Patient C137 (train), série 1.2.840.113713.4.100.1.2.349139919125394140217433255301784, 308 coupes annoncées
+  espace libre avant téléchargement : 60069654528 octets, besoin estimé 455143264 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 86.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.349139919125394140217433255301784
+  lecture 1/308
+  lecture 26/308
+  lecture 51/308
+  lecture 76/308
+  lecture 101/308
+  lecture 126/308
+  lecture 151/308
+  lecture 176/308
+  lecture 201/308
+  lecture 226/308
+  lecture 251/308
+  lecture 276/308
+  lecture 301/308
+PATIENT_OK C137 part=train dicom=308 enregistrees=308 npy_octets=80740480 libre_octets=59825057792
+Patient C255 (train), série 1.2.840.113713.4.100.1.2.149464017511213564735252932001975, 303 coupes annoncées
+  espace libre avant téléchargement : 59825057792 octets, besoin estimé 448570380 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 84.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.149464017511213564735252932001975
+  lecture 1/303
+  lecture 26/303
+  lecture 51/303
+  lecture 76/303
+  lecture 101/303
+  lecture 126/303
+  lecture 151/303
+  lecture 176/303
+  lecture 201/303
+  lecture 226/303
+  lecture 251/303
+  lecture 276/303
+  lecture 301/303
+PATIENT_OK C255 part=train dicom=303 enregistrees=303 npy_octets=79429760 libre_octets=59584126976
+Patient C074 (train), série 1.2.840.113713.4.100.1.2.372687643115073970094127169016616, 278 coupes annoncées
+  espace libre avant téléchargement : 59584126976 octets, besoin estimé 415686904 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 78.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.372687643115073970094127169016616
+  lecture 1/278
+  lecture 26/278
+  lecture 51/278
+  lecture 76/278
+  lecture 101/278
+  lecture 126/278
+  lecture 151/278
+  lecture 176/278
+  lecture 201/278
+  lecture 226/278
+  lecture 251/278
+  lecture 276/278
+PATIENT_OK C074 part=train dicom=278 enregistrees=278 npy_octets=72876160 libre_octets=59363278848
+Patient C293 (validation), série 1.2.840.113713.4.100.1.2.105409765612986503104902314463143, 322 coupes annoncées
+  espace libre avant téléchargement : 59363278848 octets, besoin estimé 473563312 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 87.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.105409765612986503104902314463143
+  lecture 1/322
+  lecture 26/322
+  lecture 51/322
+  lecture 76/322
+  lecture 101/322
+  lecture 126/322
+  lecture 151/322
+  lecture 176/322
+  lecture 201/322
+  lecture 226/322
+  lecture 251/322
+  lecture 276/322
+  lecture 301/322
+PATIENT_OK C293 part=validation dicom=322 enregistrees=322 npy_octets=84410496 libre_octets=59107614720
+Patient C174 (validation), série 1.2.840.113713.4.100.1.2.405066569211980138322394804860952, 321 coupes annoncées
+  espace libre avant téléchargement : 59107614720 octets, besoin estimé 472250900 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  téléchargement terminé, essai 1, 90.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.405066569211980138322394804860952
+  lecture 1/321
+  lecture 26/321
+  lecture 51/321
+  lecture 76/321
+  lecture 101/321
+  lecture 126/321
+  lecture 151/321
+  lecture 176/321
+  lecture 201/321
+  lecture 226/321
+  lecture 251/321
+  lecture 276/321
+  lecture 301/321
+PATIENT_OK C174 part=validation dicom=321 enregistrees=321 npy_octets=84148352 libre_octets=58852196352
+Patient C272 (validation), série 1.2.840.113713.4.100.1.2.230044194411027820514731145260408, 276 coupes annoncées
+  espace libre avant téléchargement : 58852196352 octets, besoin estimé 413055888 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  téléchargement terminé, essai 1, 75.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.230044194411027820514731145260408
+  lecture 1/276
+  lecture 26/276
+  lecture 51/276
+  lecture 76/276
+  lecture 101/276
+  lecture 126/276
+  lecture 151/276
+  lecture 176/276
+  lecture 201/276
+  lecture 226/276
+  lecture 251/276
+  lecture 276/276
+PATIENT_OK C272 part=validation dicom=276 enregistrees=276 npy_octets=72351872 libre_octets=58632941568
+Patient C162 (validation), série 1.2.840.113713.4.100.1.2.285597639013755363124422854570376, 343 coupes annoncées
+  espace libre avant téléchargement : 58632941568 octets, besoin estimé 501164036 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  reçu 105 Mo
+  téléchargement terminé, essai 1, 121.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.285597639013755363124422854570376
+  lecture 1/343
+  lecture 26/343
+  lecture 51/343
+  lecture 76/343
+  lecture 101/343
+  lecture 126/343
+  lecture 151/343
+  lecture 176/343
+  lecture 201/343
+  lecture 226/343
+  lecture 251/343
+  lecture 276/343
+  lecture 301/343
+  lecture 326/343
+PATIENT_OK C162 part=validation dicom=343 enregistrees=343 npy_octets=89915520 libre_octets=58360225792
+Patient C261 (validation), série 1.2.840.113713.4.100.1.2.427796375412129674226212968163704, 329 coupes annoncées
+  espace libre avant téléchargement : 58360225792 octets, besoin estimé 482757044 octets
+  reçu 21 Mo
+  reçu 42 Mo
+  reçu 63 Mo
+  reçu 84 Mo
+  essai 1/3 échoué : IncompleteRead(507683 bytes read)
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.427796375412129674226212968163704 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.427796375412129674226212968163704)
+  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.427796375412129674226212968163704 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.427796375412129674226212968163704)
+PATIENT_ECHEC C261 : téléchargement impossible pour C261
+Patient C095 (validation), série 1.2.840.113713.4.100.1.2.255599314712439552039996309944048, 322 coupes annoncées
+  espace libre avant téléchargement : 58360221696 octets, besoin estimé 473547144 octets
+  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.255599314712439552039996309944048 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.255599314712439552039996309944048)
+  essai 1/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>
+  essai 2/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.255599314712439552039996309944048 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.255599314712439552039996309944048)
+PATIENT_ECHEC C095 : téléchargement impossible pour C095
+Patient C218 (validation), série 1.2.840.113713.4.100.1.2.216458163011462804912983277370039, 357 coupes annoncées
+  espace libre avant téléchargement : 58360221696 octets, besoin estimé 519579792 octets
+  essai 1/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>
+  essai 2/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.216458163011462804912983277370039 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.216458163011462804912983277370039)
+  essai 1/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.216458163011462804912983277370039 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.216458163011462804912983277370039)
+PATIENT_ECHEC C218 : téléchargement impossible pour C218
+Patient C249 (validation), série 1.2.840.113713.4.100.1.2.252280333311533171303489466001860, 350 coupes annoncées
+  espace libre avant téléchargement : 58360213504 octets, besoin estimé 510368768 octets
+  essai 1/3 échoué : IncompleteRead(933667 bytes read)
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.252280333311533171303489466001860 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.252280333311533171303489466001860)
+  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.252280333311533171303489466001860 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.252280333311533171303489466001860)
+PATIENT_ECHEC C249 : téléchargement impossible pour C249
+Patient C232 (validation), série 1.2.840.113713.4.100.1.2.207960908311125684618760964262783, 353 coupes annoncées
+  espace libre avant téléchargement : 58360213504 octets, besoin estimé 514323588 octets
+  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.207960908311125684618760964262783 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.207960908311125684618760964262783)
+  essai 1/3 échoué : <urlopen error [WinError 10060] Une tentative de connexion a échoué car le parti connecté n’a pas répondu convenablement au-delà d’une certaine durée ou une connexion établie a échoué car l’hôte de connexion n’a pas répondu>
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.207960908311125684618760964262783 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.207960908311125684618760964262783)
+PATIENT_ECHEC C232 : téléchargement impossible pour C232
+Patient C189 (validation), série 1.2.840.113713.4.100.1.2.170051883012379717522769045761786, 307 coupes annoncées
+  espace libre avant téléchargement : 58360209408 octets, besoin estimé 453824664 octets
+  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.170051883012379717522769045761786 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.170051883012379717522769045761786)
+  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.170051883012379717522769045761786 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.170051883012379717522769045761786)
+PATIENT_ECHEC C189 : téléchargement impossible pour C189
+Patient C102 (validation), série 1.2.840.113713.4.100.1.2.400368885912156405624347045442292, 299 coupes annoncées
+  espace libre avant téléchargement : 58360205312 octets, besoin estimé 443309964 octets
+  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.400368885912156405624347045442292 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.400368885912156405624347045442292)
+  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>
+  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.400368885912156405624347045442292 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.400368885912156405624347045442292)
+PATIENT_ECHEC C102 : téléchargement impossible pour C102
+Patient C099 (validation), série 1.2.840.113713.4.100.1.2.147348386611240432106134934163270, 332 coupes annoncées
+  espace libre avant téléchargement : 58360201216 octets, besoin estimé 486694188 octets

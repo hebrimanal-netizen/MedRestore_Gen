@@ -1,0 +1,253 @@
+{
+  "appareil": "cpu",
+  "entrainement_lance": false,
+  "tests": {
+    "1_imports": {
+      "statut": "reussi",
+      "detail": {
+        "modules": [
+          "src.partie_c.version_b",
+          "src.partie_c.version_b.model",
+          "src.partie_c.version_b.diffusion",
+          "src.partie_c.version_b.dataset",
+          "src.partie_c.version_b.train",
+          "src.partie_c.version_b.validate",
+          "src.partie_c.version_b.checkpoint",
+          "src.partie_c.version_b.utils"
+        ],
+        "imports_version_a": [],
+        "formulation": "Version B : DDPM résiduel conditionnel."
+      }
+    },
+    "2_construction_modele": {
+      "statut": "reussi",
+      "detail": {
+        "classe": "UNetResiduelConditionnel",
+        "canaux_entree": 2,
+        "canaux_sortie": 1,
+        "entrees": "concat(r_t, y)",
+        "sortie": "epsilon_theta(r_t, y, t)"
+      }
+    },
+    "3_nombre_parametres": {
+      "statut": "reussi",
+      "detail": {
+        "parametres": 5908321
+      }
+    },
+    "4_dimensions": {
+      "statut": "reussi",
+      "detail": {
+        "taille_image": 128,
+        "taille_source": 256,
+        "forme_entree": [
+          2,
+          1,
+          128,
+          128
+        ],
+        "forme_sortie": [
+          2,
+          1,
+          128,
+          128
+        ],
+        "pas_diffusion": 1000,
+        "equations": {
+          "pas": 1000,
+          "beta_0": 9.999999747378752e-05,
+          "beta_dernier": 0.019999999552965164,
+          "alpha_bar_0": 0.9998999834060669,
+          "alpha_bar_dernier": 4.0358307160204276e-05,
+          "perte_identite": 1.0144034624099731,
+          "forme_ddpm": [
+            1,
+            1,
+            8,
+            8
+          ],
+          "forme_ddim": [
+            1,
+            1,
+            8,
+            8
+          ],
+          "cible_perte": "epsilon",
+          "cible_residuelle": "r0 = x - y"
+        },
+        "ecart_brief": "Version A utilise deja 128, aligne avec le brief 128x128. Source 256 inchangee."
+      }
+    },
+    "5_residu_clean_dose25": {
+      "statut": "reussi",
+      "detail": {
+        "patient": "C002",
+        "indice": 0,
+        "split": "train",
+        "dose": "dose25",
+        "x0": {
+          "forme": [
+            1,
+            128,
+            128
+          ],
+          "min": 0.013523437082767487,
+          "max": 0.9987578392028809,
+          "moyenne": 0.4949980080127716,
+          "fini": true
+        },
+        "y": {
+          "forme": [
+            1,
+            128,
+            128
+          ],
+          "min": 0.0,
+          "max": 1.0,
+          "moyenne": 0.49897658824920654,
+          "fini": true
+        },
+        "r0": {
+          "forme": [
+            1,
+            128,
+            128
+          ],
+          "min": -0.539994478225708,
+          "max": 0.5300650596618652,
+          "moyenne": -0.003978578373789787,
+          "fini": true
+        },
+        "lot4_r0": {
+          "forme": [
+            4,
+            1,
+            128,
+            128
+          ],
+          "min": -0.6959609389305115,
+          "max": 0.7251095175743103,
+          "moyenne": -0.005214418284595013,
+          "fini": true
+        },
+        "patients_train": 68,
+        "patients_validation": 15,
+        "patients_test": 15,
+        "c158_exclu": true,
+        "volumes_non_charges_en_entier": true
+      }
+    },
+    "6_forward": {
+      "statut": "reussi",
+      "detail": {
+        "forme_r_t": [
+          4,
+          1,
+          128,
+          128
+        ],
+        "forme_y": [
+          4,
+          1,
+          128,
+          128
+        ],
+        "forme_prediction": [
+          4,
+          1,
+          128,
+          128
+        ],
+        "prediction": "epsilon_theta, pas r0"
+      }
+    },
+    "7_perte": {
+      "statut": "reussi",
+      "detail": {
+        "perte": 1.5852149724960327,
+        "cible": "epsilon",
+        "mse_prediction_vs_epsilon_controle": 1.6033985614776611,
+        "mse_prediction_vs_r0_non_utilisee": 0.6163443326950073,
+        "perte_egale_mse_residu": false
+      }
+    },
+    "8_backward": {
+      "statut": "reussi",
+      "detail": {
+        "gradients": 228,
+        "norme_avant_pas": 15.2306547164917
+      }
+    },
+    "9_absence_nan_inf": {
+      "statut": "reussi",
+      "detail": {
+        "x0": true,
+        "y": true,
+        "r0": true,
+        "r_t": true,
+        "prediction": true,
+        "perte": true
+      }
+    },
+    "10_reconstruction_y_plus_residu": {
+      "statut": "reussi",
+      "detail": {
+        "erreur_max_y_plus_r0": 5.960464477539063e-08,
+        "erreur_max_reconstruire": 5.960464477539063e-08,
+        "formule": "x_hat = y + r_hat_0"
+      }
+    },
+    "11_checkpoint_temporaire": {
+      "statut": "reussi",
+      "detail": {
+        "chemin": "F:\\MedRestore_Gen\\temp\\version_b_checkpoint_cpu\\essai_cpu.pt",
+        "formulation": "version_b_epsilon_residuel",
+        "cible_ddpm": "epsilon",
+        "cible_residuelle": "r0 = x - y",
+        "torch_rng": true,
+        "cuda_rng_present": false,
+        "python_rng": true,
+        "numpy_rng": true,
+        "poids_restaures": true,
+        "dans_dossier_version_a": false
+      }
+    },
+    "12_isolation": {
+      "statut": "reussi",
+      "detail": {
+        "fichiers_version_a_compares": 51,
+        "fichiers_dataset_compares": 396,
+        "sha256_inchanges": true,
+        "mtime_inchanges": true,
+        "dataset_mtime_inchanges": true,
+        "imports_version_a": [],
+        "aucune_ecriture_version_a": true
+      }
+    }
+  },
+  "parametres": 5908321,
+  "residu": {
+    "forme": [
+      1,
+      128,
+      128
+    ],
+    "min": -0.539994478225708,
+    "max": 0.5300650596618652,
+    "moyenne": -0.003978578373789787,
+    "fini": true
+  },
+  "perte": 1.5852149724960327,
+  "erreur_reconstruction": 5.960464477539063e-08,
+  "isolation": {
+    "fichiers_version_a_compares": 51,
+    "fichiers_dataset_compares": 396,
+    "sha256_inchanges": true,
+    "mtime_inchanges": true,
+    "dataset_mtime_inchanges": true,
+    "imports_version_a": [],
+    "aucune_ecriture_version_a": true
+  },
+  "tous_reussis": true,
+  "instant": 1797240592.276347
+}

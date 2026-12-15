@@ -1,0 +1,32 @@
+# Version A — DDPM conditionnel, prédiction du bruit.
+# Référence avant les versions B (résidu) et C (contours).
+# L'entraînement complet n'est pas lancé par ce fichier seul :
+# il faut l'option --entrainement-complet.
+
+graine: 42
+appareil: auto
+taille_image: 128
+taille_source: 256
+batch: 1
+workers: 0
+canaux_base: 32
+multiplicateurs: [1, 2, 4, 4]
+blocs_residuels: 2
+attention_au_goulot: true
+dimension_temps: 128
+pas_diffusion: 1000
+calendrier: lineaire
+beta_debut: 0.0001
+beta_fin: 0.02
+espace: image
+clip_x0: true
+optimiseur: adamw
+taux_apprentissage: 0.0001
+weight_decay: 0.01
+epoques: 20
+patience: 8
+clip_gradient: 1.0
+precision_mixte: false
+intervalle_sauvegarde_secondes: 3600
+pas_ddim_figures: 50
+dossier_sortie: outputs/partie_c/version_a

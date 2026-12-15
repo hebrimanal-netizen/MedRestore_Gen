@@ -1,0 +1,2095 @@
+{
+  "date_utc": "2026-12-02T07:15:12+00:00",
+  "statut_partie_a": "terminee",
+  "controle": "comptage DICOM et en-tête .npy (forme, float32, taille fichier). Pas de relecture de tous les voxels.",
+  "patients_listes": 99,
+  "patients_valides": [
+    "C001",
+    "C002",
+    "C004",
+    "C009",
+    "C012",
+    "C016",
+    "C019",
+    "C021",
+    "C023",
+    "C027",
+    "C030",
+    "C031",
+    "C037",
+    "C042",
+    "C049",
+    "C050",
+    "C052",
+    "C067",
+    "C070",
+    "C072",
+    "C074",
+    "C077",
+    "C078",
+    "C081",
+    "C092",
+    "C095",
+    "C098",
+    "C099",
+    "C100",
+    "C102",
+    "C107",
+    "C111",
+    "C113",
+    "C115",
+    "C120",
+    "C121",
+    "C124",
+    "C125",
+    "C126",
+    "C128",
+    "C129",
+    "C130",
+    "C135",
+    "C137",
+    "C140",
+    "C141",
+    "C145",
+    "C150",
+    "C151",
+    "C155",
+    "C157",
+    "C158",
+    "C160",
+    "C162",
+    "C166",
+    "C169",
+    "C170",
+    "C174",
+    "C175",
+    "C179",
+    "C180",
+    "C181",
+    "C182",
+    "C186",
+    "C189",
+    "C190",
+    "C193",
+    "C202",
+    "C203",
+    "C213",
+    "C217",
+    "C218",
+    "C219",
+    "C221",
+    "C224",
+    "C227",
+    "C231",
+    "C232",
+    "C234",
+    "C238",
+    "C241",
+    "C245",
+    "C246",
+    "C249",
+    "C252",
+    "C255",
+    "C257",
+    "C258",
+    "C261",
+    "C266",
+    "C267",
+    "C268",
+    "C272",
+    "C280",
+    "C290",
+    "C293",
+    "C295",
+    "C296",
+    "C299"
+  ],
+  "patients_valides_effectif": 99,
+  "patients_non_recuperables": [],
+  "patients_restants": [],
+  "coupes_dicom_valides": 32073,
+  "coupes_npy_entete": 32073,
+  "partition": {
+    "ok": true,
+    "graine": 42,
+    "effectifs": {
+      "train": 69,
+      "validation": 15,
+      "test": 15
+    },
+    "date_utc": "2026-12-01T20:44:43+00:00",
+    "problemes": [],
+    "tirage_refait": false,
+    "intersections_vides": true,
+    "union_egale_cohorte": true
+  },
+  "partition_recalculee": false,
+  "index": {
+    "chemin": "F:\\MedRestore_Gen\\outputs\\rapports\\index_coupes.csv",
+    "lignes": 32073,
+    "ok": true
+  },
+  "figure_cohorte": "F:\\MedRestore_Gen\\outputs\\figures\\cohorte_volumes_normalises.png",
+  "espace_libre_F_octets": 52187414528,
+  "tests": [
+    {
+      "nom": "catalogue_99",
+      "ok": true,
+      "detail": 99
+    },
+    {
+      "nom": "dicom_egal_imagecount_valides",
+      "ok": true,
+      "detail": 99
+    },
+    {
+      "nom": "npy_entete_float32_256_taille",
+      "ok": true,
+      "detail": 99
+    },
+    {
+      "nom": "partition_69_15_15_graine_42_sans_intersection",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "graine": 42,
+        "effectifs": {
+          "train": 69,
+          "validation": 15,
+          "test": 15
+        },
+        "date_utc": "2026-12-01T20:44:43+00:00",
+        "problemes": [],
+        "tirage_refait": false,
+        "intersections_vides": true,
+        "union_egale_cohorte": true
+      }
+    },
+    {
+      "nom": "index_egal_coupes_entete",
+      "ok": true,
+      "detail": {
+        "lignes": 32073,
+        "coupes": 32073
+      }
+    },
+    {
+      "nom": "figure_cohorte",
+      "ok": true,
+      "detail": "F:\\MedRestore_Gen\\outputs\\figures\\cohorte_volumes_normalises.png"
+    },
+    {
+      "nom": "bcd_non_lances",
+      "ok": true,
+      "detail": {
+        "bruit": false,
+        "paires": false,
+        "unet": false,
+        "ddpm": false
+      }
+    },
+    {
+      "nom": "99_valides",
+      "ok": true,
+      "detail": {
+        "valides": 99,
+        "echecs": [],
+        "restants": []
+      }
+    }
+  ],
+  "anomalies": [],
+  "suivi_manquants": {},
+  "patients": [
+    {
+      "patient": "C001",
+      "partition": "validation",
+      "image_count": 314,
+      "dicom": 314,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          314,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 82313344,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C002",
+      "partition": "train",
+      "image_count": 280,
+      "dicom": 280,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          280,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 73400448,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C004",
+      "partition": "train",
+      "image_count": 361,
+      "dicom": 361,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          361,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 94634112,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C009",
+      "partition": "test",
+      "image_count": 281,
+      "dicom": 281,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          281,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 73662592,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C012",
+      "partition": "test",
+      "image_count": 351,
+      "dicom": 351,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          351,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 92012672,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C016",
+      "partition": "train",
+      "image_count": 319,
+      "dicom": 319,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          319,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 83624064,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C019",
+      "partition": "train",
+      "image_count": 257,
+      "dicom": 257,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          257,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 67371136,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C021",
+      "partition": "train",
+      "image_count": 378,
+      "dicom": 378,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          378,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 99090560,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C023",
+      "partition": "train",
+      "image_count": 283,
+      "dicom": 283,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          283,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 74186880,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C027",
+      "partition": "train",
+      "image_count": 298,
+      "dicom": 298,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          298,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 78119040,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C030",
+      "partition": "train",
+      "image_count": 303,
+      "dicom": 303,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          303,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 79429760,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C031",
+      "partition": "test",
+      "image_count": 301,
+      "dicom": 301,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          301,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 78905472,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C037",
+      "partition": "train",
+      "image_count": 309,
+      "dicom": 309,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          309,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 81002624,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C042",
+      "partition": "test",
+      "image_count": 284,
+      "dicom": 284,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          284,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 74449024,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C049",
+      "partition": "test",
+      "image_count": 304,
+      "dicom": 304,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          304,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 79691904,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C050",
+      "partition": "train",
+      "image_count": 394,
+      "dicom": 394,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          394,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 103284864,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C052",
+      "partition": "train",
+      "image_count": 342,
+      "dicom": 342,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          342,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 89653376,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C067",
+      "partition": "test",
+      "image_count": 365,
+      "dicom": 365,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          365,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 95682688,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C070",
+      "partition": "train",
+      "image_count": 313,
+      "dicom": 313,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          313,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 82051200,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C072",
+      "partition": "train",
+      "image_count": 329,
+      "dicom": 329,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          329,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 86245504,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C074",
+      "partition": "train",
+      "image_count": 278,
+      "dicom": 278,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          278,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 72876160,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C077",
+      "partition": "train",
+      "image_count": 386,
+      "dicom": 386,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          386,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 101187712,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C078",
+      "partition": "train",
+      "image_count": 309,
+      "dicom": 309,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          309,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 81002624,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C081",
+      "partition": "train",
+      "image_count": 356,
+      "dicom": 356,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          356,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 93323392,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C092",
+      "partition": "train",
+      "image_count": 296,
+      "dicom": 296,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          296,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 77594752,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C095",
+      "partition": "validation",
+      "image_count": 322,
+      "dicom": 322,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          322,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 84410496,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C098",
+      "partition": "train",
+      "image_count": 299,
+      "dicom": 299,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          299,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 78381184,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C099",
+      "partition": "validation",
+      "image_count": 332,
+      "dicom": 332,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          332,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 87031936,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C100",
+      "partition": "test",
+      "image_count": 284,
+      "dicom": 284,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          284,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 74449024,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C102",
+      "partition": "validation",
+      "image_count": 299,
+      "dicom": 299,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          299,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 78381184,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C107",
+      "partition": "train",
+      "image_count": 391,
+      "dicom": 391,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          391,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 102498432,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C111",
+      "partition": "test",
+      "image_count": 305,
+      "dicom": 305,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          305,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 79954048,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C113",
+      "partition": "train",
+      "image_count": 288,
+      "dicom": 288,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          288,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 75497600,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C115",
+      "partition": "train",
+      "image_count": 287,
+      "dicom": 287,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          287,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 75235456,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C120",
+      "partition": "train",
+      "image_count": 347,
+      "dicom": 347,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          347,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 90964096,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C121",
+      "partition": "test",
+      "image_count": 392,
+      "dicom": 392,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          392,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 102760576,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C124",
+      "partition": "train",
+      "image_count": 383,
+      "dicom": 383,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          383,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 100401280,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C125",
+      "partition": "train",
+      "image_count": 338,
+      "dicom": 338,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          338,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 88604800,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C126",
+      "partition": "train",
+      "image_count": 309,
+      "dicom": 309,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          309,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 81002624,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C128",
+      "partition": "train",
+      "image_count": 345,
+      "dicom": 345,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          345,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 90439808,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C129",
+      "partition": "train",
+      "image_count": 309,
+      "dicom": 309,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          309,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 81002624,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C130",
+      "partition": "train",
+      "image_count": 379,
+      "dicom": 379,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          379,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 99352704,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C135",
+      "partition": "train",
+      "image_count": 355,
+      "dicom": 355,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          355,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 93061248,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C137",
+      "partition": "train",
+      "image_count": 308,
+      "dicom": 308,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          308,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 80740480,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C140",
+      "partition": "train",
+      "image_count": 262,
+      "dicom": 262,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          262,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 68681856,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C141",
+      "partition": "train",
+      "image_count": 294,
+      "dicom": 294,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          294,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 77070464,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C145",
+      "partition": "train",
+      "image_count": 316,
+      "dicom": 316,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          316,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 82837632,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C150",
+      "partition": "train",
+      "image_count": 331,
+      "dicom": 331,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          331,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 86769792,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C151",
+      "partition": "train",
+      "image_count": 297,
+      "dicom": 297,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          297,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 77856896,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C155",
+      "partition": "train",
+      "image_count": 274,
+      "dicom": 274,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          274,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 71827584,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C157",
+      "partition": "train",
+      "image_count": 322,
+      "dicom": 322,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          322,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 84410496,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C158",
+      "partition": "train",
+      "image_count": 363,
+      "dicom": 363,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          363,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 95158400,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C160",
+      "partition": "train",
+      "image_count": 315,
+      "dicom": 315,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          315,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 82575488,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C162",
+      "partition": "validation",
+      "image_count": 343,
+      "dicom": 343,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          343,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 89915520,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C166",
+      "partition": "test",
+      "image_count": 396,
+      "dicom": 396,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          396,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 103809152,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C169",
+      "partition": "train",
+      "image_count": 277,
+      "dicom": 277,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          277,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 72614016,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C170",
+      "partition": "train",
+      "image_count": 359,
+      "dicom": 359,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          359,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 94109824,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C174",
+      "partition": "validation",
+      "image_count": 321,
+      "dicom": 321,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          321,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 84148352,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C175",
+      "partition": "train",
+      "image_count": 308,
+      "dicom": 308,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          308,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 80740480,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C179",
+      "partition": "train",
+      "image_count": 334,
+      "dicom": 334,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          334,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 87556224,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C180",
+      "partition": "train",
+      "image_count": 347,
+      "dicom": 347,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          347,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 90964096,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C181",
+      "partition": "train",
+      "image_count": 307,
+      "dicom": 307,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          307,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 80478336,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C182",
+      "partition": "train",
+      "image_count": 274,
+      "dicom": 274,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          274,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 71827584,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C186",
+      "partition": "train",
+      "image_count": 289,
+      "dicom": 289,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          289,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 75759744,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C189",
+      "partition": "validation",
+      "image_count": 307,
+      "dicom": 307,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          307,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 80478336,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C190",
+      "partition": "train",
+      "image_count": 303,
+      "dicom": 303,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          303,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 79429760,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C193",
+      "partition": "train",
+      "image_count": 365,
+      "dicom": 365,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          365,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 95682688,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C202",
+      "partition": "train",
+      "image_count": 326,
+      "dicom": 326,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          326,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 85459072,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C203",
+      "partition": "train",
+      "image_count": 302,
+      "dicom": 302,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          302,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 79167616,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C213",
+      "partition": "test",
+      "image_count": 277,
+      "dicom": 277,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          277,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 72614016,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C217",
+      "partition": "train",
+      "image_count": 339,
+      "dicom": 339,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          339,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 88866944,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C218",
+      "partition": "validation",
+      "image_count": 357,
+      "dicom": 357,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          357,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 93585536,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C219",
+      "partition": "train",
+      "image_count": 344,
+      "dicom": 344,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          344,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 90177664,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C221",
+      "partition": "train",
+      "image_count": 324,
+      "dicom": 324,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          324,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 84934784,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C224",
+      "partition": "train",
+      "image_count": 332,
+      "dicom": 332,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          332,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 87031936,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C227",
+      "partition": "test",
+      "image_count": 303,
+      "dicom": 303,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          303,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 79429760,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C231",
+      "partition": "train",
+      "image_count": 289,
+      "dicom": 289,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          289,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 75759744,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C232",
+      "partition": "validation",
+      "image_count": 353,
+      "dicom": 353,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          353,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 92536960,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C234",
+      "partition": "train",
+      "image_count": 380,
+      "dicom": 380,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          380,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 99614848,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C238",
+      "partition": "train",
+      "image_count": 229,
+      "dicom": 229,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          229,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 60031104,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C241",
+      "partition": "train",
+      "image_count": 366,
+      "dicom": 366,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          366,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 95944832,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C245",
+      "partition": "test",
+      "image_count": 313,
+      "dicom": 313,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          313,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 82051200,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C246",
+      "partition": "train",
+      "image_count": 363,
+      "dicom": 363,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          363,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 95158400,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C249",
+      "partition": "validation",
+      "image_count": 350,
+      "dicom": 350,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          350,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 91750528,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C252",
+      "partition": "train",
+      "image_count": 363,
+      "dicom": 363,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          363,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 95158400,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C255",
+      "partition": "train",
+      "image_count": 303,
+      "dicom": 303,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          303,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 79429760,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C257",
+      "partition": "test",
+      "image_count": 357,
+      "dicom": 357,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          357,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 93585536,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C258",
+      "partition": "validation",
+      "image_count": 322,
+      "dicom": 322,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          322,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 84410496,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C261",
+      "partition": "validation",
+      "image_count": 329,
+      "dicom": 329,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          329,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 86245504,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C266",
+      "partition": "train",
+      "image_count": 331,
+      "dicom": 331,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          331,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 86769792,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C267",
+      "partition": "train",
+      "image_count": 333,
+      "dicom": 333,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          333,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 87294080,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C268",
+      "partition": "train",
+      "image_count": 370,
+      "dicom": 370,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          370,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 96993408,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C272",
+      "partition": "validation",
+      "image_count": 276,
+      "dicom": 276,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          276,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 72351872,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C280",
+      "partition": "train",
+      "image_count": 369,
+      "dicom": 369,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          369,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 96731264,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C290",
+      "partition": "test",
+      "image_count": 303,
+      "dicom": 303,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          303,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 79429760,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C293",
+      "partition": "validation",
+      "image_count": 322,
+      "dicom": 322,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          322,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 84410496,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C295",
+      "partition": "validation",
+      "image_count": 303,
+      "dicom": 303,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          303,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 79429760,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C296",
+      "partition": "train",
+      "image_count": 329,
+      "dicom": 329,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          329,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 86245504,
+        "taille_conforme": true
+      }
+    },
+    {
+      "patient": "C299",
+      "partition": "train",
+      "image_count": 349,
+      "dicom": 349,
+      "dicom_ok": true,
+      "npy": {
+        "present": true,
+        "ok": true,
+        "forme": [
+          349,
+          256,
+          256
+        ],
+        "dtype": "float32",
+        "octets": 91488384,
+        "taille_conforme": true
+      }
+    }
+  ],
+  "perimetre": {
+    "bruit": false,
+    "paires": false,
+    "unet": false,
+    "ddpm": false,
+    "partie_b": false,
+    "partie_c": false,
+    "partie_d": false
+  }
+}

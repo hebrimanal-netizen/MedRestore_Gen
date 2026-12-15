@@ -1,0 +1,659 @@
+{
+  "utc": "2026-12-07T11:51:30Z",
+  "generation_en_cours": true,
+  "processus_generateurs": [],
+  "resume": {
+    "train": {
+      "patients": 69,
+      "admissibles": 68,
+      "statuts": {
+        "terminé": 16,
+        "en cours": 0,
+        "en attente": 52,
+        "exclu": 1,
+        "échec": 0
+      },
+      "coupes_total": 22407,
+      "coupes_admissibles": 22044,
+      "coupes_generees": 5010
+    },
+    "validation": {
+      "patients": 15,
+      "admissibles": 15,
+      "statuts": {
+        "terminé": 0,
+        "en cours": 0,
+        "en attente": 15,
+        "exclu": 0,
+        "échec": 0
+      },
+      "coupes_total": 4850,
+      "coupes_admissibles": 4850,
+      "coupes_generees": 0
+    },
+    "test": {
+      "patients": 15,
+      "admissibles": 15,
+      "statuts": {
+        "terminé": 0,
+        "en cours": 0,
+        "en attente": 15,
+        "exclu": 0,
+        "échec": 0
+      },
+      "coupes_total": 4816,
+      "coupes_admissibles": 4816,
+      "coupes_generees": 0
+    },
+    "total": {
+      "patients": 99,
+      "admissibles": 98,
+      "statuts": {
+        "terminé": 16,
+        "en cours": 0,
+        "en attente": 82,
+        "exclu": 1,
+        "échec": 0
+      },
+      "coupes_total": 32073,
+      "coupes_admissibles": 31710,
+      "coupes_generees": 5010
+    }
+  },
+  "patients": {
+    "C219": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 344,
+      "detail": ""
+    },
+    "C180": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 347,
+      "detail": ""
+    },
+    "C267": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 333,
+      "detail": ""
+    },
+    "C027": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 298,
+      "detail": ""
+    },
+    "C115": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 287,
+      "detail": ""
+    },
+    "C098": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 299,
+      "detail": ""
+    },
+    "C002": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 280,
+      "detail": ""
+    },
+    "C224": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 332,
+      "detail": ""
+    },
+    "C050": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 394,
+      "detail": ""
+    },
+    "C182": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 274,
+      "detail": ""
+    },
+    "C238": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 229,
+      "detail": ""
+    },
+    "C030": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 303,
+      "detail": ""
+    },
+    "C160": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 315,
+      "detail": ""
+    },
+    "C266": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 331,
+      "detail": ""
+    },
+    "C158": {
+      "split": "train",
+      "statut": "exclu",
+      "n": 363,
+      "detail": "EXCLU_EN_ATTENTE : exclu par --exclure, en attente de décision scientifique"
+    },
+    "C268": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 370,
+      "detail": ""
+    },
+    "C155": {
+      "split": "train",
+      "statut": "terminé",
+      "n": 274,
+      "detail": ""
+    },
+    "C130": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 379,
+      "detail": "verrou orphelin PID 9144 (absent) | fichiers .part non finaux : dose25.part 128 o, dose10.part 128 o sur 99352704 o attendus ; à recalculer intégralement"
+    },
+    "C193": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 365,
+      "detail": ""
+    },
+    "C107": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 391,
+      "detail": ""
+    },
+    "C170": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 359,
+      "detail": ""
+    },
+    "C221": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 324,
+      "detail": ""
+    },
+    "C141": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 294,
+      "detail": ""
+    },
+    "C113": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 288,
+      "detail": ""
+    },
+    "C246": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 363,
+      "detail": ""
+    },
+    "C203": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 302,
+      "detail": ""
+    },
+    "C280": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 369,
+      "detail": ""
+    },
+    "C023": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 283,
+      "detail": ""
+    },
+    "C125": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 338,
+      "detail": ""
+    },
+    "C234": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 380,
+      "detail": ""
+    },
+    "C186": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 289,
+      "detail": ""
+    },
+    "C150": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 331,
+      "detail": ""
+    },
+    "C140": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 262,
+      "detail": ""
+    },
+    "C135": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 355,
+      "detail": ""
+    },
+    "C296": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 329,
+      "detail": ""
+    },
+    "C157": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 322,
+      "detail": ""
+    },
+    "C252": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 363,
+      "detail": ""
+    },
+    "C037": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 309,
+      "detail": ""
+    },
+    "C124": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 383,
+      "detail": ""
+    },
+    "C081": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 356,
+      "detail": ""
+    },
+    "C128": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 345,
+      "detail": ""
+    },
+    "C129": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 309,
+      "detail": ""
+    },
+    "C070": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 313,
+      "detail": ""
+    },
+    "C190": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 303,
+      "detail": ""
+    },
+    "C175": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 308,
+      "detail": ""
+    },
+    "C231": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 289,
+      "detail": ""
+    },
+    "C021": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 378,
+      "detail": ""
+    },
+    "C120": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 347,
+      "detail": ""
+    },
+    "C241": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 366,
+      "detail": ""
+    },
+    "C145": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 316,
+      "detail": ""
+    },
+    "C004": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 361,
+      "detail": ""
+    },
+    "C052": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 342,
+      "detail": ""
+    },
+    "C126": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 309,
+      "detail": ""
+    },
+    "C169": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 277,
+      "detail": ""
+    },
+    "C202": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 326,
+      "detail": ""
+    },
+    "C078": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 309,
+      "detail": ""
+    },
+    "C179": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 334,
+      "detail": ""
+    },
+    "C092": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 296,
+      "detail": ""
+    },
+    "C016": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 319,
+      "detail": ""
+    },
+    "C019": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 257,
+      "detail": ""
+    },
+    "C077": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 386,
+      "detail": ""
+    },
+    "C151": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 297,
+      "detail": ""
+    },
+    "C181": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 307,
+      "detail": ""
+    },
+    "C299": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 349,
+      "detail": ""
+    },
+    "C072": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 329,
+      "detail": ""
+    },
+    "C217": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 339,
+      "detail": ""
+    },
+    "C137": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 308,
+      "detail": ""
+    },
+    "C255": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 303,
+      "detail": ""
+    },
+    "C074": {
+      "split": "train",
+      "statut": "en attente",
+      "n": 278,
+      "detail": ""
+    },
+    "C001": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 314,
+      "detail": ""
+    },
+    "C293": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 322,
+      "detail": ""
+    },
+    "C174": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 321,
+      "detail": ""
+    },
+    "C272": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 276,
+      "detail": ""
+    },
+    "C162": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 343,
+      "detail": ""
+    },
+    "C261": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 329,
+      "detail": ""
+    },
+    "C095": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 322,
+      "detail": ""
+    },
+    "C218": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 357,
+      "detail": ""
+    },
+    "C249": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 350,
+      "detail": ""
+    },
+    "C232": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 353,
+      "detail": ""
+    },
+    "C189": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 307,
+      "detail": ""
+    },
+    "C102": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 299,
+      "detail": ""
+    },
+    "C099": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 332,
+      "detail": ""
+    },
+    "C258": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 322,
+      "detail": ""
+    },
+    "C295": {
+      "split": "validation",
+      "statut": "en attente",
+      "n": 303,
+      "detail": ""
+    },
+    "C012": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 351,
+      "detail": ""
+    },
+    "C166": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 396,
+      "detail": ""
+    },
+    "C227": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 303,
+      "detail": ""
+    },
+    "C031": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 301,
+      "detail": ""
+    },
+    "C213": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 277,
+      "detail": ""
+    },
+    "C257": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 357,
+      "detail": ""
+    },
+    "C042": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 284,
+      "detail": ""
+    },
+    "C067": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 365,
+      "detail": ""
+    },
+    "C100": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 284,
+      "detail": ""
+    },
+    "C111": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 305,
+      "detail": ""
+    },
+    "C121": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 392,
+      "detail": ""
+    },
+    "C290": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 303,
+      "detail": ""
+    },
+    "C009": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 281,
+      "detail": ""
+    },
+    "C049": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 304,
+      "detail": ""
+    },
+    "C245": {
+      "split": "test",
+      "statut": "en attente",
+      "n": 313,
+      "detail": ""
+    }
+  }
+}

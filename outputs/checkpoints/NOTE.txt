@@ -1,0 +1,7 @@
+Aucun modèle n'est entraîné dans la partie A (données et partition).
+
+Ce dossier est réservé à d'éventuels poids ultérieurs. Aucun poids n'y est écrit :
+pas de bruit simulé, pas de paires bruitées/référence, pas de U-Net, pas de DDPM,
+pas de diffusion résiduelle, pas d'apprentissage.
+
+Ce fichier documente seulement cette absence.

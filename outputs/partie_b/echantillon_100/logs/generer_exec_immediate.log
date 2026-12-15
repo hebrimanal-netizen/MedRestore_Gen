@@ -1,0 +1,11 @@
+## 2026-12-09T23:57:57.485274+00:00 — génération refusée
+
+- événements de la liste dans les 30 dernières minutes : disk x7 à 2026-12-09T23:49:53.3761023+00:00 ; Microsoft-Windows-Ntfs x2 à 2026-12-09T23:49:10.1134675+00:00
+- RAM libre 1194598400 octets < 1717986918
+- F: instable HealthStatus=Warning OperationalStatus=Full Repair Needed
+
+Dernier incident : 2026-12-09T23:49:53.3761023+00:00
+
+GENERATION_NON_LANCEE
+- événements de la liste dans les 30 dernières minutes : disk x7 à 2026-12-09T23:49:53.3761023+00:00 ; Microsoft-Windows-Ntfs x2 à 2026-12-09T23:49:10.1134675+00:00
+- RAM libre 1194598400 octets < 1717986918

@@ -1,0 +1,13 @@
+﻿patient_id,index_dans_npy,dose,statut_patient,bit_a_bit,ecart_max_abs,psnr_pilote_csv,psnr_y_float32_stocke,ecart_psnr_vs_csv,ssim_pilote_csv,ssim_y_float32_stocke,ecart_ssim_vs_csv,chemin_pilote
+C219,172,dose25,terminé,identique,0,25.305788438,25.3057884519,1.39e-08,0.547476670011,0.547476670098,8.69e-11,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C219_i0172_dose25.npy
+C219,172,dose10,terminé,identique,0,21.7677981762,21.7677981848,8.6e-09,0.398298111381,0.398298111669,2.88e-10,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C219_i0172_dose10.npy
+C219,0,dose25,terminé,identique,0,16.685738342,16.6857383455,3.46e-09,0.171435696956,0.171435697135,1.79e-10,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C219_i0000_dose25.npy
+C219,0,dose10,terminé,identique,0,13.7692618473,13.7692618423,-4.96e-09,0.108077818688,0.108077818655,-3.26e-11,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C219_i0000_dose10.npy
+C238,114,dose25,terminé,identique,0,22.6407352902,22.6407352871,-3.13e-09,0.331595077488,0.331595077579,9.06e-11,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C238_i0114_dose25.npy
+C238,114,dose10,terminé,identique,0,18.5518726577,18.551872658,3e-10,0.20810527724,0.208105277225,-1.51e-11,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C238_i0114_dose10.npy
+C001,157,dose25,en attente,non comparable (patient non terminé),,25.333748104,,,0.463082912467,,,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C001_i0157_dose25.npy
+C001,157,dose10,en attente,non comparable (patient non terminé),,21.4694301078,,,0.316774097815,,,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C001_i0157_dose10.npy
+C095,161,dose25,en attente,non comparable (patient non terminé),,27.2931898157,,,0.612583686916,,,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C095_i0161_dose25.npy
+C095,161,dose10,en attente,non comparable (patient non terminé),,23.8931495447,,,0.458122035422,,,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C095_i0161_dose10.npy
+C009,140,dose25,en attente,non comparable (patient non terminé),,22.2296911817,,,0.344796141194,,,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C009_i0140_dose25.npy
+C009,140,dose10,en attente,non comparable (patient non terminé),,18.2588505838,,,0.222446052053,,,F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C009_i0140_dose10.npy

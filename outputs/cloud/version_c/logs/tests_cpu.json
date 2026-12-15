@@ -1,0 +1,148 @@
+{
+  "appareil": "cpu",
+  "entrainement_lance": false,
+  "tests": {
+    "imports_isolation": {
+      "statut": "reussi",
+      "detail": {
+        "modules": [
+          "src.partie_c.version_c",
+          "src.partie_c.version_c.model",
+          "src.partie_c.version_c.diffusion",
+          "src.partie_c.version_c.dataset",
+          "src.partie_c.version_c.train",
+          "src.partie_c.version_c.validate",
+          "src.partie_c.version_c.checkpoint",
+          "src.partie_c.version_c.utils",
+          "src.partie_c.version_c.losses"
+        ],
+        "imports_a_b": [],
+        "titre": "Version C : DDPM résiduel conditionnel avec contrainte de contours."
+      }
+    },
+    "modele_dimensions": {
+      "statut": "reussi",
+      "detail": {
+        "classe": "UNetResiduelConditionnel",
+        "parametres": 5908321,
+        "forme_sortie": [
+          2,
+          1,
+          128,
+          128
+        ],
+        "taille_image": 128,
+        "pas_diffusion": 1000,
+        "equations": {
+          "pas": 1000,
+          "beta_0": 9.999999747378752e-05,
+          "beta_dernier": 0.019999999552965164,
+          "alpha_bar_0": 0.9998999834060669,
+          "alpha_bar_dernier": 4.0358307160204276e-05,
+          "perte_diffusion": 1.0144034624099731,
+          "perte_contours": 1.4302853345870972,
+          "perte_totale": 1.157431960105896,
+          "forme_ddpm": [
+            1,
+            1,
+            8,
+            8
+          ],
+          "forme_ddim": [
+            1,
+            1,
+            8,
+            8
+          ],
+          "cible_perte": "epsilon",
+          "cible_residuelle": "r0 = x - y",
+          "contrainte": "sobel"
+        }
+      }
+    },
+    "absence_fuite_partitions": {
+      "statut": "reussi",
+      "detail": {
+        "train": 68,
+        "validation": 15,
+        "test": 15,
+        "c158_exclu": true,
+        "test_bloque": true,
+        "patient_train": "C002",
+        "patient_validation": "C001"
+      }
+    },
+    "composantes_loss": {
+      "statut": "reussi",
+      "detail": {
+        "diffusion": 1.5928194522857666,
+        "contours": 20.578689575195312,
+        "lambda_contours": 0.1,
+        "cible_diffusion": "epsilon",
+        "methode_contours": "sobel"
+      }
+    },
+    "loss_totale": {
+      "statut": "reussi",
+      "detail": {
+        "totale": 3.650688409805298,
+        "formule": "L_diff + lambda_contours * L_contour",
+        "attendue": 3.650688409805298
+      }
+    },
+    "backward_nan_inf": {
+      "statut": "reussi",
+      "detail": {
+        "gradients": 228,
+        "finis": true
+      }
+    },
+    "reconstruction": {
+      "statut": "reussi",
+      "detail": {
+        "erreur_max": 5.960464477539063e-08,
+        "formule": "x_hat = y + r_hat_0"
+      }
+    },
+    "checkpoint": {
+      "statut": "reussi",
+      "detail": {
+        "chemin": "F:\\MedRestore_Gen\\temp\\version_c_checkpoint_cpu\\essai_cpu.pt",
+        "formulation": "version_c_epsilon_residuel_contours",
+        "lambda_contours": 0.1,
+        "torch_rng": true,
+        "poids_restaures": true
+      }
+    },
+    "fichiers_a_b_inchanges": {
+      "statut": "reussi",
+      "detail": {
+        "fichiers_ab_compares": 66,
+        "dataset_compares": 396,
+        "sha256_inchanges": true,
+        "mtime_inchanges": true,
+        "imports_a_b": []
+      }
+    }
+  },
+  "parametres": 5908321,
+  "residu": {
+    "forme": [
+      4,
+      1,
+      128,
+      128
+    ],
+    "min": -0.6959609389305115,
+    "max": 0.7251095175743103,
+    "moyenne": -0.005214418284595013,
+    "fini": true
+  },
+  "pertes": {
+    "diffusion": 1.5928194522857666,
+    "contours": 20.578689575195312,
+    "totale": 3.650688409805298
+  },
+  "tous_reussis": true,
+  "instant": 1797242868.1494033
+}

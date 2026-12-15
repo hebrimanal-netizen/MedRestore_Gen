@@ -1,0 +1,5 @@
+statut: obsolete
+
+Cette note datait de l'arrêt du 2026-12-03 00:26 UTC : le pilote n'avait pas été lancé, C: avait 45039616 octets libres, et aucune PNG n'existait.
+
+Le pilote a ensuite été exécuté. Les planches calculées sont les six fichiers *_comparaison.png de ce dossier. Cette note n'est pas une figure. Les PNG du prototype n'ont pas été recopiés ni régénérés.

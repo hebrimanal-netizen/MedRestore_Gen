@@ -1,0 +1,21 @@
+{
+  "moment": "avant_simulation",
+  "utc": "2026-12-02T21:01:04.386499+00:00",
+  "cwd": "F:\\MedRestore_Gen",
+  "executable_python": "C:\\Users\\info\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "executable_note": "L'interpréteur est installé sous C:\\Users\\info\\AppData\\Local\\Programs\\Python. Il n'est pas sur F:.",
+  "TEMP": "F:\\MedRestore_Gen\\outputs\\logs\\tmp",
+  "TMP": "F:\\MedRestore_Gen\\outputs\\logs\\tmp",
+  "TMPDIR": "F:\\MedRestore_Gen\\outputs\\logs\\tmp",
+  "MPLCONFIGDIR": "F:\\MedRestore_Gen\\outputs\\logs\\cache",
+  "PYTHONPYCACHEPREFIX": "F:\\MedRestore_Gen\\outputs\\logs\\cache",
+  "PIP_CACHE_DIR": "F:\\MedRestore_Gen\\outputs\\logs\\cache",
+  "XDG_CACHE_HOME": "F:\\MedRestore_Gen\\outputs\\logs\\cache",
+  "script": "F:\\MedRestore_Gen\\medrestore\\simuler_bruit.py",
+  "config": "F:\\MedRestore_Gen\\config\\bruit.json",
+  "dossier_sorties": "F:\\MedRestore_Gen\\outputs\\partie_b\\prototype_C219_slice172",
+  "figures_partie_a_non_touchees": "F:\\MedRestore_Gen\\outputs\\figures",
+  "espace_libre_F_octets": 52156657664,
+  "espace_libre_C_octets": 260661248,
+  "simulation_lancee": false
+}

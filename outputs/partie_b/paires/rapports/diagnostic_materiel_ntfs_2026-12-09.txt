@@ -1,0 +1,16 @@
+Diagnostic materiel et NTFS — F: — 2026-12-09 19:04 (heure locale = UTC, Morocco Standard Time offset 0)
+Session : non administrateur (DESKTOP-IIVMSSK\info). Aucune reparation lancee.
+
+Disque : Disk 1, Realtek RTL9210B-CG, BusType USB, MediaType SSD, firmware 1.00, serie 0000000000000000, ~238,47 Go.
+Sante disque : Healthy / Online (pont). Volume F: : Warning / Full Repair Needed. Bit dirty : positionne (fsutil « n est pas integre », DirtyBitSet=True) avant et apres scan.
+Pilote actuel : USBSTOR (usbstor.inf, section USBSTOR_BULK.NT, service USBSTOR), pas UASP. PnP OK, CM_PROB_NONE.
+Port : Port_#0004.Hub_#0002, chemin HS04 (USB 2.0) sur controleur Intel xHCI USB 3.10 (VEN_8086 DEV_51ED). Aucun peripherique UASP present.
+SMART : non lisible. Get-StorageReliabilityCounter : acces CIM refuse. MSStorageDriver_FailurePredictStatus : Non pris en charge. smartctl : absent, non installe.
+
+Scan : Repair-Volume -DriveLetter F -Scan -> NoErrorsFound en ~4,8 s (19:03:57 a 19:04:02). Apres scan, dirty inchange, HealthStatus Warning, OperationalStatus Full Repair Needed. F: non declare sain.
+Partition Recovery du meme USB (P4, sans lettre) : egalement Warning / Full Repair Needed.
+
+Espace : C: libre 0,795 Go (rappel ~0,20 Go) ; D: libre 0,33 Go ; F: libre 44,151 Go. Pas d autre disque interne. Telephone en charge, non utilise.
+Sauvegarde 6,14 Go : absente hors F:. Generation non lancee.
+
+Evenements 7 jours (disque 1) : disk 11=23, 51=456, 153=27, 7=0, 157=0. UASPStor 129=13 (dernier 09/12 08:40). NTFS 55 sur F:=2. NTFS 140 sur F:=10. NTFS 98 erreur : F: et Recovery (chkdsk hors ligne requis). Depuis 17:11Z : pas d erreur disk/UASP ; 98 erreur x4 (2 F:, 2 Recovery).

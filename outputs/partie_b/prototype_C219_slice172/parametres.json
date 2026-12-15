@@ -1,0 +1,185 @@
+{
+  "utc": "2026-12-02T21:01:16.932012+00:00",
+  "patient_id": "C219",
+  "index_dans_npy": 172,
+  "sop_uid": "1.3.6.1.4.1.9590.100.1.2.282002997610178211018683767672040443319",
+  "numero_instance": 172,
+  "position_z_mm": -194.85,
+  "forme_volume_lu_non_transforme": [
+    344,
+    256,
+    256
+  ],
+  "empreinte_sha256_coupe_float32": "13e894bbeecdc6eebfd9aa0a966ffdc64b25dc85dbafa77d2f4413c8fb0b269a",
+  "x_min": 0.0,
+  "x_max": 0.9886327981948853,
+  "x_moyenne": 0.23292488917007836,
+  "espacement_ligne_apres_mm": 1.40625,
+  "espacement_colonne_apres_mm": 1.40625,
+  "ecart_espacements": 0.0,
+  "pas_cm": 0.140625,
+  "mu_eau_cm_inv": 0.2,
+  "approximation": "mu_rel = max(HU/1000+1, 0), f = mu_rel*mu_eau*pas_cm. Pas une calibration.",
+  "theta_n": 360,
+  "theta_min": 0.0,
+  "theta_max": 179.5,
+  "theta_endpoint": false,
+  "circle": {
+    "coins_8x8": {
+      "haut_gauche": {
+        "min": 0.0,
+        "max": 0.022437499836087227,
+        "moyenne": 0.007388166242890293
+      },
+      "haut_droit": {
+        "min": 0.0,
+        "max": 0.02107812464237213,
+        "moyenne": 0.005832013819599524
+      },
+      "bas_gauche": {
+        "min": 0.0,
+        "max": 0.6124609708786011,
+        "moyenne": 0.169745449515176
+      },
+      "bas_droit": {
+        "min": 0.0,
+        "max": 0.6140937209129333,
+        "moyenne": 0.1032243647314317
+      }
+    },
+    "seuil_coin_x": 0.05,
+    "seuil_fraction_exterieur": 0.01,
+    "coins_au_niveau_air": false,
+    "exterieur_n": 14105,
+    "exterieur_max": 0.6462968587875366,
+    "exterieur_moyenne": 0.08606048641147372,
+    "exterieur_p95": 0.5063500165939331,
+    "fraction_exterieur_sup_seuil": 0.2604750088621056,
+    "exterieur_au_niveau_air": false,
+    "circle": false,
+    "masque_circulaire_applique": false
+  },
+  "radon": {
+    "preserve_range": true,
+    "circle": false
+  },
+  "iradon": {
+    "filter_name": "ramp",
+    "output_size": 256,
+    "interpolation": "linear",
+    "circle": false,
+    "preserve_range": true
+  },
+  "n0_reference": 27000,
+  "n0_statut": "initial_non_valide",
+  "doses": [
+    {
+      "dose_code": 25,
+      "N0": 6750,
+      "graine": [
+        42,
+        219,
+        172,
+        25
+      ]
+    },
+    {
+      "dose_code": 10,
+      "N0": 2700,
+      "graine": [
+        42,
+        219,
+        172,
+        10
+      ]
+    }
+  ],
+  "plancher": "p = -log(maximum(counts, 1) / N0)",
+  "metriques_definition": {
+    "espace": "[0,1]",
+    "data_range": 1.0,
+    "rmse": "sqrt(mean((x_hat-x)^2))",
+    "rmse_hu": "rmse * 2000"
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2",
+    "skimage": "0.26.0"
+  },
+  "avertissements": [],
+  "espace_libre_F_apres_octets": 52154544128,
+  "espace_libre_C_apres_octets": 259547136,
+  "fichiers_source_inchanges": true,
+  "sinogramme_forme": [
+    363,
+    360
+  ],
+  "stats_doses": [
+    {
+      "dose_code": 25,
+      "N0": 6750,
+      "lambda": {
+        "min": 4.420382191885375,
+        "max": 6750.0,
+        "moyenne": 2241.1489595232956,
+        "mediane": 495.885633143958,
+        "ecart_type": 2771.632181449008,
+        "p01": 21.4422390975408,
+        "p05": 49.73959408421396,
+        "p95": 6750.0,
+        "p99": 6750.0
+      },
+      "counts": {
+        "min": 0.0,
+        "max": 7070.0,
+        "moyenne": 2241.27196969697,
+        "mediane": 497.0,
+        "ecart_type": 2772.1961915811103,
+        "p01": 20.0,
+        "p05": 48.0,
+        "p95": 6769.049999999988,
+        "p99": 6863.0
+      },
+      "counts_zeros": 1,
+      "counts_total": 130680,
+      "pct_counts_egal_0": 0.0007652280379553107,
+      "fraction_lambda_nul": 0.0,
+      "fraction_lambda_inferieur_1": 0.0,
+      "projection_min": -0.04631797502404287,
+      "projection_max": 8.817297783866575
+    },
+    {
+      "dose_code": 10,
+      "N0": 2700,
+      "lambda": {
+        "min": 1.7681528767541501,
+        "max": 2700.0,
+        "moyenne": 896.4595838093182,
+        "mediane": 198.3542532575832,
+        "ecart_type": 1108.6528725796034,
+        "p01": 8.57689563901632,
+        "p05": 19.895837633685584,
+        "p95": 2700.0,
+        "p99": 2700.0
+      },
+      "counts": {
+        "min": 0.0,
+        "max": 2915.0,
+        "moyenne": 896.4312136516681,
+        "mediane": 198.0,
+        "ecart_type": 1109.0345175322766,
+        "p01": 7.0,
+        "p05": 19.0,
+        "p95": 2716.0,
+        "p99": 2772.0
+      },
+      "counts_zeros": 18,
+      "counts_total": 130680,
+      "pct_counts_egal_0": 0.013774104683195593,
+      "fraction_lambda_nul": 0.0,
+      "fraction_lambda_inferieur_1": 0.0,
+      "projection_min": -0.07661804679217239,
+      "projection_max": 7.901007051992421
+    }
+  ]
+}

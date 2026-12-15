@@ -1,0 +1,17 @@
+# Text files are normalised by Git. Medical binaries are not stored with Git LFS:
+# they are excluded by .gitignore and must not be pushed.
+* text=auto
+
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.dcm binary
+*.npy binary
+*.npz binary
+*.pt binary
+*.pth binary
+*.ckpt binary
+*.safetensors binary
+*.zip binary

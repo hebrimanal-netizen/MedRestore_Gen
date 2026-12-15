@@ -1,0 +1,65 @@
+{
+  "forme_volume_lue": [
+    344,
+    256,
+    256
+  ],
+  "forme_coupe": [
+    256,
+    256
+  ],
+  "dtype_coupe": "float64_copie",
+  "x_min": 0.0,
+  "x_max": 0.9886327981948853,
+  "x_moyenne": 0.23292488917007836,
+  "espacement_ligne_apres_mm": 1.40625,
+  "espacement_colonne_apres_mm": 1.40625,
+  "ecart_espacements": 0.0,
+  "coins_8x8": {
+    "haut_gauche": {
+      "min": 0.0,
+      "max": 0.022437499836087227,
+      "moyenne": 0.007388166242890293
+    },
+    "haut_droit": {
+      "min": 0.0,
+      "max": 0.02107812464237213,
+      "moyenne": 0.005832013819599524
+    },
+    "bas_gauche": {
+      "min": 0.0,
+      "max": 0.6124609708786011,
+      "moyenne": 0.169745449515176
+    },
+    "bas_droit": {
+      "min": 0.0,
+      "max": 0.6140937209129333,
+      "moyenne": 0.1032243647314317
+    }
+  },
+  "hors_cercle_n": 14105,
+  "hors_cercle_max": 0.6462968587875366,
+  "hors_cercle_p95": 0.5063500165939331,
+  "hors_cercle_moyenne": 0.08606048641147372,
+  "fraction_hors_cercle_sup_0_02": 0.5278270116979794,
+  "skimage_ok": true,
+  "skimage_version": "0.26.0",
+  "radon_params": [
+    "image",
+    "theta",
+    "circle",
+    "preserve_range"
+  ],
+  "iradon_params": [
+    "radon_image",
+    "theta",
+    "output_size",
+    "filter_name",
+    "interpolation",
+    "circle",
+    "preserve_range"
+  ],
+  "ssim_ok": true,
+  "erreur_import": null,
+  "numpy_version": "2.4.6"
+}

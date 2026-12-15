@@ -1,0 +1,101 @@
+# MedRestore Gen — files that must not be published.
+# Medical pixels, dataset volumes, checkpoints, secrets, and local scratch
+# stay on disk. This file does not delete them.
+
+# --- Python and local environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Secrets and credentials ---
+secrets/
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+*credentials*.json
+*.pem
+id_rsa
+id_ed25519
+
+# --- Scratch, caches, editor and agent artefacts ---
+temp/
+.cursor/
+agent-tools/
+*.code-workspace
+
+# --- DICOM and derived volumes (keep empty-folder markers only) ---
+data/raw/**
+!data/raw/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+data/tmp_zip/**
+!data/tmp_zip/.gitkeep
+
+# Image and array formats, wherever they appear.
+# *.part covers interrupted writes such as volume.npy.part.
+**/*.dcm
+**/*.dicom
+**/*.nii
+**/*.nii.gz
+**/*.npy
+**/*.npz
+**/*.part
+**/*.mha
+**/*.mhd
+
+# --- Checkpoints and weight files ---
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/*.safetensors
+**/*.onnx
+**/*.bin
+
+# --- Archives (dataset packs and code dumps) ---
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+
+# --- Rendered slices and other image outputs ---
+# These are pixel data (QC slices, error maps, sinograms), not code.
+outputs/**/*.png
+outputs/**/*.jpg
+outputs/**/*.jpeg
+outputs/**/*.tif
+outputs/**/*.tiff
+outputs/**/*.bmp
+outputs/**/*.gif
+
+# Bulky transfer staging. Small manifests next to these folders can still be tracked.
+outputs/cloud_preparation/envoi_test_scelle/
+outputs/cloud_preparation/envoi_train_validation/
+outputs/cloud_preparation/essai_technique/
+outputs/logs/cache/
+outputs/logs/__pycache__/
+outputs/logs/tmp/
+outputs/logs/audit_avant_pilote_20261203_061746.txt
+
+# Notebooks whose saved outputs embed medical figures.
+# Output-stripped copies are in notebooks/github_clean/.
+# Originals are left untouched on disk.
+notebooks/Partie_B_Simulation_CT.ipynb
+notebooks/Partie_B_Simulation_et_Analyse_du_Bruit_CT.ipynb
+
+# --- OS ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+ehthumbs.db

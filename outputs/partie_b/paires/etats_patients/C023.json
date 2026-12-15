@@ -1,0 +1,13 @@
+{
+  "patient_id": "C023",
+  "termine": true,
+  "generation_complete_cohorte": false,
+  "n_coupes": 283,
+  "split": "train",
+  "schema": "lignes_index",
+  "fichiers": {
+    "dose25": "F:\\MedRestore_Gen\\outputs\\partie_b\\paires\\y\\dose25\\C023.npy",
+    "dose10": "F:\\MedRestore_Gen\\outputs\\partie_b\\paires\\y\\dose10\\C023.npy"
+  },
+  "utc": "2026-12-07T22:40:59.670669+00:00"
+}

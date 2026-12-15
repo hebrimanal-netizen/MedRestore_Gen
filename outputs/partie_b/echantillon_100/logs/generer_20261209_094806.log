@@ -1,0 +1,5 @@
+2026-12-09T09:48:16.319916+00:00 NOTE F: instable HealthStatus=Warning OperationalStatus=Full Repair Needed. Aucun événement de la liste depuis 30 min : démarrage autorisé par la procédure, chkdsk non lancé.
+## 2026-12-09T09:48:18.149674+00:00 — génération démarrée pid=7960 patients=64
+DEJA_VALIDE C001
+PATIENT_OK C004 K=100 selectionne=100 sha25=F2A1679A1B1BFE5839BD5732EB937462A542F409630BF88E03A34163A17E9AA7 sha10=BCB1D26371D04C015F0AF8E723CA48F30EFB8C09D9390A357876252B9C42C387 debit_environ=1044_coupes_h pid=7960
+PATIENT_OK C004 K=100 debit=1044

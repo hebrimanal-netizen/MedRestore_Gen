@@ -1,0 +1,171 @@
+{
+  "C009": {
+    "patient": "C009",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C031": {
+    "patient": "C031",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C042": {
+    "patient": "C042",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C049": {
+    "patient": "C049",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C067": {
+    "patient": "C067",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C095": {
+    "patient": "C095",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C099": {
+    "patient": "C099",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C100": {
+    "patient": "C100",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C102": {
+    "patient": "C102",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C111": {
+    "patient": "C111",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C121": {
+    "patient": "C121",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C166": {
+    "patient": "C166",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C189": {
+    "patient": "C189",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C213": {
+    "patient": "C213",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C218": {
+    "patient": "C218",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C227": {
+    "patient": "C227",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C232": {
+    "patient": "C232",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C245": {
+    "patient": "C245",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C249": {
+    "patient": "C249",
+    "succes": true,
+    "telecharge": false,
+    "raison": "deja_complet"
+  },
+  "C257": {
+    "patient": "C257",
+    "succes": true,
+    "erreur": null,
+    "forme_npy": [
+      357,
+      256,
+      256
+    ],
+    "ecart_lut_hu_max": 0.0
+  },
+  "C258": {
+    "patient": "C258",
+    "succes": true,
+    "erreur": null,
+    "forme_npy": [
+      322,
+      256,
+      256
+    ],
+    "ecart_lut_hu_max": 0.0
+  },
+  "C261": {
+    "patient": "C261",
+    "succes": true,
+    "erreur": null,
+    "forme_npy": [
+      329,
+      256,
+      256
+    ],
+    "ecart_lut_hu_max": 0.0
+  },
+  "C290": {
+    "patient": "C290",
+    "succes": true,
+    "erreur": null,
+    "forme_npy": [
+      303,
+      256,
+      256
+    ],
+    "ecart_lut_hu_max": 0.0
+  },
+  "C295": {
+    "patient": "C295",
+    "succes": true,
+    "erreur": null,
+    "forme_npy": [
+      303,
+      256,
+      256
+    ],
+    "ecart_lut_hu_max": 0.0
+  }
+}

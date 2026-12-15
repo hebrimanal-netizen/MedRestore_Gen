@@ -1,0 +1,15 @@
+90177664|639317648391114893|F:\MedRestore_Gen\data\processed\C219.npy
+323431|639317547970155054|F:\MedRestore_Gen\data\processed\C219.meta.json
+82313344|639317636100867155|F:\MedRestore_Gen\data\processed\C001.npy
+414|639317546832351956|F:\MedRestore_Gen\data\splits\train.txt
+90|639317546832372247|F:\MedRestore_Gen\data\splits\validation.txt
+90|639317546832392205|F:\MedRestore_Gen\data\splits\test.txt
+2151|639318420769425554|F:\MedRestore_Gen\config\bruit.json
+1120|639318420769330150|F:\MedRestore_Gen\outputs\partie_b\prototype_C219_slice172\metriques.csv
+364|639318756272256859|F:\MedRestore_Gen\outputs\partie_b\pilote\etat_pilote.json
+262272|639318755957393599|F:\MedRestore_Gen\outputs\partie_b\pilote\coupes\C219_i0172_dose25.npy
+49175|639318424970986439|F:\MedRestore_Gen\medrestore\simuler_bruit.py
+526654|639317548316448326|F:\MedRestore_Gen\data\raw\C001\00000001.dcm
+1507|639317550729062240|F:\MedRestore_Gen\notebooks\01_donnees_et_partition.ipynb
+2477973|639318464597247840|F:\MedRestore_Gen\notebooks\Partie_B_Simulation_CT.ipynb
+609770|639317636124162489|F:\MedRestore_Gen\outputs\figures\C001_avant_apres.png

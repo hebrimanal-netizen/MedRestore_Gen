@@ -1,0 +1,154 @@
+{
+  "split": "validation",
+  "usage": "validation",
+  "test_ouvert": false,
+  "reseau": "non_entraine",
+  "graine": 42,
+  "t_epsilon_figes": true,
+  "t": [
+    542,
+    67,
+    876,
+    414,
+    26,
+    335,
+    620,
+    924
+  ],
+  "n_patches_pertes": 8,
+  "patients": [
+    "C001",
+    "C001",
+    "C001",
+    "C001",
+    "C001",
+    "C001",
+    "C001",
+    "C001"
+  ],
+  "doses": [
+    "dose25",
+    "dose10",
+    "dose25",
+    "dose10",
+    "dose25",
+    "dose10",
+    "dose25",
+    "dose10"
+  ],
+  "grille": [
+    0.01,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "L_diff": 1.5954806804656982,
+  "L_contour": 93.05745697021484,
+  "candidats": [
+    {
+      "lambda": 0.01,
+      "L_diff": 1.5954806804656982,
+      "L_contour": 93.05745697021484,
+      "L": 2.526055335998535,
+      "lambda_L_contour": 0.9305745697021485,
+      "rapport_r": 0.5832565577857871,
+      "gradients_finis": true,
+      "norme_gradient": 10.60958480834961,
+      "n_gradients": 228,
+      "admissible": true,
+      "raison": "admissible",
+      "ecart_cible": 0.08325655778578711
+    },
+    {
+      "lambda": 0.05,
+      "L_diff": 1.5954806804656982,
+      "L_contour": 93.05745697021484,
+      "L": 6.248353958129883,
+      "lambda_L_contour": 4.652872848510742,
+      "rapport_r": 2.9162827889289353,
+      "gradients_finis": true,
+      "norme_gradient": 14.922242164611816,
+      "n_gradients": 228,
+      "admissible": false,
+      "raison": "rapport_hors_intervalle"
+    },
+    {
+      "lambda": 0.1,
+      "L_diff": 1.5954806804656982,
+      "L_contour": 93.05745697021484,
+      "L": 10.901226997375488,
+      "lambda_L_contour": 9.305745697021484,
+      "rapport_r": 5.832565577857871,
+      "gradients_finis": true,
+      "norme_gradient": 20.9747371673584,
+      "n_gradients": 228,
+      "admissible": false,
+      "raison": "rapport_hors_intervalle"
+    },
+    {
+      "lambda": 0.2,
+      "L_diff": 1.5954806804656982,
+      "L_contour": 93.05745697021484,
+      "L": 20.206972122192383,
+      "lambda_L_contour": 18.611491394042968,
+      "rapport_r": 11.665131155715741,
+      "gradients_finis": true,
+      "norme_gradient": 33.76243209838867,
+      "n_gradients": 228,
+      "admissible": false,
+      "raison": "rapport_hors_intervalle"
+    }
+  ],
+  "ddim": {
+    "pas": 50,
+    "n_patches": 4,
+    "mesures": [
+      {
+        "index": 0,
+        "patient": "C001",
+        "dose": "dose25",
+        "indice": 0,
+        "rmse": 0.3746102750301361,
+        "psnr": 8.528406339743979,
+        "secondes": 25.880496700003278
+      },
+      {
+        "index": 1,
+        "patient": "C001",
+        "dose": "dose10",
+        "indice": 0,
+        "rmse": 0.38971614837646484,
+        "psnr": 8.185032227658324,
+        "secondes": 21.318112299995846
+      },
+      {
+        "index": 2,
+        "patient": "C001",
+        "dose": "dose25",
+        "indice": 3,
+        "rmse": 0.38687512278556824,
+        "psnr": 8.248583926955215,
+        "secondes": 24.25373209999816
+      },
+      {
+        "index": 3,
+        "patient": "C001",
+        "dose": "dose10",
+        "indice": 3,
+        "rmse": 0.39616209268569946,
+        "psnr": 8.042541952681438,
+        "secondes": 23.744965000005323
+      }
+    ],
+    "rmse_moyen": 0.38684090971946716,
+    "psnr_moyen": 8.25114111175974,
+    "depend_de_lambda": false
+  },
+  "decision": {
+    "choix": 0.01,
+    "bloque": false,
+    "raison": "min_abs_r_moins_0_50"
+  },
+  "critere": "F:\\MedRestore_Gen\\outputs\\cloud\\version_c\\calibration_lambda\\critere_avant_mesures.md",
+  "entrainement_lance": false
+}

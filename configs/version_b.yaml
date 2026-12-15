@@ -1,0 +1,54 @@
+# Version B — DDPM résiduel conditionnel.
+# Cible DDPM : le bruit epsilon_theta(r_t, y, t), pas le résidu r0.
+# Résidu observé : r0 = x - y. Reconstruction : x_hat = y + r_hat_0.
+# Même calendrier que Version A (T = 1000, linéaire, beta 1e-4 à 0,02).
+# Taille 128 : Version A n'utilise pas 256. Le brief 128×128 est aligné.
+# L'entraînement n'est pas lancé par ce fichier seul :
+# il faut --entrainement-complet. Ce poste n'a pas de GPU CUDA.
+
+graine: 42
+appareil: auto
+taille_image: 128
+taille_source: 256
+batch: 4
+workers: 0
+pin_memory: true
+canaux_base: 32
+multiplicateurs: [1, 2, 4, 4]
+blocs_residuels: 2
+attention_au_goulot: true
+dimension_temps: 128
+pas_diffusion: 1000
+calendrier: lineaire
+beta_debut: 0.0001
+beta_fin: 0.02
+espace: image
+clip_r0: true
+borne_r0: 1.0
+optimiseur: adamw
+taux_apprentissage: 0.0001
+weight_decay: 0.01
+epoques: 20
+patience: 8
+clip_gradient: 1.0
+precision_mixte: true
+precision_mode: auto
+pas_journal: 20
+reserve_gio: 8
+intervalle_sauvegarde_secondes: 3600
+pas_ddim_figures: 50
+dossier_sortie: outputs/cloud/version_b
+formulation: version_b_epsilon_residuel
+cible_ddpm: epsilon
+cible_residuelle: r0 = x - y
+reconstruction: x_hat = y + r_hat_0
+
+# Optimisations d'execution. Elles ne changent ni l'architecture, ni la perte,
+# ni les hyperparametres scientifiques. Defauts choisis pour ne pas modifier
+# la science d'un run deja commence, sauf bf16_materiel_seulement :
+# sur T4, auto + is_bf16_supported() peut activer un BF16 emule.
+# Mettre bf16_materiel_seulement: false pour retrouver l'ancien auto.
+cudnn_benchmark: false
+sauter_lots_reprise: true
+bf16_materiel_seulement: true
+

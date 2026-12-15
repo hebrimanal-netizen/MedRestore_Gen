@@ -1,0 +1,12 @@
+{
+  "statut": "pilote_termine",
+  "generation_complete": false,
+  "ceci_nest_pas_la_generation_complete": true,
+  "patients_marques_termines_dans_paires": [],
+  "aucun_patient_termine_dans_paires": true,
+  "paires_y_ecrit": false,
+  "bit_a_bit_C219_172_dose25": true,
+  "ecarts_prototype": [],
+  "n_coupes_pilote": 6,
+  "utc": "2026-12-03T06:20:27.210685+00:00"
+}

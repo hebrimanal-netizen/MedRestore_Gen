@@ -1,0 +1,8 @@
+{
+    "action":  "fichier_temporaire_supprime",
+    "chemin":  "C:\\Users\\info\\MedRestore_Gen\\_probe_one.dcm",
+    "motif":  "DICOM temporaire d inspection d une seule coupe, isole, supprime de C apres verification de la copie du code sur F",
+    "sha256":  "DE746C48DF035081E3F82A76BFB523BC4F6CDBD8D6DDB36624C2B731A99CC847",
+    "date_utc":  "2026-12-01T20:12:55Z",
+    "octets":  526612
+}

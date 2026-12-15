@@ -1,0 +1,1722 @@
+{"utc": "2026-12-01T20:44:31+00:00", "message": "Début partie A. Libre F: 79149195264 octets. Python 3.11.9. numpy 2.4.6, pydicom 3.0.2, pillow 12.3.0, matplotlib 3.11.2"}
+{"utc": "2026-12-01T20:44:31+00:00", "message": "Contrôle algébrique : conforme"}
+{"utc": "2026-12-01T20:44:31+00:00", "message": "Interrogation du catalogue public LDCT..."}
+{"utc": "2026-12-01T20:44:43+00:00", "message": "Partition gelée : {'train': 69, 'validation': 15, 'test': 15}"}
+{"utc": "2026-12-01T20:44:43+00:00", "message": "Patient C219 (train), série 1.2.840.113713.4.100.1.2.621301228127713668110547010400225, 344 coupes annoncées"}
+{"utc": "2026-12-01T20:44:43+00:00", "message": "  espace libre avant téléchargement : 79149010944 octets, besoin estimé 502479136 octets"}
+{"utc": "2026-12-01T20:45:00+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T20:45:15+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T20:45:28+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T20:45:42+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T20:45:55+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T20:46:05+00:00", "message": "  téléchargement terminé, essai 1, 121.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.621301228127713668110547010400225"}
+{"utc": "2026-12-01T20:46:19+00:00", "message": "  lecture 1/344"}
+{"utc": "2026-12-01T20:46:19+00:00", "message": "  lecture 26/344"}
+{"utc": "2026-12-01T20:46:20+00:00", "message": "  lecture 51/344"}
+{"utc": "2026-12-01T20:46:20+00:00", "message": "  lecture 76/344"}
+{"utc": "2026-12-01T20:46:21+00:00", "message": "  lecture 101/344"}
+{"utc": "2026-12-01T20:46:22+00:00", "message": "  lecture 126/344"}
+{"utc": "2026-12-01T20:46:22+00:00", "message": "  lecture 151/344"}
+{"utc": "2026-12-01T20:46:23+00:00", "message": "  lecture 176/344"}
+{"utc": "2026-12-01T20:46:24+00:00", "message": "  lecture 201/344"}
+{"utc": "2026-12-01T20:46:24+00:00", "message": "  lecture 226/344"}
+{"utc": "2026-12-01T20:46:25+00:00", "message": "  lecture 251/344"}
+{"utc": "2026-12-01T20:46:25+00:00", "message": "  lecture 276/344"}
+{"utc": "2026-12-01T20:46:26+00:00", "message": "  lecture 301/344"}
+{"utc": "2026-12-01T20:46:27+00:00", "message": "  lecture 326/344"}
+{"utc": "2026-12-01T20:46:37+00:00", "message": "PATIENT_OK C219 part=train dicom=344 enregistrees=344 npy_octets=90177664 libre_octets=78876033024"}
+{"utc": "2026-12-01T20:46:37+00:00", "message": "Patient C001 (validation), série 1.2.840.113713.4.100.1.2.719060684113555115309634524032775, 314 coupes annoncées"}
+{"utc": "2026-12-01T20:46:37+00:00", "message": "  espace libre avant téléchargement : 78876033024 octets, besoin estimé 463054344 octets"}
+{"utc": "2026-12-01T20:46:44+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T20:46:52+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T20:47:01+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T20:47:08+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T20:47:09+00:00", "message": "  téléchargement terminé, essai 1, 88.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.719060684113555115309634524032775"}
+{"utc": "2026-12-01T20:47:20+00:00", "message": "  lecture 1/314"}
+{"utc": "2026-12-01T20:47:20+00:00", "message": "  lecture 26/314"}
+{"utc": "2026-12-01T20:47:21+00:00", "message": "  lecture 51/314"}
+{"utc": "2026-12-01T20:47:21+00:00", "message": "  lecture 76/314"}
+{"utc": "2026-12-01T20:47:22+00:00", "message": "  lecture 101/314"}
+{"utc": "2026-12-01T20:47:22+00:00", "message": "  lecture 126/314"}
+{"utc": "2026-12-01T20:47:23+00:00", "message": "  lecture 151/314"}
+{"utc": "2026-12-01T20:47:23+00:00", "message": "  lecture 176/314"}
+{"utc": "2026-12-01T20:47:24+00:00", "message": "  lecture 201/314"}
+{"utc": "2026-12-01T20:47:24+00:00", "message": "  lecture 226/314"}
+{"utc": "2026-12-01T20:47:25+00:00", "message": "  lecture 251/314"}
+{"utc": "2026-12-01T20:47:25+00:00", "message": "  lecture 276/314"}
+{"utc": "2026-12-01T20:47:26+00:00", "message": "  lecture 301/314"}
+{"utc": "2026-12-01T20:47:33+00:00", "message": "PATIENT_OK C001 part=validation dicom=314 enregistrees=314 npy_octets=82313344 libre_octets=78626938880"}
+{"utc": "2026-12-01T20:47:33+00:00", "message": "Patient C012 (test), série 1.2.840.113713.4.100.1.2.209025642610450817922674359193580, 351 coupes annoncées"}
+{"utc": "2026-12-01T20:47:33+00:00", "message": "  espace libre avant téléchargement : 78626938880 octets, besoin estimé 511685096 octets"}
+{"utc": "2026-12-01T20:47:49+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T20:48:02+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T20:48:16+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T20:48:30+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T20:48:41+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T20:48:47+00:00", "message": "  téléchargement terminé, essai 1, 114.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.209025642610450817922674359193580"}
+{"utc": "2026-12-01T20:48:59+00:00", "message": "  lecture 1/351"}
+{"utc": "2026-12-01T20:49:00+00:00", "message": "  lecture 26/351"}
+{"utc": "2026-12-01T20:49:01+00:00", "message": "  lecture 51/351"}
+{"utc": "2026-12-01T20:49:01+00:00", "message": "  lecture 76/351"}
+{"utc": "2026-12-01T20:49:02+00:00", "message": "  lecture 101/351"}
+{"utc": "2026-12-01T20:49:02+00:00", "message": "  lecture 126/351"}
+{"utc": "2026-12-01T20:49:03+00:00", "message": "  lecture 151/351"}
+{"utc": "2026-12-01T20:49:04+00:00", "message": "  lecture 176/351"}
+{"utc": "2026-12-01T20:49:04+00:00", "message": "  lecture 201/351"}
+{"utc": "2026-12-01T20:49:05+00:00", "message": "  lecture 226/351"}
+{"utc": "2026-12-01T20:49:06+00:00", "message": "  lecture 251/351"}
+{"utc": "2026-12-01T20:49:06+00:00", "message": "  lecture 276/351"}
+{"utc": "2026-12-01T20:49:07+00:00", "message": "  lecture 301/351"}
+{"utc": "2026-12-01T20:49:07+00:00", "message": "  lecture 326/351"}
+{"utc": "2026-12-01T20:49:08+00:00", "message": "  lecture 351/351"}
+{"utc": "2026-12-01T20:49:17+00:00", "message": "PATIENT_OK C012 part=test dicom=351 enregistrees=351 npy_octets=92012672 libre_octets=78348484608"}
+{"utc": "2026-12-01T20:49:17+00:00", "message": "Patient C180 (train), série 1.2.840.113713.4.100.1.2.137028257812958981309207699782144, 347 coupes annoncées"}
+{"utc": "2026-12-01T20:49:17+00:00", "message": "  espace libre avant téléchargement : 78348484608 octets, besoin estimé 506443160 octets"}
+{"utc": "2026-12-01T20:50:02+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T20:50:07+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T20:50:16+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T20:50:28+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T20:50:37+00:00", "message": "  téléchargement terminé, essai 1, 98.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.137028257812958981309207699782144"}
+{"utc": "2026-12-01T20:50:50+00:00", "message": "  lecture 1/347"}
+{"utc": "2026-12-01T20:50:51+00:00", "message": "  lecture 26/347"}
+{"utc": "2026-12-01T20:50:52+00:00", "message": "  lecture 51/347"}
+{"utc": "2026-12-01T20:50:53+00:00", "message": "  lecture 76/347"}
+{"utc": "2026-12-01T20:50:54+00:00", "message": "  lecture 101/347"}
+{"utc": "2026-12-01T20:50:55+00:00", "message": "  lecture 126/347"}
+{"utc": "2026-12-01T20:50:56+00:00", "message": "  lecture 151/347"}
+{"utc": "2026-12-01T20:50:56+00:00", "message": "  lecture 176/347"}
+{"utc": "2026-12-01T20:50:57+00:00", "message": "  lecture 201/347"}
+{"utc": "2026-12-01T20:50:58+00:00", "message": "  lecture 226/347"}
+{"utc": "2026-12-01T20:50:58+00:00", "message": "  lecture 251/347"}
+{"utc": "2026-12-01T20:50:59+00:00", "message": "  lecture 276/347"}
+{"utc": "2026-12-01T20:50:59+00:00", "message": "  lecture 301/347"}
+{"utc": "2026-12-01T20:51:00+00:00", "message": "  lecture 326/347"}
+{"utc": "2026-12-01T20:51:10+00:00", "message": "PATIENT_OK C180 part=train dicom=347 enregistrees=347 npy_octets=90964096 libre_octets=78073274368"}
+{"utc": "2026-12-01T20:51:10+00:00", "message": "Patient C267 (train), série 1.2.840.113713.4.100.1.2.131522482912143271517793212242223, 333 coupes annoncées"}
+{"utc": "2026-12-01T20:51:10+00:00", "message": "  espace libre avant téléchargement : 78073274368 octets, besoin estimé 488007256 octets"}
+{"utc": "2026-12-01T20:51:24+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T20:51:39+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T20:51:55+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T20:52:15+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T20:52:34+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T20:52:46+00:00", "message": "  téléchargement terminé, essai 1, 118.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.131522482912143271517793212242223"}
+{"utc": "2026-12-01T20:52:58+00:00", "message": "  lecture 1/333"}
+{"utc": "2026-12-01T20:52:58+00:00", "message": "  lecture 26/333"}
+{"utc": "2026-12-01T20:52:59+00:00", "message": "  lecture 51/333"}
+{"utc": "2026-12-01T20:53:00+00:00", "message": "  lecture 76/333"}
+{"utc": "2026-12-01T20:53:00+00:00", "message": "  lecture 101/333"}
+{"utc": "2026-12-01T20:53:01+00:00", "message": "  lecture 126/333"}
+{"utc": "2026-12-01T20:53:01+00:00", "message": "  lecture 151/333"}
+{"utc": "2026-12-01T20:53:02+00:00", "message": "  lecture 176/333"}
+{"utc": "2026-12-01T20:53:02+00:00", "message": "  lecture 201/333"}
+{"utc": "2026-12-01T20:53:03+00:00", "message": "  lecture 226/333"}
+{"utc": "2026-12-01T20:53:03+00:00", "message": "  lecture 251/333"}
+{"utc": "2026-12-01T20:53:04+00:00", "message": "  lecture 276/333"}
+{"utc": "2026-12-01T20:53:04+00:00", "message": "  lecture 301/333"}
+{"utc": "2026-12-01T20:53:05+00:00", "message": "  lecture 326/333"}
+{"utc": "2026-12-01T20:53:14+00:00", "message": "PATIENT_OK C267 part=train dicom=333 enregistrees=333 npy_octets=87294080 libre_octets=77809008640"}
+{"utc": "2026-12-01T20:53:14+00:00", "message": "Patient C027 (train), série 1.2.840.113713.4.100.1.2.257266627111133439114157152103450, 298 coupes annoncées"}
+{"utc": "2026-12-01T20:53:14+00:00", "message": "  espace libre avant téléchargement : 77809008640 octets, besoin estimé 441973748 octets"}
+{"utc": "2026-12-01T20:53:35+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T20:53:54+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T20:54:13+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T20:54:27+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T20:54:38+00:00", "message": "  téléchargement terminé, essai 1, 98.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.257266627111133439114157152103450"}
+{"utc": "2026-12-01T20:54:49+00:00", "message": "  lecture 1/298"}
+{"utc": "2026-12-01T20:54:50+00:00", "message": "  lecture 26/298"}
+{"utc": "2026-12-01T20:54:50+00:00", "message": "  lecture 51/298"}
+{"utc": "2026-12-01T20:54:51+00:00", "message": "  lecture 76/298"}
+{"utc": "2026-12-01T20:54:51+00:00", "message": "  lecture 101/298"}
+{"utc": "2026-12-01T20:54:52+00:00", "message": "  lecture 126/298"}
+{"utc": "2026-12-01T20:54:53+00:00", "message": "  lecture 151/298"}
+{"utc": "2026-12-01T20:54:53+00:00", "message": "  lecture 176/298"}
+{"utc": "2026-12-01T20:54:54+00:00", "message": "  lecture 201/298"}
+{"utc": "2026-12-01T20:54:54+00:00", "message": "  lecture 226/298"}
+{"utc": "2026-12-01T20:54:55+00:00", "message": "  lecture 251/298"}
+{"utc": "2026-12-01T20:54:55+00:00", "message": "  lecture 276/298"}
+{"utc": "2026-12-01T20:55:04+00:00", "message": "PATIENT_OK C027 part=train dicom=298 enregistrees=298 npy_octets=78119040 libre_octets=77571956736"}
+{"utc": "2026-12-01T20:55:04+00:00", "message": "Patient C115 (train), série 1.2.840.113713.4.100.1.2.235607282513978999415315608941443, 287 coupes annoncées"}
+{"utc": "2026-12-01T20:55:04+00:00", "message": "  espace libre avant téléchargement : 77571952640 octets, besoin estimé 427521524 octets"}
+{"utc": "2026-12-01T20:55:46+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T20:55:50+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T20:55:57+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T20:56:04+00:00", "message": "  téléchargement terminé, essai 1, 80.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.235607282513978999415315608941443"}
+{"utc": "2026-12-01T20:56:17+00:00", "message": "  lecture 1/287"}
+{"utc": "2026-12-01T20:56:18+00:00", "message": "  lecture 26/287"}
+{"utc": "2026-12-01T20:56:19+00:00", "message": "  lecture 51/287"}
+{"utc": "2026-12-01T20:56:21+00:00", "message": "  lecture 76/287"}
+{"utc": "2026-12-01T20:56:22+00:00", "message": "  lecture 101/287"}
+{"utc": "2026-12-01T20:56:23+00:00", "message": "  lecture 126/287"}
+{"utc": "2026-12-01T20:56:24+00:00", "message": "  lecture 151/287"}
+{"utc": "2026-12-01T20:56:25+00:00", "message": "  lecture 176/287"}
+{"utc": "2026-12-01T20:56:25+00:00", "message": "  lecture 201/287"}
+{"utc": "2026-12-01T20:56:26+00:00", "message": "  lecture 226/287"}
+{"utc": "2026-12-01T20:56:27+00:00", "message": "  lecture 251/287"}
+{"utc": "2026-12-01T20:56:27+00:00", "message": "  lecture 276/287"}
+{"utc": "2026-12-01T20:56:35+00:00", "message": "PATIENT_OK C115 part=train dicom=287 enregistrees=287 npy_octets=75235456 libre_octets=77344251904"}
+{"utc": "2026-12-01T20:56:35+00:00", "message": "Patient C098 (train), série 1.2.840.113713.4.100.1.2.387356844512134604137219094022023, 299 coupes annoncées"}
+{"utc": "2026-12-01T20:56:35+00:00", "message": "  espace libre avant téléchargement : 77344251904 octets, besoin estimé 443301744 octets"}
+{"utc": "2026-12-01T20:56:51+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T20:57:06+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T20:57:19+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T20:57:34+00:00", "message": "  téléchargement terminé, essai 1, 83.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.387356844512134604137219094022023"}
+{"utc": "2026-12-01T20:57:44+00:00", "message": "  lecture 1/299"}
+{"utc": "2026-12-01T20:57:44+00:00", "message": "  lecture 26/299"}
+{"utc": "2026-12-01T20:57:45+00:00", "message": "  lecture 51/299"}
+{"utc": "2026-12-01T20:57:45+00:00", "message": "  lecture 76/299"}
+{"utc": "2026-12-01T20:57:46+00:00", "message": "  lecture 101/299"}
+{"utc": "2026-12-01T20:57:46+00:00", "message": "  lecture 126/299"}
+{"utc": "2026-12-01T20:57:47+00:00", "message": "  lecture 151/299"}
+{"utc": "2026-12-01T20:57:47+00:00", "message": "  lecture 176/299"}
+{"utc": "2026-12-01T20:57:48+00:00", "message": "  lecture 201/299"}
+{"utc": "2026-12-01T20:57:48+00:00", "message": "  lecture 226/299"}
+{"utc": "2026-12-01T20:57:49+00:00", "message": "  lecture 251/299"}
+{"utc": "2026-12-01T20:57:49+00:00", "message": "  lecture 276/299"}
+{"utc": "2026-12-01T20:57:57+00:00", "message": "PATIENT_OK C098 part=train dicom=299 enregistrees=299 npy_octets=78381184 libre_octets=77108056064"}
+{"utc": "2026-12-01T20:57:57+00:00", "message": "Patient C002 (train), série 1.2.840.113713.4.100.1.2.313767519612442010219922297622038, 280 coupes annoncées"}
+{"utc": "2026-12-01T20:57:57+00:00", "message": "  espace libre avant téléchargement : 77108056064 octets, besoin estimé 418303592 octets"}
+{"utc": "2026-12-01T20:58:11+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T20:58:22+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T20:58:36+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T20:58:54+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T20:59:03+00:00", "message": "  téléchargement terminé, essai 1, 95.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.313767519612442010219922297622038"}
+{"utc": "2026-12-01T20:59:12+00:00", "message": "  lecture 1/280"}
+{"utc": "2026-12-01T20:59:13+00:00", "message": "  lecture 26/280"}
+{"utc": "2026-12-01T20:59:13+00:00", "message": "  lecture 51/280"}
+{"utc": "2026-12-01T20:59:14+00:00", "message": "  lecture 76/280"}
+{"utc": "2026-12-01T20:59:14+00:00", "message": "  lecture 101/280"}
+{"utc": "2026-12-01T20:59:15+00:00", "message": "  lecture 126/280"}
+{"utc": "2026-12-01T20:59:15+00:00", "message": "  lecture 151/280"}
+{"utc": "2026-12-01T20:59:16+00:00", "message": "  lecture 176/280"}
+{"utc": "2026-12-01T20:59:16+00:00", "message": "  lecture 201/280"}
+{"utc": "2026-12-01T20:59:17+00:00", "message": "  lecture 226/280"}
+{"utc": "2026-12-01T20:59:17+00:00", "message": "  lecture 251/280"}
+{"utc": "2026-12-01T20:59:18+00:00", "message": "  lecture 276/280"}
+{"utc": "2026-12-01T20:59:25+00:00", "message": "PATIENT_OK C002 part=train dicom=280 enregistrees=280 npy_octets=73400448 libre_octets=76885766144"}
+{"utc": "2026-12-01T20:59:25+00:00", "message": "Patient C224 (train), série 1.2.840.113713.4.100.1.2.726469688125456121254815581214371, 332 coupes annoncées"}
+{"utc": "2026-12-01T20:59:25+00:00", "message": "  espace libre avant téléchargement : 76885766144 octets, besoin estimé 486691660 octets"}
+{"utc": "2026-12-01T20:59:47+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:00:04+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:00:18+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:00:40+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:01:23+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:01:25+00:00", "message": "  téléchargement terminé, essai 1, 112.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.726469688125456121254815581214371"}
+{"utc": "2026-12-01T21:01:38+00:00", "message": "  lecture 1/332"}
+{"utc": "2026-12-01T21:01:38+00:00", "message": "  lecture 26/332"}
+{"utc": "2026-12-01T21:01:39+00:00", "message": "  lecture 51/332"}
+{"utc": "2026-12-01T21:01:39+00:00", "message": "  lecture 76/332"}
+{"utc": "2026-12-01T21:01:40+00:00", "message": "  lecture 101/332"}
+{"utc": "2026-12-01T21:01:40+00:00", "message": "  lecture 126/332"}
+{"utc": "2026-12-01T21:01:41+00:00", "message": "  lecture 151/332"}
+{"utc": "2026-12-01T21:01:41+00:00", "message": "  lecture 176/332"}
+{"utc": "2026-12-01T21:01:42+00:00", "message": "  lecture 201/332"}
+{"utc": "2026-12-01T21:01:43+00:00", "message": "  lecture 226/332"}
+{"utc": "2026-12-01T21:01:43+00:00", "message": "  lecture 251/332"}
+{"utc": "2026-12-01T21:01:44+00:00", "message": "  lecture 276/332"}
+{"utc": "2026-12-01T21:01:44+00:00", "message": "  lecture 301/332"}
+{"utc": "2026-12-01T21:01:45+00:00", "message": "  lecture 326/332"}
+{"utc": "2026-12-01T21:01:53+00:00", "message": "PATIENT_OK C224 part=train dicom=332 enregistrees=332 npy_octets=87031936 libre_octets=76622315520"}
+{"utc": "2026-12-01T21:01:53+00:00", "message": "Patient C050 (train), série 1.2.840.113713.4.100.1.2.398710534012550405217812294984094, 394 coupes annoncées"}
+{"utc": "2026-12-01T21:01:53+00:00", "message": "  espace libre avant téléchargement : 76622315520 octets, besoin estimé 568246252 octets"}
+{"utc": "2026-12-01T21:02:16+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:02:35+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:02:54+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:03:11+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:03:26+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:03:42+00:00", "message": "  téléchargement terminé, essai 1, 124.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.398710534012550405217812294984094"}
+{"utc": "2026-12-01T21:03:58+00:00", "message": "  lecture 1/394"}
+{"utc": "2026-12-01T21:03:58+00:00", "message": "  lecture 26/394"}
+{"utc": "2026-12-01T21:03:59+00:00", "message": "  lecture 51/394"}
+{"utc": "2026-12-01T21:03:59+00:00", "message": "  lecture 76/394"}
+{"utc": "2026-12-01T21:04:00+00:00", "message": "  lecture 101/394"}
+{"utc": "2026-12-01T21:04:00+00:00", "message": "  lecture 126/394"}
+{"utc": "2026-12-01T21:04:01+00:00", "message": "  lecture 151/394"}
+{"utc": "2026-12-01T21:04:02+00:00", "message": "  lecture 176/394"}
+{"utc": "2026-12-01T21:04:02+00:00", "message": "  lecture 201/394"}
+{"utc": "2026-12-01T21:04:03+00:00", "message": "  lecture 226/394"}
+{"utc": "2026-12-01T21:04:03+00:00", "message": "  lecture 251/394"}
+{"utc": "2026-12-01T21:04:04+00:00", "message": "  lecture 276/394"}
+{"utc": "2026-12-01T21:04:04+00:00", "message": "  lecture 301/394"}
+{"utc": "2026-12-01T21:04:05+00:00", "message": "  lecture 326/394"}
+{"utc": "2026-12-01T21:04:05+00:00", "message": "  lecture 351/394"}
+{"utc": "2026-12-01T21:04:06+00:00", "message": "  lecture 376/394"}
+{"utc": "2026-12-01T21:04:16+00:00", "message": "PATIENT_OK C050 part=train dicom=394 enregistrees=394 npy_octets=103284864 libre_octets=76309278720"}
+{"utc": "2026-12-01T21:04:16+00:00", "message": "Patient C182 (train), série 1.2.840.113713.4.100.1.2.346027513712205900737483805911832, 274 coupes annoncées"}
+{"utc": "2026-12-01T21:04:16+00:00", "message": "  espace libre avant téléchargement : 76309278720 octets, besoin estimé 410424632 octets"}
+{"utc": "2026-12-01T21:04:35+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:04:52+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:05:10+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:05:21+00:00", "message": "  téléchargement terminé, essai 1, 75.5 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.346027513712205900737483805911832"}
+{"utc": "2026-12-01T21:05:31+00:00", "message": "  lecture 1/274"}
+{"utc": "2026-12-01T21:05:32+00:00", "message": "  lecture 26/274"}
+{"utc": "2026-12-01T21:05:32+00:00", "message": "  lecture 51/274"}
+{"utc": "2026-12-01T21:05:33+00:00", "message": "  lecture 76/274"}
+{"utc": "2026-12-01T21:05:34+00:00", "message": "  lecture 101/274"}
+{"utc": "2026-12-01T21:05:34+00:00", "message": "  lecture 126/274"}
+{"utc": "2026-12-01T21:05:35+00:00", "message": "  lecture 151/274"}
+{"utc": "2026-12-01T21:05:35+00:00", "message": "  lecture 176/274"}
+{"utc": "2026-12-01T21:05:36+00:00", "message": "  lecture 201/274"}
+{"utc": "2026-12-01T21:05:36+00:00", "message": "  lecture 226/274"}
+{"utc": "2026-12-01T21:05:37+00:00", "message": "  lecture 251/274"}
+{"utc": "2026-12-01T21:05:44+00:00", "message": "PATIENT_OK C182 part=train dicom=274 enregistrees=274 npy_octets=71827584 libre_octets=76091867136"}
+{"utc": "2026-12-01T21:05:44+00:00", "message": "Patient C238 (train), série 1.2.840.113713.4.100.1.2.819630896133178165313655155203044, 229 coupes annoncées"}
+{"utc": "2026-12-01T21:05:44+00:00", "message": "  espace libre avant téléchargement : 76091867136 octets, besoin estimé 351230364 octets"}
+{"utc": "2026-12-01T21:06:02+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:06:28+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:06:34+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:06:35+00:00", "message": "  téléchargement terminé, essai 1, 63.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.819630896133178165313655155203044"}
+{"utc": "2026-12-01T21:06:43+00:00", "message": "  lecture 1/229"}
+{"utc": "2026-12-01T21:06:44+00:00", "message": "  lecture 26/229"}
+{"utc": "2026-12-01T21:06:44+00:00", "message": "  lecture 51/229"}
+{"utc": "2026-12-01T21:06:45+00:00", "message": "  lecture 76/229"}
+{"utc": "2026-12-01T21:06:46+00:00", "message": "  lecture 101/229"}
+{"utc": "2026-12-01T21:06:46+00:00", "message": "  lecture 126/229"}
+{"utc": "2026-12-01T21:06:47+00:00", "message": "  lecture 151/229"}
+{"utc": "2026-12-01T21:06:47+00:00", "message": "  lecture 176/229"}
+{"utc": "2026-12-01T21:06:48+00:00", "message": "  lecture 201/229"}
+{"utc": "2026-12-01T21:06:48+00:00", "message": "  lecture 226/229"}
+{"utc": "2026-12-01T21:06:54+00:00", "message": "PATIENT_OK C238 part=train dicom=229 enregistrees=229 npy_octets=60031104 libre_octets=75910078464"}
+{"utc": "2026-12-01T21:06:54+00:00", "message": "Patient C030 (train), série 1.2.840.113713.4.100.1.2.258662068711022721136295479642665, 303 coupes annoncées"}
+{"utc": "2026-12-01T21:06:54+00:00", "message": "  espace libre avant téléchargement : 75910078464 octets, besoin estimé 448636976 octets"}
+{"utc": "2026-12-01T21:07:10+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:07:25+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:07:42+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:07:57+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:08:00+00:00", "message": "  téléchargement terminé, essai 1, 89.5 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.258662068711022721136295479642665"}
+{"utc": "2026-12-01T21:08:10+00:00", "message": "  lecture 1/303"}
+{"utc": "2026-12-01T21:08:10+00:00", "message": "  lecture 26/303"}
+{"utc": "2026-12-01T21:08:11+00:00", "message": "  lecture 51/303"}
+{"utc": "2026-12-01T21:08:11+00:00", "message": "  lecture 76/303"}
+{"utc": "2026-12-01T21:08:12+00:00", "message": "  lecture 101/303"}
+{"utc": "2026-12-01T21:08:12+00:00", "message": "  lecture 126/303"}
+{"utc": "2026-12-01T21:08:13+00:00", "message": "  lecture 151/303"}
+{"utc": "2026-12-01T21:08:13+00:00", "message": "  lecture 176/303"}
+{"utc": "2026-12-01T21:08:14+00:00", "message": "  lecture 201/303"}
+{"utc": "2026-12-01T21:08:14+00:00", "message": "  lecture 226/303"}
+{"utc": "2026-12-01T21:08:15+00:00", "message": "  lecture 251/303"}
+{"utc": "2026-12-01T21:08:16+00:00", "message": "  lecture 276/303"}
+{"utc": "2026-12-01T21:08:16+00:00", "message": "  lecture 301/303"}
+{"utc": "2026-12-01T21:08:25+00:00", "message": "PATIENT_OK C030 part=train dicom=303 enregistrees=303 npy_octets=79429760 libre_octets=75669405696"}
+{"utc": "2026-12-01T21:08:25+00:00", "message": "Patient C160 (train), série 1.2.840.113713.4.100.1.2.328238847312169938523329808662968, 315 coupes annoncées"}
+{"utc": "2026-12-01T21:08:25+00:00", "message": "  espace libre avant téléchargement : 75669405696 octets, besoin estimé 464335276 octets"}
+{"utc": "2026-12-01T21:08:38+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:09:08+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:09:47+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:09:51+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:10:07+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:10:08+00:00", "message": "  téléchargement terminé, essai 1, 106.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.328238847312169938523329808662968"}
+{"utc": "2026-12-01T21:10:21+00:00", "message": "  lecture 1/315"}
+{"utc": "2026-12-01T21:10:22+00:00", "message": "  lecture 26/315"}
+{"utc": "2026-12-01T21:10:22+00:00", "message": "  lecture 51/315"}
+{"utc": "2026-12-01T21:10:23+00:00", "message": "  lecture 76/315"}
+{"utc": "2026-12-01T21:10:24+00:00", "message": "  lecture 101/315"}
+{"utc": "2026-12-01T21:10:24+00:00", "message": "  lecture 126/315"}
+{"utc": "2026-12-01T21:10:25+00:00", "message": "  lecture 151/315"}
+{"utc": "2026-12-01T21:10:25+00:00", "message": "  lecture 176/315"}
+{"utc": "2026-12-01T21:10:26+00:00", "message": "  lecture 201/315"}
+{"utc": "2026-12-01T21:10:26+00:00", "message": "  lecture 226/315"}
+{"utc": "2026-12-01T21:10:27+00:00", "message": "  lecture 251/315"}
+{"utc": "2026-12-01T21:10:27+00:00", "message": "  lecture 276/315"}
+{"utc": "2026-12-01T21:10:28+00:00", "message": "  lecture 301/315"}
+{"utc": "2026-12-01T21:10:36+00:00", "message": "PATIENT_OK C160 part=train dicom=315 enregistrees=315 npy_octets=82575488 libre_octets=74657902592"}
+{"utc": "2026-12-01T21:10:36+00:00", "message": "Patient C266 (train), série 1.2.840.113713.4.100.1.2.855930458105006257191647122733494, 331 coupes annoncées"}
+{"utc": "2026-12-01T21:10:36+00:00", "message": "  espace libre avant téléchargement : 74657890304 octets, besoin estimé 485399148 octets"}
+{"utc": "2026-12-01T21:10:55+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:11:13+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:11:30+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:11:45+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:11:51+00:00", "message": "  téléchargement terminé, essai 1, 91.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.855930458105006257191647122733494"}
+{"utc": "2026-12-01T21:12:04+00:00", "message": "  lecture 1/331"}
+{"utc": "2026-12-01T21:12:05+00:00", "message": "  lecture 26/331"}
+{"utc": "2026-12-01T21:12:06+00:00", "message": "  lecture 51/331"}
+{"utc": "2026-12-01T21:12:06+00:00", "message": "  lecture 76/331"}
+{"utc": "2026-12-01T21:12:07+00:00", "message": "  lecture 101/331"}
+{"utc": "2026-12-01T21:12:08+00:00", "message": "  lecture 126/331"}
+{"utc": "2026-12-01T21:12:09+00:00", "message": "  lecture 151/331"}
+{"utc": "2026-12-01T21:12:10+00:00", "message": "  lecture 176/331"}
+{"utc": "2026-12-01T21:12:10+00:00", "message": "  lecture 201/331"}
+{"utc": "2026-12-01T21:12:11+00:00", "message": "  lecture 226/331"}
+{"utc": "2026-12-01T21:12:11+00:00", "message": "  lecture 251/331"}
+{"utc": "2026-12-01T21:12:12+00:00", "message": "  lecture 276/331"}
+{"utc": "2026-12-01T21:12:13+00:00", "message": "  lecture 301/331"}
+{"utc": "2026-12-01T21:12:13+00:00", "message": "  lecture 326/331"}
+{"utc": "2026-12-01T21:12:22+00:00", "message": "PATIENT_OK C266 part=train dicom=331 enregistrees=331 npy_octets=86769792 libre_octets=73748787200"}
+{"utc": "2026-12-01T21:12:22+00:00", "message": "Patient C158 (train), série 1.2.840.113713.4.100.1.2.295243655811811801628361565740123, 363 coupes annoncées"}
+{"utc": "2026-12-01T21:12:22+00:00", "message": "  espace libre avant téléchargement : 73748553728 octets, besoin estimé 527472524 octets"}
+{"utc": "2026-12-01T21:12:39+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:12:53+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:13:08+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:13:20+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:13:32+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:13:40+00:00", "message": "  téléchargement terminé, essai 1, 119.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.295243655811811801628361565740123"}
+{"utc": "2026-12-01T21:13:54+00:00", "message": "  lecture 1/363"}
+{"utc": "2026-12-01T21:13:54+00:00", "message": "  lecture 26/363"}
+{"utc": "2026-12-01T21:13:55+00:00", "message": "  lecture 51/363"}
+{"utc": "2026-12-01T21:13:55+00:00", "message": "  lecture 76/363"}
+{"utc": "2026-12-01T21:13:56+00:00", "message": "  lecture 101/363"}
+{"utc": "2026-12-01T21:13:57+00:00", "message": "  lecture 126/363"}
+{"utc": "2026-12-01T21:13:57+00:00", "message": "  lecture 151/363"}
+{"utc": "2026-12-01T21:13:58+00:00", "message": "  lecture 176/363"}
+{"utc": "2026-12-01T21:13:59+00:00", "message": "  lecture 201/363"}
+{"utc": "2026-12-01T21:13:59+00:00", "message": "  lecture 226/363"}
+{"utc": "2026-12-01T21:14:00+00:00", "message": "  lecture 251/363"}
+{"utc": "2026-12-01T21:14:01+00:00", "message": "  lecture 276/363"}
+{"utc": "2026-12-01T21:14:01+00:00", "message": "  lecture 301/363"}
+{"utc": "2026-12-01T21:14:02+00:00", "message": "  lecture 326/363"}
+{"utc": "2026-12-01T21:14:03+00:00", "message": "  lecture 351/363"}
+{"utc": "2026-12-01T21:14:12+00:00", "message": "PATIENT_OK C158 part=train dicom=363 enregistrees=363 npy_octets=95158400 libre_octets=73404227584"}
+{"utc": "2026-12-01T21:14:12+00:00", "message": "Patient C268 (train), série 1.2.840.113713.4.100.1.2.164313718211784072633742516941559, 370 coupes annoncées"}
+{"utc": "2026-12-01T21:14:12+00:00", "message": "  espace libre avant téléchargement : 73404223488 octets, besoin estimé 536677656 octets"}
+{"utc": "2026-12-01T21:14:45+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:15:01+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:15:25+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:15:49+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:16:11+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:16:31+00:00", "message": "  téléchargement terminé, essai 1, 123.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.164313718211784072633742516941559"}
+{"utc": "2026-12-01T21:16:45+00:00", "message": "  lecture 1/370"}
+{"utc": "2026-12-01T21:16:46+00:00", "message": "  lecture 26/370"}
+{"utc": "2026-12-01T21:16:47+00:00", "message": "  lecture 51/370"}
+{"utc": "2026-12-01T21:16:47+00:00", "message": "  lecture 76/370"}
+{"utc": "2026-12-01T21:16:48+00:00", "message": "  lecture 101/370"}
+{"utc": "2026-12-01T21:16:49+00:00", "message": "  lecture 126/370"}
+{"utc": "2026-12-01T21:16:49+00:00", "message": "  lecture 151/370"}
+{"utc": "2026-12-01T21:16:50+00:00", "message": "  lecture 176/370"}
+{"utc": "2026-12-01T21:16:51+00:00", "message": "  lecture 201/370"}
+{"utc": "2026-12-01T21:16:51+00:00", "message": "  lecture 226/370"}
+{"utc": "2026-12-01T21:16:52+00:00", "message": "  lecture 251/370"}
+{"utc": "2026-12-01T21:16:52+00:00", "message": "  lecture 276/370"}
+{"utc": "2026-12-01T21:16:53+00:00", "message": "  lecture 301/370"}
+{"utc": "2026-12-01T21:16:53+00:00", "message": "  lecture 326/370"}
+{"utc": "2026-12-01T21:16:54+00:00", "message": "  lecture 351/370"}
+{"utc": "2026-12-01T21:17:04+00:00", "message": "PATIENT_OK C268 part=train dicom=370 enregistrees=370 npy_octets=96993408 libre_octets=73110163456"}
+{"utc": "2026-12-01T21:17:04+00:00", "message": "Patient C155 (train), série 1.2.840.113713.4.100.1.2.271391191011123972429578600193805, 274 coupes annoncées"}
+{"utc": "2026-12-01T21:17:04+00:00", "message": "  espace libre avant téléchargement : 73110163456 octets, besoin estimé 410415828 octets"}
+{"utc": "2026-12-01T21:17:27+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:17:49+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:18:12+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:18:30+00:00", "message": "  téléchargement terminé, essai 1, 77.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.271391191011123972429578600193805"}
+{"utc": "2026-12-01T21:18:39+00:00", "message": "  lecture 1/274"}
+{"utc": "2026-12-01T21:18:39+00:00", "message": "  lecture 26/274"}
+{"utc": "2026-12-01T21:18:39+00:00", "message": "  lecture 51/274"}
+{"utc": "2026-12-01T21:18:40+00:00", "message": "  lecture 76/274"}
+{"utc": "2026-12-01T21:18:40+00:00", "message": "  lecture 101/274"}
+{"utc": "2026-12-01T21:18:41+00:00", "message": "  lecture 126/274"}
+{"utc": "2026-12-01T21:18:41+00:00", "message": "  lecture 151/274"}
+{"utc": "2026-12-01T21:18:42+00:00", "message": "  lecture 176/274"}
+{"utc": "2026-12-01T21:18:42+00:00", "message": "  lecture 201/274"}
+{"utc": "2026-12-01T21:18:43+00:00", "message": "  lecture 226/274"}
+{"utc": "2026-12-01T21:18:43+00:00", "message": "  lecture 251/274"}
+{"utc": "2026-12-01T21:18:52+00:00", "message": "PATIENT_OK C155 part=train dicom=274 enregistrees=274 npy_octets=71827584 libre_octets=72891953152"}
+{"utc": "2026-12-01T21:18:52+00:00", "message": "Patient C130 (train), série 1.2.840.113713.4.100.1.2.221186158511789440634602014030091, 379 coupes annoncées"}
+{"utc": "2026-12-01T21:18:52+00:00", "message": "  espace libre avant téléchargement : 72891953152 octets, besoin estimé 548518380 octets"}
+{"utc": "2026-12-01T21:19:06+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:19:19+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:19:35+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:20:25+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:20:35+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:20:41+00:00", "message": "  téléchargement terminé, essai 1, 124.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.221186158511789440634602014030091"}
+{"utc": "2026-12-01T21:20:55+00:00", "message": "  lecture 1/379"}
+{"utc": "2026-12-01T21:20:56+00:00", "message": "  lecture 26/379"}
+{"utc": "2026-12-01T21:20:57+00:00", "message": "  lecture 51/379"}
+{"utc": "2026-12-01T21:20:57+00:00", "message": "  lecture 76/379"}
+{"utc": "2026-12-01T21:20:58+00:00", "message": "  lecture 101/379"}
+{"utc": "2026-12-01T21:20:59+00:00", "message": "  lecture 126/379"}
+{"utc": "2026-12-01T21:20:59+00:00", "message": "  lecture 151/379"}
+{"utc": "2026-12-01T21:21:00+00:00", "message": "  lecture 176/379"}
+{"utc": "2026-12-01T21:21:01+00:00", "message": "  lecture 201/379"}
+{"utc": "2026-12-01T21:21:01+00:00", "message": "  lecture 226/379"}
+{"utc": "2026-12-01T21:21:02+00:00", "message": "  lecture 251/379"}
+{"utc": "2026-12-01T21:21:03+00:00", "message": "  lecture 276/379"}
+{"utc": "2026-12-01T21:21:03+00:00", "message": "  lecture 301/379"}
+{"utc": "2026-12-01T21:21:04+00:00", "message": "  lecture 326/379"}
+{"utc": "2026-12-01T21:21:05+00:00", "message": "  lecture 351/379"}
+{"utc": "2026-12-01T21:21:05+00:00", "message": "  lecture 376/379"}
+{"utc": "2026-12-01T21:21:14+00:00", "message": "PATIENT_OK C130 part=train dicom=379 enregistrees=379 npy_octets=99352704 libre_octets=72591024128"}
+{"utc": "2026-12-01T21:21:14+00:00", "message": "Patient C193 (train), série 1.2.840.113713.4.100.1.2.109930339711772912328483675443193, 365 coupes annoncées"}
+{"utc": "2026-12-01T21:21:14+00:00", "message": "  espace libre avant téléchargement : 72591024128 octets, besoin estimé 530101948 octets"}
+{"utc": "2026-12-01T21:21:35+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:21:54+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:22:13+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:22:32+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:22:50+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:23:08+00:00", "message": "  reçu 126 Mo"}
+{"utc": "2026-12-01T21:23:10+00:00", "message": "  téléchargement terminé, essai 1, 127.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.109930339711772912328483675443193"}
+{"utc": "2026-12-01T21:23:23+00:00", "message": "  lecture 1/365"}
+{"utc": "2026-12-01T21:23:24+00:00", "message": "  lecture 26/365"}
+{"utc": "2026-12-01T21:23:24+00:00", "message": "  lecture 51/365"}
+{"utc": "2026-12-01T21:23:25+00:00", "message": "  lecture 76/365"}
+{"utc": "2026-12-01T21:23:25+00:00", "message": "  lecture 101/365"}
+{"utc": "2026-12-01T21:23:25+00:00", "message": "  lecture 126/365"}
+{"utc": "2026-12-01T21:23:26+00:00", "message": "  lecture 151/365"}
+{"utc": "2026-12-01T21:23:26+00:00", "message": "  lecture 176/365"}
+{"utc": "2026-12-01T21:23:27+00:00", "message": "  lecture 201/365"}
+{"utc": "2026-12-01T21:23:28+00:00", "message": "  lecture 226/365"}
+{"utc": "2026-12-01T21:23:28+00:00", "message": "  lecture 251/365"}
+{"utc": "2026-12-01T21:23:29+00:00", "message": "  lecture 276/365"}
+{"utc": "2026-12-01T21:23:29+00:00", "message": "  lecture 301/365"}
+{"utc": "2026-12-01T21:23:30+00:00", "message": "  lecture 326/365"}
+{"utc": "2026-12-01T21:23:30+00:00", "message": "  lecture 351/365"}
+{"utc": "2026-12-01T21:23:39+00:00", "message": "PATIENT_OK C193 part=train dicom=365 enregistrees=365 npy_octets=95682688 libre_octets=72300896256"}
+{"utc": "2026-12-01T21:23:39+00:00", "message": "Patient C107 (train), série 1.2.840.113713.4.100.1.2.200902210013285639440059153150880, 391 coupes annoncées"}
+{"utc": "2026-12-01T21:23:39+00:00", "message": "  espace libre avant téléchargement : 72300892160 octets, besoin estimé 564300884 octets"}
+{"utc": "2026-12-01T21:24:05+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:24:26+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:24:45+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:25:01+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:25:15+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:26:03+00:00", "message": "  reçu 126 Mo"}
+{"utc": "2026-12-01T21:26:05+00:00", "message": "  téléchargement terminé, essai 1, 128.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.200902210013285639440059153150880"}
+{"utc": "2026-12-01T21:26:21+00:00", "message": "  lecture 1/391"}
+{"utc": "2026-12-01T21:26:22+00:00", "message": "  lecture 26/391"}
+{"utc": "2026-12-01T21:26:23+00:00", "message": "  lecture 51/391"}
+{"utc": "2026-12-01T21:26:23+00:00", "message": "  lecture 76/391"}
+{"utc": "2026-12-01T21:26:24+00:00", "message": "  lecture 101/391"}
+{"utc": "2026-12-01T21:26:24+00:00", "message": "  lecture 126/391"}
+{"utc": "2026-12-01T21:26:25+00:00", "message": "  lecture 151/391"}
+{"utc": "2026-12-01T21:26:25+00:00", "message": "  lecture 176/391"}
+{"utc": "2026-12-01T21:26:26+00:00", "message": "  lecture 201/391"}
+{"utc": "2026-12-01T21:26:26+00:00", "message": "  lecture 226/391"}
+{"utc": "2026-12-01T21:26:27+00:00", "message": "  lecture 251/391"}
+{"utc": "2026-12-01T21:26:27+00:00", "message": "  lecture 276/391"}
+{"utc": "2026-12-01T21:26:28+00:00", "message": "  lecture 301/391"}
+{"utc": "2026-12-01T21:26:28+00:00", "message": "  lecture 326/391"}
+{"utc": "2026-12-01T21:26:29+00:00", "message": "  lecture 351/391"}
+{"utc": "2026-12-01T21:26:29+00:00", "message": "  lecture 376/391"}
+{"utc": "2026-12-01T21:26:39+00:00", "message": "PATIENT_OK C107 part=train dicom=391 enregistrees=391 npy_octets=102498432 libre_octets=71990472704"}
+{"utc": "2026-12-01T21:26:39+00:00", "message": "Patient C170 (train), série 1.2.840.113713.4.100.1.2.232177215311469131825040971793639, 359 coupes annoncées"}
+{"utc": "2026-12-01T21:26:39+00:00", "message": "  espace libre avant téléchargement : 71990472704 octets, besoin estimé 522209064 octets"}
+{"utc": "2026-12-01T21:26:54+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:27:07+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:27:18+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:27:29+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:27:39+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:27:49+00:00", "message": "  téléchargement terminé, essai 1, 123.5 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.232177215311469131825040971793639"}
+{"utc": "2026-12-01T21:28:04+00:00", "message": "  lecture 1/359"}
+{"utc": "2026-12-01T21:28:05+00:00", "message": "  lecture 26/359"}
+{"utc": "2026-12-01T21:28:05+00:00", "message": "  lecture 51/359"}
+{"utc": "2026-12-01T21:28:06+00:00", "message": "  lecture 76/359"}
+{"utc": "2026-12-01T21:28:07+00:00", "message": "  lecture 101/359"}
+{"utc": "2026-12-01T21:28:08+00:00", "message": "  lecture 126/359"}
+{"utc": "2026-12-01T21:28:09+00:00", "message": "  lecture 151/359"}
+{"utc": "2026-12-01T21:28:10+00:00", "message": "  lecture 176/359"}
+{"utc": "2026-12-01T21:28:11+00:00", "message": "  lecture 201/359"}
+{"utc": "2026-12-01T21:28:11+00:00", "message": "  lecture 226/359"}
+{"utc": "2026-12-01T21:28:12+00:00", "message": "  lecture 251/359"}
+{"utc": "2026-12-01T21:28:13+00:00", "message": "  lecture 276/359"}
+{"utc": "2026-12-01T21:28:14+00:00", "message": "  lecture 301/359"}
+{"utc": "2026-12-01T21:28:15+00:00", "message": "  lecture 326/359"}
+{"utc": "2026-12-01T21:28:16+00:00", "message": "  lecture 351/359"}
+{"utc": "2026-12-01T21:28:26+00:00", "message": "PATIENT_OK C170 part=train dicom=359 enregistrees=359 npy_octets=94109824 libre_octets=71705108480"}
+{"utc": "2026-12-01T21:28:26+00:00", "message": "Patient C221 (train), série 1.2.840.113713.4.100.1.2.735420065129712175135589570712127, 324 coupes annoncées"}
+{"utc": "2026-12-01T21:28:26+00:00", "message": "  espace libre avant téléchargement : 71705108480 octets, besoin estimé 476185092 octets"}
+{"utc": "2026-12-01T21:28:39+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:28:53+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:29:10+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:29:28+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:29:34+00:00", "message": "  téléchargement terminé, essai 1, 92.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.735420065129712175135589570712127"}
+{"utc": "2026-12-01T21:29:46+00:00", "message": "  lecture 1/324"}
+{"utc": "2026-12-01T21:29:46+00:00", "message": "  lecture 26/324"}
+{"utc": "2026-12-01T21:29:47+00:00", "message": "  lecture 51/324"}
+{"utc": "2026-12-01T21:29:48+00:00", "message": "  lecture 76/324"}
+{"utc": "2026-12-01T21:29:49+00:00", "message": "  lecture 101/324"}
+{"utc": "2026-12-01T21:29:49+00:00", "message": "  lecture 126/324"}
+{"utc": "2026-12-01T21:29:50+00:00", "message": "  lecture 151/324"}
+{"utc": "2026-12-01T21:29:51+00:00", "message": "  lecture 176/324"}
+{"utc": "2026-12-01T21:29:52+00:00", "message": "  lecture 201/324"}
+{"utc": "2026-12-01T21:29:52+00:00", "message": "  lecture 226/324"}
+{"utc": "2026-12-01T21:29:53+00:00", "message": "  lecture 251/324"}
+{"utc": "2026-12-01T21:29:54+00:00", "message": "  lecture 276/324"}
+{"utc": "2026-12-01T21:29:54+00:00", "message": "  lecture 301/324"}
+{"utc": "2026-12-01T21:30:03+00:00", "message": "PATIENT_OK C221 part=train dicom=324 enregistrees=324 npy_octets=84934784 libre_octets=71447326720"}
+{"utc": "2026-12-01T21:30:03+00:00", "message": "Patient C141 (train), série 1.2.840.113713.4.100.1.2.888905722106733761166355852914218, 294 coupes annoncées"}
+{"utc": "2026-12-01T21:30:03+00:00", "message": "  espace libre avant téléchargement : 71447326720 octets, besoin estimé 436729496 octets"}
+{"utc": "2026-12-01T21:30:30+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:31:16+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:31:58+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:32:02+00:00", "message": "  téléchargement terminé, essai 1, 82.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.888905722106733761166355852914218"}
+{"utc": "2026-12-01T21:32:12+00:00", "message": "  lecture 1/294"}
+{"utc": "2026-12-01T21:32:13+00:00", "message": "  lecture 26/294"}
+{"utc": "2026-12-01T21:32:13+00:00", "message": "  lecture 51/294"}
+{"utc": "2026-12-01T21:32:13+00:00", "message": "  lecture 76/294"}
+{"utc": "2026-12-01T21:32:14+00:00", "message": "  lecture 101/294"}
+{"utc": "2026-12-01T21:32:14+00:00", "message": "  lecture 126/294"}
+{"utc": "2026-12-01T21:32:15+00:00", "message": "  lecture 151/294"}
+{"utc": "2026-12-01T21:32:15+00:00", "message": "  lecture 176/294"}
+{"utc": "2026-12-01T21:32:16+00:00", "message": "  lecture 201/294"}
+{"utc": "2026-12-01T21:32:16+00:00", "message": "  lecture 226/294"}
+{"utc": "2026-12-01T21:32:17+00:00", "message": "  lecture 251/294"}
+{"utc": "2026-12-01T21:32:17+00:00", "message": "  lecture 276/294"}
+{"utc": "2026-12-01T21:32:24+00:00", "message": "PATIENT_OK C141 part=train dicom=294 enregistrees=294 npy_octets=77070464 libre_octets=71213801472"}
+{"utc": "2026-12-01T21:32:24+00:00", "message": "Patient C113 (train), série 1.2.840.113713.4.100.1.2.270444597713191530731275334822704, 288 coupes annoncées"}
+{"utc": "2026-12-01T21:32:24+00:00", "message": "  espace libre avant téléchargement : 71213801472 octets, besoin estimé 428840476 octets"}
+{"utc": "2026-12-01T21:32:53+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:33:25+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:33:55+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:34:21+00:00", "message": "  téléchargement terminé, essai 1, 80.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.270444597713191530731275334822704"}
+{"utc": "2026-12-01T21:34:31+00:00", "message": "  lecture 1/288"}
+{"utc": "2026-12-01T21:34:31+00:00", "message": "  lecture 26/288"}
+{"utc": "2026-12-01T21:34:32+00:00", "message": "  lecture 51/288"}
+{"utc": "2026-12-01T21:34:32+00:00", "message": "  lecture 76/288"}
+{"utc": "2026-12-01T21:34:33+00:00", "message": "  lecture 101/288"}
+{"utc": "2026-12-01T21:34:33+00:00", "message": "  lecture 126/288"}
+{"utc": "2026-12-01T21:34:34+00:00", "message": "  lecture 151/288"}
+{"utc": "2026-12-01T21:34:34+00:00", "message": "  lecture 176/288"}
+{"utc": "2026-12-01T21:34:35+00:00", "message": "  lecture 201/288"}
+{"utc": "2026-12-01T21:34:35+00:00", "message": "  lecture 226/288"}
+{"utc": "2026-12-01T21:34:36+00:00", "message": "  lecture 251/288"}
+{"utc": "2026-12-01T21:34:36+00:00", "message": "  lecture 276/288"}
+{"utc": "2026-12-01T21:34:43+00:00", "message": "PATIENT_OK C113 part=train dicom=288 enregistrees=288 npy_octets=75497600 libre_octets=70985015296"}
+{"utc": "2026-12-01T21:34:43+00:00", "message": "Patient C246 (train), série 1.2.840.113713.4.100.1.2.324534717111862779106837992190598, 363 coupes annoncées"}
+{"utc": "2026-12-01T21:34:43+00:00", "message": "  espace libre avant téléchargement : 70985015296 octets, besoin estimé 527479532 octets"}
+{"utc": "2026-12-01T21:35:15+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:35:44+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:36:15+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:36:57+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:37:19+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:37:48+00:00", "message": "  téléchargement terminé, essai 1, 122.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.324534717111862779106837992190598"}
+{"utc": "2026-12-01T21:38:01+00:00", "message": "  lecture 1/363"}
+{"utc": "2026-12-01T21:38:01+00:00", "message": "  lecture 26/363"}
+{"utc": "2026-12-01T21:38:02+00:00", "message": "  lecture 51/363"}
+{"utc": "2026-12-01T21:38:03+00:00", "message": "  lecture 76/363"}
+{"utc": "2026-12-01T21:38:04+00:00", "message": "  lecture 101/363"}
+{"utc": "2026-12-01T21:38:04+00:00", "message": "  lecture 126/363"}
+{"utc": "2026-12-01T21:38:05+00:00", "message": "  lecture 151/363"}
+{"utc": "2026-12-01T21:38:06+00:00", "message": "  lecture 176/363"}
+{"utc": "2026-12-01T21:38:07+00:00", "message": "  lecture 201/363"}
+{"utc": "2026-12-01T21:38:07+00:00", "message": "  lecture 226/363"}
+{"utc": "2026-12-01T21:38:08+00:00", "message": "  lecture 251/363"}
+{"utc": "2026-12-01T21:38:09+00:00", "message": "  lecture 276/363"}
+{"utc": "2026-12-01T21:38:09+00:00", "message": "  lecture 301/363"}
+{"utc": "2026-12-01T21:38:10+00:00", "message": "  lecture 326/363"}
+{"utc": "2026-12-01T21:38:10+00:00", "message": "  lecture 351/363"}
+{"utc": "2026-12-01T21:38:20+00:00", "message": "PATIENT_OK C246 part=train dicom=363 enregistrees=363 npy_octets=95158400 libre_octets=70696493056"}
+{"utc": "2026-12-01T21:38:20+00:00", "message": "Patient C203 (train), série 1.2.840.113713.4.100.1.2.265387504011040018606447517961936, 302 coupes annoncées"}
+{"utc": "2026-12-01T21:38:20+00:00", "message": "  espace libre avant téléchargement : 70696493056 octets, besoin estimé 447234040 octets"}
+{"utc": "2026-12-01T21:38:56+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:39:28+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:40:04+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:40:36+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:41:06+00:00", "message": "  téléchargement terminé, essai 1, 103.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.265387504011040018606447517961936"}
+{"utc": "2026-12-01T21:41:16+00:00", "message": "  lecture 1/302"}
+{"utc": "2026-12-01T21:41:17+00:00", "message": "  lecture 26/302"}
+{"utc": "2026-12-01T21:41:17+00:00", "message": "  lecture 51/302"}
+{"utc": "2026-12-01T21:41:18+00:00", "message": "  lecture 76/302"}
+{"utc": "2026-12-01T21:41:18+00:00", "message": "  lecture 101/302"}
+{"utc": "2026-12-01T21:41:19+00:00", "message": "  lecture 126/302"}
+{"utc": "2026-12-01T21:41:19+00:00", "message": "  lecture 151/302"}
+{"utc": "2026-12-01T21:41:20+00:00", "message": "  lecture 176/302"}
+{"utc": "2026-12-01T21:41:20+00:00", "message": "  lecture 201/302"}
+{"utc": "2026-12-01T21:41:20+00:00", "message": "  lecture 226/302"}
+{"utc": "2026-12-01T21:41:21+00:00", "message": "  lecture 251/302"}
+{"utc": "2026-12-01T21:41:21+00:00", "message": "  lecture 276/302"}
+{"utc": "2026-12-01T21:41:22+00:00", "message": "  lecture 301/302"}
+{"utc": "2026-12-01T21:41:29+00:00", "message": "PATIENT_OK C203 part=train dicom=302 enregistrees=302 npy_octets=79167616 libre_octets=70456516608"}
+{"utc": "2026-12-01T21:41:29+00:00", "message": "Patient C280 (train), série 1.2.840.113713.4.100.1.2.270717080812090278735336984432482, 369 coupes annoncées"}
+{"utc": "2026-12-01T21:41:29+00:00", "message": "  espace libre avant téléchargement : 70456516608 octets, besoin estimé 535364888 octets"}
+{"utc": "2026-12-01T21:42:02+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:42:18+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:42:42+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:43:05+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:43:26+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:43:47+00:00", "message": "  reçu 126 Mo"}
+{"utc": "2026-12-01T21:43:57+00:00", "message": "  téléchargement terminé, essai 1, 135.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.270717080812090278735336984432482"}
+{"utc": "2026-12-01T21:44:11+00:00", "message": "  lecture 1/369"}
+{"utc": "2026-12-01T21:44:12+00:00", "message": "  lecture 26/369"}
+{"utc": "2026-12-01T21:44:12+00:00", "message": "  lecture 51/369"}
+{"utc": "2026-12-01T21:44:13+00:00", "message": "  lecture 76/369"}
+{"utc": "2026-12-01T21:44:13+00:00", "message": "  lecture 101/369"}
+{"utc": "2026-12-01T21:44:14+00:00", "message": "  lecture 126/369"}
+{"utc": "2026-12-01T21:44:15+00:00", "message": "  lecture 151/369"}
+{"utc": "2026-12-01T21:44:16+00:00", "message": "  lecture 176/369"}
+{"utc": "2026-12-01T21:44:16+00:00", "message": "  lecture 201/369"}
+{"utc": "2026-12-01T21:44:17+00:00", "message": "  lecture 226/369"}
+{"utc": "2026-12-01T21:44:18+00:00", "message": "  lecture 251/369"}
+{"utc": "2026-12-01T21:44:18+00:00", "message": "  lecture 276/369"}
+{"utc": "2026-12-01T21:44:19+00:00", "message": "  lecture 301/369"}
+{"utc": "2026-12-01T21:44:19+00:00", "message": "  lecture 326/369"}
+{"utc": "2026-12-01T21:44:20+00:00", "message": "  lecture 351/369"}
+{"utc": "2026-12-01T21:44:29+00:00", "message": "PATIENT_OK C280 part=train dicom=369 enregistrees=369 npy_octets=96731264 libre_octets=70162923520"}
+{"utc": "2026-12-01T21:44:29+00:00", "message": "Patient C023 (train), série 1.2.840.113713.4.100.1.2.273263567312677996132381541690641, 283 coupes annoncées"}
+{"utc": "2026-12-01T21:44:29+00:00", "message": "  espace libre avant téléchargement : 70162923520 octets, besoin estimé 422254440 octets"}
+{"utc": "2026-12-01T21:44:48+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:45:00+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:45:14+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:45:27+00:00", "message": "  téléchargement terminé, essai 1, 80.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.273263567312677996132381541690641"}
+{"utc": "2026-12-01T21:45:38+00:00", "message": "  lecture 1/283"}
+{"utc": "2026-12-01T21:45:38+00:00", "message": "  lecture 26/283"}
+{"utc": "2026-12-01T21:45:39+00:00", "message": "  lecture 51/283"}
+{"utc": "2026-12-01T21:45:40+00:00", "message": "  lecture 76/283"}
+{"utc": "2026-12-01T21:45:40+00:00", "message": "  lecture 101/283"}
+{"utc": "2026-12-01T21:45:41+00:00", "message": "  lecture 126/283"}
+{"utc": "2026-12-01T21:45:42+00:00", "message": "  lecture 151/283"}
+{"utc": "2026-12-01T21:45:42+00:00", "message": "  lecture 176/283"}
+{"utc": "2026-12-01T21:45:43+00:00", "message": "  lecture 201/283"}
+{"utc": "2026-12-01T21:45:44+00:00", "message": "  lecture 226/283"}
+{"utc": "2026-12-01T21:45:44+00:00", "message": "  lecture 251/283"}
+{"utc": "2026-12-01T21:45:45+00:00", "message": "  lecture 276/283"}
+{"utc": "2026-12-01T21:45:52+00:00", "message": "PATIENT_OK C023 part=train dicom=283 enregistrees=283 npy_octets=74186880 libre_octets=69937827840"}
+{"utc": "2026-12-01T21:45:52+00:00", "message": "Patient C125 (train), série 1.2.840.113713.4.100.1.2.235866214110562337003665660463352, 338 coupes annoncées"}
+{"utc": "2026-12-01T21:45:52+00:00", "message": "  espace libre avant téléchargement : 69937827840 octets, besoin estimé 494612068 octets"}
+{"utc": "2026-12-01T21:46:10+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:46:25+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:46:43+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:47:07+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:47:09+00:00", "message": "  téléchargement terminé, essai 1, 93.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.235866214110562337003665660463352"}
+{"utc": "2026-12-01T21:47:22+00:00", "message": "  lecture 1/338"}
+{"utc": "2026-12-01T21:47:22+00:00", "message": "  lecture 26/338"}
+{"utc": "2026-12-01T21:47:23+00:00", "message": "  lecture 51/338"}
+{"utc": "2026-12-01T21:47:24+00:00", "message": "  lecture 76/338"}
+{"utc": "2026-12-01T21:47:24+00:00", "message": "  lecture 101/338"}
+{"utc": "2026-12-01T21:47:25+00:00", "message": "  lecture 126/338"}
+{"utc": "2026-12-01T21:47:26+00:00", "message": "  lecture 151/338"}
+{"utc": "2026-12-01T21:47:26+00:00", "message": "  lecture 176/338"}
+{"utc": "2026-12-01T21:47:27+00:00", "message": "  lecture 201/338"}
+{"utc": "2026-12-01T21:47:28+00:00", "message": "  lecture 226/338"}
+{"utc": "2026-12-01T21:47:28+00:00", "message": "  lecture 251/338"}
+{"utc": "2026-12-01T21:47:29+00:00", "message": "  lecture 276/338"}
+{"utc": "2026-12-01T21:47:30+00:00", "message": "  lecture 301/338"}
+{"utc": "2026-12-01T21:47:30+00:00", "message": "  lecture 326/338"}
+{"utc": "2026-12-01T21:47:39+00:00", "message": "PATIENT_OK C125 part=train dicom=338 enregistrees=338 npy_octets=88604800 libre_octets=69669486592"}
+{"utc": "2026-12-01T21:47:39+00:00", "message": "Patient C234 (train), série 1.2.840.113713.4.100.1.2.165913523612905297439361534772889, 380 coupes annoncées"}
+{"utc": "2026-12-01T21:47:39+00:00", "message": "  espace libre avant téléchargement : 69669486592 octets, besoin estimé 549842768 octets"}
+{"utc": "2026-12-01T21:47:55+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:48:09+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:48:23+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:48:34+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:48:48+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:49:01+00:00", "message": "  reçu 126 Mo"}
+{"utc": "2026-12-01T21:49:05+00:00", "message": "  téléchargement terminé, essai 1, 133.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.165913523612905297439361534772889"}
+{"utc": "2026-12-01T21:49:20+00:00", "message": "  lecture 1/380"}
+{"utc": "2026-12-01T21:49:20+00:00", "message": "  lecture 26/380"}
+{"utc": "2026-12-01T21:49:21+00:00", "message": "  lecture 51/380"}
+{"utc": "2026-12-01T21:49:22+00:00", "message": "  lecture 76/380"}
+{"utc": "2026-12-01T21:49:22+00:00", "message": "  lecture 101/380"}
+{"utc": "2026-12-01T21:49:23+00:00", "message": "  lecture 126/380"}
+{"utc": "2026-12-01T21:49:24+00:00", "message": "  lecture 151/380"}
+{"utc": "2026-12-01T21:49:25+00:00", "message": "  lecture 176/380"}
+{"utc": "2026-12-01T21:49:25+00:00", "message": "  lecture 201/380"}
+{"utc": "2026-12-01T21:49:26+00:00", "message": "  lecture 226/380"}
+{"utc": "2026-12-01T21:49:27+00:00", "message": "  lecture 251/380"}
+{"utc": "2026-12-01T21:49:27+00:00", "message": "  lecture 276/380"}
+{"utc": "2026-12-01T21:49:28+00:00", "message": "  lecture 301/380"}
+{"utc": "2026-12-01T21:49:28+00:00", "message": "  lecture 326/380"}
+{"utc": "2026-12-01T21:49:29+00:00", "message": "  lecture 351/380"}
+{"utc": "2026-12-01T21:49:30+00:00", "message": "  lecture 376/380"}
+{"utc": "2026-12-01T21:49:40+00:00", "message": "PATIENT_OK C234 part=train dicom=380 enregistrees=380 npy_octets=99614848 libre_octets=69367742464"}
+{"utc": "2026-12-01T21:49:40+00:00", "message": "Patient C186 (train), série 1.2.840.113713.4.100.1.2.192384343117961802180729105632910, 289 coupes annoncées"}
+{"utc": "2026-12-01T21:49:40+00:00", "message": "  espace libre avant téléchargement : 69367742464 octets, besoin estimé 430164984 octets"}
+{"utc": "2026-12-01T21:49:59+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:50:17+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:50:34+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:50:50+00:00", "message": "  téléchargement terminé, essai 1, 82.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.192384343117961802180729105632910"}
+{"utc": "2026-12-01T21:51:00+00:00", "message": "  lecture 1/289"}
+{"utc": "2026-12-01T21:51:00+00:00", "message": "  lecture 26/289"}
+{"utc": "2026-12-01T21:51:01+00:00", "message": "  lecture 51/289"}
+{"utc": "2026-12-01T21:51:01+00:00", "message": "  lecture 76/289"}
+{"utc": "2026-12-01T21:51:02+00:00", "message": "  lecture 101/289"}
+{"utc": "2026-12-01T21:51:02+00:00", "message": "  lecture 126/289"}
+{"utc": "2026-12-01T21:51:03+00:00", "message": "  lecture 151/289"}
+{"utc": "2026-12-01T21:51:03+00:00", "message": "  lecture 176/289"}
+{"utc": "2026-12-01T21:51:04+00:00", "message": "  lecture 201/289"}
+{"utc": "2026-12-01T21:51:04+00:00", "message": "  lecture 226/289"}
+{"utc": "2026-12-01T21:51:05+00:00", "message": "  lecture 251/289"}
+{"utc": "2026-12-01T21:51:05+00:00", "message": "  lecture 276/289"}
+{"utc": "2026-12-01T21:51:13+00:00", "message": "PATIENT_OK C186 part=train dicom=289 enregistrees=289 npy_octets=75759744 libre_octets=69137899520"}
+{"utc": "2026-12-01T21:51:13+00:00", "message": "Patient C150 (train), série 1.2.840.113713.4.100.1.2.928558021245508972751329195206505, 331 coupes annoncées"}
+{"utc": "2026-12-01T21:51:13+00:00", "message": "  espace libre avant téléchargement : 69137899520 octets, besoin estimé 485415908 octets"}
+{"utc": "2026-12-01T21:51:33+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:51:50+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:52:04+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:52:22+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:52:27+00:00", "message": "  téléchargement terminé, essai 1, 91.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.928558021245508972751329195206505"}
+{"utc": "2026-12-01T21:52:39+00:00", "message": "  lecture 1/331"}
+{"utc": "2026-12-01T21:52:40+00:00", "message": "  lecture 26/331"}
+{"utc": "2026-12-01T21:52:40+00:00", "message": "  lecture 51/331"}
+{"utc": "2026-12-01T21:52:41+00:00", "message": "  lecture 76/331"}
+{"utc": "2026-12-01T21:52:41+00:00", "message": "  lecture 101/331"}
+{"utc": "2026-12-01T21:52:42+00:00", "message": "  lecture 126/331"}
+{"utc": "2026-12-01T21:52:42+00:00", "message": "  lecture 151/331"}
+{"utc": "2026-12-01T21:52:43+00:00", "message": "  lecture 176/331"}
+{"utc": "2026-12-01T21:52:43+00:00", "message": "  lecture 201/331"}
+{"utc": "2026-12-01T21:52:44+00:00", "message": "  lecture 226/331"}
+{"utc": "2026-12-01T21:52:44+00:00", "message": "  lecture 251/331"}
+{"utc": "2026-12-01T21:52:45+00:00", "message": "  lecture 276/331"}
+{"utc": "2026-12-01T21:52:45+00:00", "message": "  lecture 301/331"}
+{"utc": "2026-12-01T21:52:46+00:00", "message": "  lecture 326/331"}
+{"utc": "2026-12-01T21:52:54+00:00", "message": "PATIENT_OK C150 part=train dicom=331 enregistrees=331 npy_octets=86769792 libre_octets=68875096064"}
+{"utc": "2026-12-01T21:52:54+00:00", "message": "Patient C140 (train), série 1.2.840.113713.4.100.1.2.361453309910864992503378415522123, 262 coupes annoncées"}
+{"utc": "2026-12-01T21:52:54+00:00", "message": "  espace libre avant téléchargement : 68875096064 octets, besoin estimé 394639088 octets"}
+{"utc": "2026-12-01T21:53:10+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:53:27+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:53:48+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:53:58+00:00", "message": "  téléchargement terminé, essai 1, 72.5 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.361453309910864992503378415522123"}
+{"utc": "2026-12-01T21:54:08+00:00", "message": "  lecture 1/262"}
+{"utc": "2026-12-01T21:54:08+00:00", "message": "  lecture 26/262"}
+{"utc": "2026-12-01T21:54:09+00:00", "message": "  lecture 51/262"}
+{"utc": "2026-12-01T21:54:10+00:00", "message": "  lecture 76/262"}
+{"utc": "2026-12-01T21:54:10+00:00", "message": "  lecture 101/262"}
+{"utc": "2026-12-01T21:54:11+00:00", "message": "  lecture 126/262"}
+{"utc": "2026-12-01T21:54:11+00:00", "message": "  lecture 151/262"}
+{"utc": "2026-12-01T21:54:12+00:00", "message": "  lecture 176/262"}
+{"utc": "2026-12-01T21:54:12+00:00", "message": "  lecture 201/262"}
+{"utc": "2026-12-01T21:54:13+00:00", "message": "  lecture 226/262"}
+{"utc": "2026-12-01T21:54:14+00:00", "message": "  lecture 251/262"}
+{"utc": "2026-12-01T21:54:22+00:00", "message": "PATIENT_OK C140 part=train dicom=262 enregistrees=262 npy_octets=68681856 libre_octets=68666388480"}
+{"utc": "2026-12-01T21:54:22+00:00", "message": "Patient C135 (train), série 1.2.840.113713.4.100.1.2.323731316211472438311521043553667, 355 coupes annoncées"}
+{"utc": "2026-12-01T21:54:22+00:00", "message": "  espace libre avant téléchargement : 68666388480 octets, besoin estimé 516945408 octets"}
+{"utc": "2026-12-01T21:54:40+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:54:56+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:55:10+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:55:23+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:55:35+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:55:47+00:00", "message": "  téléchargement terminé, essai 1, 124.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.323731316211472438311521043553667"}
+{"utc": "2026-12-01T21:56:01+00:00", "message": "  lecture 1/355"}
+{"utc": "2026-12-01T21:56:01+00:00", "message": "  lecture 26/355"}
+{"utc": "2026-12-01T21:56:02+00:00", "message": "  lecture 51/355"}
+{"utc": "2026-12-01T21:56:02+00:00", "message": "  lecture 76/355"}
+{"utc": "2026-12-01T21:56:03+00:00", "message": "  lecture 101/355"}
+{"utc": "2026-12-01T21:56:03+00:00", "message": "  lecture 126/355"}
+{"utc": "2026-12-01T21:56:04+00:00", "message": "  lecture 151/355"}
+{"utc": "2026-12-01T21:56:05+00:00", "message": "  lecture 176/355"}
+{"utc": "2026-12-01T21:56:05+00:00", "message": "  lecture 201/355"}
+{"utc": "2026-12-01T21:56:06+00:00", "message": "  lecture 226/355"}
+{"utc": "2026-12-01T21:56:06+00:00", "message": "  lecture 251/355"}
+{"utc": "2026-12-01T21:56:07+00:00", "message": "  lecture 276/355"}
+{"utc": "2026-12-01T21:56:07+00:00", "message": "  lecture 301/355"}
+{"utc": "2026-12-01T21:56:08+00:00", "message": "  lecture 326/355"}
+{"utc": "2026-12-01T21:56:08+00:00", "message": "  lecture 351/355"}
+{"utc": "2026-12-01T21:56:18+00:00", "message": "PATIENT_OK C135 part=train dicom=355 enregistrees=355 npy_octets=93061248 libre_octets=68384448512"}
+{"utc": "2026-12-01T21:56:18+00:00", "message": "Patient C296 (train), série 1.2.840.113713.4.100.1.2.372971528106250946338518080105724, 329 coupes annoncées"}
+{"utc": "2026-12-01T21:56:18+00:00", "message": "  espace libre avant téléchargement : 68384448512 octets, besoin estimé 482754472 octets"}
+{"utc": "2026-12-01T21:56:45+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:57:09+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:57:21+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:57:39+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:57:59+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T21:58:05+00:00", "message": "  téléchargement terminé, essai 1, 110.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.372971528106250946338518080105724"}
+{"utc": "2026-12-01T21:58:17+00:00", "message": "  lecture 1/329"}
+{"utc": "2026-12-01T21:58:18+00:00", "message": "  lecture 26/329"}
+{"utc": "2026-12-01T21:58:19+00:00", "message": "  lecture 51/329"}
+{"utc": "2026-12-01T21:58:19+00:00", "message": "  lecture 76/329"}
+{"utc": "2026-12-01T21:58:20+00:00", "message": "  lecture 101/329"}
+{"utc": "2026-12-01T21:58:21+00:00", "message": "  lecture 126/329"}
+{"utc": "2026-12-01T21:58:21+00:00", "message": "  lecture 151/329"}
+{"utc": "2026-12-01T21:58:22+00:00", "message": "  lecture 176/329"}
+{"utc": "2026-12-01T21:58:22+00:00", "message": "  lecture 201/329"}
+{"utc": "2026-12-01T21:58:23+00:00", "message": "  lecture 226/329"}
+{"utc": "2026-12-01T21:58:24+00:00", "message": "  lecture 251/329"}
+{"utc": "2026-12-01T21:58:24+00:00", "message": "  lecture 276/329"}
+{"utc": "2026-12-01T21:58:25+00:00", "message": "  lecture 301/329"}
+{"utc": "2026-12-01T21:58:25+00:00", "message": "  lecture 326/329"}
+{"utc": "2026-12-01T21:58:34+00:00", "message": "PATIENT_OK C296 part=train dicom=329 enregistrees=329 npy_octets=86245504 libre_octets=68122845184"}
+{"utc": "2026-12-01T21:58:34+00:00", "message": "Patient C157 (train), série 1.2.840.113713.4.100.1.2.205011541711665574510814099221924, 322 coupes annoncées"}
+{"utc": "2026-12-01T21:58:34+00:00", "message": "  espace libre avant téléchargement : 68122845184 octets, besoin estimé 473562060 octets"}
+{"utc": "2026-12-01T21:58:50+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T21:59:02+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T21:59:12+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T21:59:25+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T21:59:29+00:00", "message": "  téléchargement terminé, essai 1, 90.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.205011541711665574510814099221924"}
+{"utc": "2026-12-01T21:59:40+00:00", "message": "  lecture 1/322"}
+{"utc": "2026-12-01T21:59:41+00:00", "message": "  lecture 26/322"}
+{"utc": "2026-12-01T21:59:41+00:00", "message": "  lecture 51/322"}
+{"utc": "2026-12-01T21:59:42+00:00", "message": "  lecture 76/322"}
+{"utc": "2026-12-01T21:59:42+00:00", "message": "  lecture 101/322"}
+{"utc": "2026-12-01T21:59:43+00:00", "message": "  lecture 126/322"}
+{"utc": "2026-12-01T21:59:44+00:00", "message": "  lecture 151/322"}
+{"utc": "2026-12-01T21:59:44+00:00", "message": "  lecture 176/322"}
+{"utc": "2026-12-01T21:59:45+00:00", "message": "  lecture 201/322"}
+{"utc": "2026-12-01T21:59:45+00:00", "message": "  lecture 226/322"}
+{"utc": "2026-12-01T21:59:46+00:00", "message": "  lecture 251/322"}
+{"utc": "2026-12-01T21:59:47+00:00", "message": "  lecture 276/322"}
+{"utc": "2026-12-01T21:59:47+00:00", "message": "  lecture 301/322"}
+{"utc": "2026-12-01T21:59:55+00:00", "message": "PATIENT_OK C157 part=train dicom=322 enregistrees=322 npy_octets=84410496 libre_octets=67867152384"}
+{"utc": "2026-12-01T21:59:55+00:00", "message": "Patient C252 (train), série 1.2.840.113713.4.100.1.2.937191091110797497134179113411169, 363 coupes annoncées"}
+{"utc": "2026-12-01T21:59:55+00:00", "message": "  espace libre avant téléchargement : 67867152384 octets, besoin estimé 527476216 octets"}
+{"utc": "2026-12-01T22:00:11+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:00:22+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:00:33+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:00:42+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:00:48+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:00:57+00:00", "message": "  reçu 126 Mo"}
+{"utc": "2026-12-01T22:00:57+00:00", "message": "  téléchargement terminé, essai 1, 125.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.937191091110797497134179113411169"}
+{"utc": "2026-12-01T22:01:10+00:00", "message": "  lecture 1/363"}
+{"utc": "2026-12-01T22:01:10+00:00", "message": "  lecture 26/363"}
+{"utc": "2026-12-01T22:01:11+00:00", "message": "  lecture 51/363"}
+{"utc": "2026-12-01T22:01:11+00:00", "message": "  lecture 76/363"}
+{"utc": "2026-12-01T22:01:12+00:00", "message": "  lecture 101/363"}
+{"utc": "2026-12-01T22:01:12+00:00", "message": "  lecture 126/363"}
+{"utc": "2026-12-01T22:01:13+00:00", "message": "  lecture 151/363"}
+{"utc": "2026-12-01T22:01:13+00:00", "message": "  lecture 176/363"}
+{"utc": "2026-12-01T22:01:14+00:00", "message": "  lecture 201/363"}
+{"utc": "2026-12-01T22:01:15+00:00", "message": "  lecture 226/363"}
+{"utc": "2026-12-01T22:01:15+00:00", "message": "  lecture 251/363"}
+{"utc": "2026-12-01T22:01:16+00:00", "message": "  lecture 276/363"}
+{"utc": "2026-12-01T22:01:17+00:00", "message": "  lecture 301/363"}
+{"utc": "2026-12-01T22:01:17+00:00", "message": "  lecture 326/363"}
+{"utc": "2026-12-01T22:01:18+00:00", "message": "  lecture 351/363"}
+{"utc": "2026-12-01T22:01:27+00:00", "message": "PATIENT_OK C252 part=train dicom=363 enregistrees=363 npy_octets=95158400 libre_octets=67578863616"}
+{"utc": "2026-12-01T22:01:27+00:00", "message": "Patient C037 (train), série 1.2.840.113713.4.100.1.2.846547103125283460111543827035667, 309 coupes annoncées"}
+{"utc": "2026-12-01T22:01:27+00:00", "message": "  espace libre avant téléchargement : 67578863616 octets, besoin estimé 456450568 octets"}
+{"utc": "2026-12-01T22:01:42+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:02:00+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:02:22+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:02:25+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:02:25+00:00", "message": "  téléchargement terminé, essai 1, 85.5 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.846547103125283460111543827035667"}
+{"utc": "2026-12-01T22:02:35+00:00", "message": "  lecture 1/309"}
+{"utc": "2026-12-01T22:02:36+00:00", "message": "  lecture 26/309"}
+{"utc": "2026-12-01T22:02:36+00:00", "message": "  lecture 51/309"}
+{"utc": "2026-12-01T22:02:37+00:00", "message": "  lecture 76/309"}
+{"utc": "2026-12-01T22:02:37+00:00", "message": "  lecture 101/309"}
+{"utc": "2026-12-01T22:02:38+00:00", "message": "  lecture 126/309"}
+{"utc": "2026-12-01T22:02:39+00:00", "message": "  lecture 151/309"}
+{"utc": "2026-12-01T22:02:39+00:00", "message": "  lecture 176/309"}
+{"utc": "2026-12-01T22:02:40+00:00", "message": "  lecture 201/309"}
+{"utc": "2026-12-01T22:02:40+00:00", "message": "  lecture 226/309"}
+{"utc": "2026-12-01T22:02:41+00:00", "message": "  lecture 251/309"}
+{"utc": "2026-12-01T22:02:41+00:00", "message": "  lecture 276/309"}
+{"utc": "2026-12-01T22:02:42+00:00", "message": "  lecture 301/309"}
+{"utc": "2026-12-01T22:02:49+00:00", "message": "PATIENT_OK C037 part=train dicom=309 enregistrees=309 npy_octets=81002624 libre_octets=67332673536"}
+{"utc": "2026-12-01T22:02:49+00:00", "message": "Patient C124 (train), série 1.2.840.113713.4.100.1.2.105436135911293108519239896713941, 383 coupes annoncées"}
+{"utc": "2026-12-01T22:02:49+00:00", "message": "  espace libre avant téléchargement : 67332673536 octets, besoin estimé 553776580 octets"}
+{"utc": "2026-12-01T22:03:01+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:03:15+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:03:29+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:03:39+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:03:48+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:03:54+00:00", "message": "  reçu 126 Mo"}
+{"utc": "2026-12-01T22:03:55+00:00", "message": "  téléchargement terminé, essai 1, 127.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.105436135911293108519239896713941"}
+{"utc": "2026-12-01T22:04:08+00:00", "message": "  lecture 1/383"}
+{"utc": "2026-12-01T22:04:08+00:00", "message": "  lecture 26/383"}
+{"utc": "2026-12-01T22:04:09+00:00", "message": "  lecture 51/383"}
+{"utc": "2026-12-01T22:04:09+00:00", "message": "  lecture 76/383"}
+{"utc": "2026-12-01T22:04:10+00:00", "message": "  lecture 101/383"}
+{"utc": "2026-12-01T22:04:11+00:00", "message": "  lecture 126/383"}
+{"utc": "2026-12-01T22:04:11+00:00", "message": "  lecture 151/383"}
+{"utc": "2026-12-01T22:04:12+00:00", "message": "  lecture 176/383"}
+{"utc": "2026-12-01T22:04:12+00:00", "message": "  lecture 201/383"}
+{"utc": "2026-12-01T22:04:13+00:00", "message": "  lecture 226/383"}
+{"utc": "2026-12-01T22:04:13+00:00", "message": "  lecture 251/383"}
+{"utc": "2026-12-01T22:04:14+00:00", "message": "  lecture 276/383"}
+{"utc": "2026-12-01T22:04:14+00:00", "message": "  lecture 301/383"}
+{"utc": "2026-12-01T22:04:15+00:00", "message": "  lecture 326/383"}
+{"utc": "2026-12-01T22:04:16+00:00", "message": "  lecture 351/383"}
+{"utc": "2026-12-01T22:04:16+00:00", "message": "  lecture 376/383"}
+{"utc": "2026-12-01T22:04:28+00:00", "message": "PATIENT_OK C124 part=train dicom=383 enregistrees=383 npy_octets=100401280 libre_octets=67028582400"}
+{"utc": "2026-12-01T22:04:28+00:00", "message": "Patient C081 (train), série 1.2.840.113713.4.100.1.2.329801375913025849009284166500924, 356 coupes annoncées"}
+{"utc": "2026-12-01T22:04:28+00:00", "message": "  espace libre avant téléchargement : 67028582400 octets, besoin estimé 518263892 octets"}
+{"utc": "2026-12-01T22:04:38+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:04:48+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:04:56+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:05:04+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:05:11+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:05:17+00:00", "message": "  téléchargement terminé, essai 1, 117.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.329801375913025849009284166500924"}
+{"utc": "2026-12-01T22:05:29+00:00", "message": "  lecture 1/356"}
+{"utc": "2026-12-01T22:05:29+00:00", "message": "  lecture 26/356"}
+{"utc": "2026-12-01T22:05:30+00:00", "message": "  lecture 51/356"}
+{"utc": "2026-12-01T22:05:31+00:00", "message": "  lecture 76/356"}
+{"utc": "2026-12-01T22:05:31+00:00", "message": "  lecture 101/356"}
+{"utc": "2026-12-01T22:05:32+00:00", "message": "  lecture 126/356"}
+{"utc": "2026-12-01T22:05:32+00:00", "message": "  lecture 151/356"}
+{"utc": "2026-12-01T22:05:33+00:00", "message": "  lecture 176/356"}
+{"utc": "2026-12-01T22:05:34+00:00", "message": "  lecture 201/356"}
+{"utc": "2026-12-01T22:05:34+00:00", "message": "  lecture 226/356"}
+{"utc": "2026-12-01T22:05:35+00:00", "message": "  lecture 251/356"}
+{"utc": "2026-12-01T22:05:35+00:00", "message": "  lecture 276/356"}
+{"utc": "2026-12-01T22:05:36+00:00", "message": "  lecture 301/356"}
+{"utc": "2026-12-01T22:05:36+00:00", "message": "  lecture 326/356"}
+{"utc": "2026-12-01T22:05:37+00:00", "message": "  lecture 351/356"}
+{"utc": "2026-12-01T22:05:45+00:00", "message": "PATIENT_OK C081 part=train dicom=356 enregistrees=356 npy_octets=93323392 libre_octets=66745614336"}
+{"utc": "2026-12-01T22:05:45+00:00", "message": "Patient C128 (train), série 1.2.840.113713.4.100.1.2.268957077311876203115653958830214, 345 coupes annoncées"}
+{"utc": "2026-12-01T22:05:45+00:00", "message": "  espace libre avant téléchargement : 66745614336 octets, besoin estimé 503794548 octets"}
+{"utc": "2026-12-01T22:06:02+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:06:17+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:06:29+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:06:42+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:06:54+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:06:58+00:00", "message": "  téléchargement terminé, essai 1, 111.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.268957077311876203115653958830214"}
+{"utc": "2026-12-01T22:07:10+00:00", "message": "  lecture 1/345"}
+{"utc": "2026-12-01T22:07:10+00:00", "message": "  lecture 26/345"}
+{"utc": "2026-12-01T22:07:11+00:00", "message": "  lecture 51/345"}
+{"utc": "2026-12-01T22:07:11+00:00", "message": "  lecture 76/345"}
+{"utc": "2026-12-01T22:07:12+00:00", "message": "  lecture 101/345"}
+{"utc": "2026-12-01T22:07:12+00:00", "message": "  lecture 126/345"}
+{"utc": "2026-12-01T22:07:13+00:00", "message": "  lecture 151/345"}
+{"utc": "2026-12-01T22:07:13+00:00", "message": "  lecture 176/345"}
+{"utc": "2026-12-01T22:07:14+00:00", "message": "  lecture 201/345"}
+{"utc": "2026-12-01T22:07:14+00:00", "message": "  lecture 226/345"}
+{"utc": "2026-12-01T22:07:15+00:00", "message": "  lecture 251/345"}
+{"utc": "2026-12-01T22:07:15+00:00", "message": "  lecture 276/345"}
+{"utc": "2026-12-01T22:07:16+00:00", "message": "  lecture 301/345"}
+{"utc": "2026-12-01T22:07:16+00:00", "message": "  lecture 326/345"}
+{"utc": "2026-12-01T22:07:24+00:00", "message": "PATIENT_OK C128 part=train dicom=345 enregistrees=345 npy_octets=90439808 libre_octets=66471628800"}
+{"utc": "2026-12-01T22:07:24+00:00", "message": "Patient C129 (train), série 1.2.840.113713.4.100.1.2.348451931413135076420695231121564, 309 coupes annoncées"}
+{"utc": "2026-12-01T22:07:24+00:00", "message": "  espace libre avant téléchargement : 66471628800 octets, besoin estimé 456463636 octets"}
+{"utc": "2026-12-01T22:07:33+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:07:43+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:07:53+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:07:59+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:07:59+00:00", "message": "  téléchargement terminé, essai 1, 84.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.348451931413135076420695231121564"}
+{"utc": "2026-12-01T22:08:09+00:00", "message": "  lecture 1/309"}
+{"utc": "2026-12-01T22:08:09+00:00", "message": "  lecture 26/309"}
+{"utc": "2026-12-01T22:08:10+00:00", "message": "  lecture 51/309"}
+{"utc": "2026-12-01T22:08:10+00:00", "message": "  lecture 76/309"}
+{"utc": "2026-12-01T22:08:11+00:00", "message": "  lecture 101/309"}
+{"utc": "2026-12-01T22:08:11+00:00", "message": "  lecture 126/309"}
+{"utc": "2026-12-01T22:08:12+00:00", "message": "  lecture 151/309"}
+{"utc": "2026-12-01T22:08:12+00:00", "message": "  lecture 176/309"}
+{"utc": "2026-12-01T22:08:13+00:00", "message": "  lecture 201/309"}
+{"utc": "2026-12-01T22:08:13+00:00", "message": "  lecture 226/309"}
+{"utc": "2026-12-01T22:08:14+00:00", "message": "  lecture 251/309"}
+{"utc": "2026-12-01T22:08:14+00:00", "message": "  lecture 276/309"}
+{"utc": "2026-12-01T22:08:14+00:00", "message": "  lecture 301/309"}
+{"utc": "2026-12-01T22:08:22+00:00", "message": "PATIENT_OK C129 part=train dicom=309 enregistrees=309 npy_octets=81002624 libre_octets=66226212864"}
+{"utc": "2026-12-01T22:08:22+00:00", "message": "Patient C070 (train), série 1.2.840.113713.4.100.1.2.145578294413072072341956376753102, 313 coupes annoncées"}
+{"utc": "2026-12-01T22:08:22+00:00", "message": "  espace libre avant téléchargement : 66226212864 octets, besoin estimé 461721504 octets"}
+{"utc": "2026-12-01T22:08:31+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:08:40+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:08:49+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:08:58+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:08:59+00:00", "message": "  téléchargement terminé, essai 1, 86.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.145578294413072072341956376753102"}
+{"utc": "2026-12-01T22:09:10+00:00", "message": "  lecture 1/313"}
+{"utc": "2026-12-01T22:09:10+00:00", "message": "  lecture 26/313"}
+{"utc": "2026-12-01T22:09:11+00:00", "message": "  lecture 51/313"}
+{"utc": "2026-12-01T22:09:11+00:00", "message": "  lecture 76/313"}
+{"utc": "2026-12-01T22:09:12+00:00", "message": "  lecture 101/313"}
+{"utc": "2026-12-01T22:09:13+00:00", "message": "  lecture 126/313"}
+{"utc": "2026-12-01T22:09:13+00:00", "message": "  lecture 151/313"}
+{"utc": "2026-12-01T22:09:14+00:00", "message": "  lecture 176/313"}
+{"utc": "2026-12-01T22:09:14+00:00", "message": "  lecture 201/313"}
+{"utc": "2026-12-01T22:09:15+00:00", "message": "  lecture 226/313"}
+{"utc": "2026-12-01T22:09:15+00:00", "message": "  lecture 251/313"}
+{"utc": "2026-12-01T22:09:16+00:00", "message": "  lecture 276/313"}
+{"utc": "2026-12-01T22:09:17+00:00", "message": "  lecture 301/313"}
+{"utc": "2026-12-01T22:09:24+00:00", "message": "PATIENT_OK C070 part=train dicom=313 enregistrees=313 npy_octets=82051200 libre_octets=65977139200"}
+{"utc": "2026-12-01T22:09:24+00:00", "message": "Patient C190 (train), série 1.2.840.113713.4.100.1.2.127857038111023080605846212461820, 303 coupes annoncées"}
+{"utc": "2026-12-01T22:09:24+00:00", "message": "  espace libre avant téléchargement : 65977139200 octets, besoin estimé 448550328 octets"}
+{"utc": "2026-12-01T22:09:35+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:09:44+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:09:51+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:09:59+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:10:07+00:00", "message": "  téléchargement terminé, essai 1, 104.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.127857038111023080605846212461820"}
+{"utc": "2026-12-01T22:10:17+00:00", "message": "  lecture 1/303"}
+{"utc": "2026-12-01T22:10:18+00:00", "message": "  lecture 26/303"}
+{"utc": "2026-12-01T22:10:18+00:00", "message": "  lecture 51/303"}
+{"utc": "2026-12-01T22:10:19+00:00", "message": "  lecture 76/303"}
+{"utc": "2026-12-01T22:10:19+00:00", "message": "  lecture 101/303"}
+{"utc": "2026-12-01T22:10:20+00:00", "message": "  lecture 126/303"}
+{"utc": "2026-12-01T22:10:20+00:00", "message": "  lecture 151/303"}
+{"utc": "2026-12-01T22:10:21+00:00", "message": "  lecture 176/303"}
+{"utc": "2026-12-01T22:10:21+00:00", "message": "  lecture 201/303"}
+{"utc": "2026-12-01T22:10:22+00:00", "message": "  lecture 226/303"}
+{"utc": "2026-12-01T22:10:22+00:00", "message": "  lecture 251/303"}
+{"utc": "2026-12-01T22:10:23+00:00", "message": "  lecture 276/303"}
+{"utc": "2026-12-01T22:10:23+00:00", "message": "  lecture 301/303"}
+{"utc": "2026-12-01T22:10:30+00:00", "message": "PATIENT_OK C190 part=train dicom=303 enregistrees=303 npy_octets=79429760 libre_octets=65736114176"}
+{"utc": "2026-12-01T22:10:30+00:00", "message": "Patient C175 (train), série 1.2.840.113713.4.100.1.2.236711153711814377716009558170904, 308 coupes annoncées"}
+{"utc": "2026-12-01T22:10:30+00:00", "message": "  espace libre avant téléchargement : 65736110080 octets, besoin estimé 455145144 octets"}
+{"utc": "2026-12-01T22:10:41+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:10:53+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:11:06+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:11:17+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:11:18+00:00", "message": "  téléchargement terminé, essai 1, 86.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.236711153711814377716009558170904"}
+{"utc": "2026-12-01T22:11:28+00:00", "message": "  lecture 1/308"}
+{"utc": "2026-12-01T22:11:29+00:00", "message": "  lecture 26/308"}
+{"utc": "2026-12-01T22:11:29+00:00", "message": "  lecture 51/308"}
+{"utc": "2026-12-01T22:11:30+00:00", "message": "  lecture 76/308"}
+{"utc": "2026-12-01T22:11:30+00:00", "message": "  lecture 101/308"}
+{"utc": "2026-12-01T22:11:31+00:00", "message": "  lecture 126/308"}
+{"utc": "2026-12-01T22:11:31+00:00", "message": "  lecture 151/308"}
+{"utc": "2026-12-01T22:11:32+00:00", "message": "  lecture 176/308"}
+{"utc": "2026-12-01T22:11:32+00:00", "message": "  lecture 201/308"}
+{"utc": "2026-12-01T22:11:33+00:00", "message": "  lecture 226/308"}
+{"utc": "2026-12-01T22:11:33+00:00", "message": "  lecture 251/308"}
+{"utc": "2026-12-01T22:11:34+00:00", "message": "  lecture 276/308"}
+{"utc": "2026-12-01T22:11:34+00:00", "message": "  lecture 301/308"}
+{"utc": "2026-12-01T22:11:42+00:00", "message": "PATIENT_OK C175 part=train dicom=308 enregistrees=308 npy_octets=80740480 libre_octets=65499906048"}
+{"utc": "2026-12-01T22:11:42+00:00", "message": "Patient C231 (train), série 1.2.840.113713.4.100.1.2.229990908114964071396935336321778, 289 coupes annoncées"}
+{"utc": "2026-12-01T22:11:42+00:00", "message": "  espace libre avant téléchargement : 65499906048 octets, besoin estimé 430154680 octets"}
+{"utc": "2026-12-01T22:11:52+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:12:11+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:12:23+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:12:25+00:00", "message": "  téléchargement terminé, essai 1, 82.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.229990908114964071396935336321778"}
+{"utc": "2026-12-01T22:12:35+00:00", "message": "  lecture 1/289"}
+{"utc": "2026-12-01T22:12:35+00:00", "message": "  lecture 26/289"}
+{"utc": "2026-12-01T22:12:36+00:00", "message": "  lecture 51/289"}
+{"utc": "2026-12-01T22:12:36+00:00", "message": "  lecture 76/289"}
+{"utc": "2026-12-01T22:12:37+00:00", "message": "  lecture 101/289"}
+{"utc": "2026-12-01T22:12:37+00:00", "message": "  lecture 126/289"}
+{"utc": "2026-12-01T22:12:38+00:00", "message": "  lecture 151/289"}
+{"utc": "2026-12-01T22:12:38+00:00", "message": "  lecture 176/289"}
+{"utc": "2026-12-01T22:12:39+00:00", "message": "  lecture 201/289"}
+{"utc": "2026-12-01T22:12:39+00:00", "message": "  lecture 226/289"}
+{"utc": "2026-12-01T22:12:40+00:00", "message": "  lecture 251/289"}
+{"utc": "2026-12-01T22:12:40+00:00", "message": "  lecture 276/289"}
+{"utc": "2026-12-01T22:12:48+00:00", "message": "PATIENT_OK C231 part=train dicom=289 enregistrees=289 npy_octets=75759744 libre_octets=65270329344"}
+{"utc": "2026-12-01T22:12:48+00:00", "message": "Patient C021 (train), série 1.2.840.113713.4.100.1.2.149008847111441589325785468462518, 378 coupes annoncées"}
+{"utc": "2026-12-01T22:12:48+00:00", "message": "  espace libre avant téléchargement : 65270329344 octets, besoin estimé 547211116 octets"}
+{"utc": "2026-12-01T22:12:58+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:13:08+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:13:20+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:13:33+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:13:46+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:13:57+00:00", "message": "  reçu 126 Mo"}
+{"utc": "2026-12-01T22:13:57+00:00", "message": "  téléchargement terminé, essai 1, 126.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.149008847111441589325785468462518"}
+{"utc": "2026-12-01T22:14:10+00:00", "message": "  lecture 1/378"}
+{"utc": "2026-12-01T22:14:10+00:00", "message": "  lecture 26/378"}
+{"utc": "2026-12-01T22:14:11+00:00", "message": "  lecture 51/378"}
+{"utc": "2026-12-01T22:14:11+00:00", "message": "  lecture 76/378"}
+{"utc": "2026-12-01T22:14:11+00:00", "message": "  lecture 101/378"}
+{"utc": "2026-12-01T22:14:12+00:00", "message": "  lecture 126/378"}
+{"utc": "2026-12-01T22:14:12+00:00", "message": "  lecture 151/378"}
+{"utc": "2026-12-01T22:14:13+00:00", "message": "  lecture 176/378"}
+{"utc": "2026-12-01T22:14:13+00:00", "message": "  lecture 201/378"}
+{"utc": "2026-12-01T22:14:14+00:00", "message": "  lecture 226/378"}
+{"utc": "2026-12-01T22:14:15+00:00", "message": "  lecture 251/378"}
+{"utc": "2026-12-01T22:14:15+00:00", "message": "  lecture 276/378"}
+{"utc": "2026-12-01T22:14:16+00:00", "message": "  lecture 301/378"}
+{"utc": "2026-12-01T22:14:16+00:00", "message": "  lecture 326/378"}
+{"utc": "2026-12-01T22:14:17+00:00", "message": "  lecture 351/378"}
+{"utc": "2026-12-01T22:14:17+00:00", "message": "  lecture 376/378"}
+{"utc": "2026-12-01T22:14:27+00:00", "message": "PATIENT_OK C021 part=train dicom=378 enregistrees=378 npy_octets=99090560 libre_octets=64969932800"}
+{"utc": "2026-12-01T22:14:27+00:00", "message": "Patient C120 (train), série 1.2.840.113713.4.100.1.2.271665081312473733501898597623396, 347 coupes annoncées"}
+{"utc": "2026-12-01T22:14:27+00:00", "message": "  espace libre avant téléchargement : 64969932800 octets, besoin estimé 506427388 octets"}
+{"utc": "2026-12-01T22:14:37+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:14:46+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:14:55+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:15:03+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:15:11+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:15:17+00:00", "message": "  téléchargement terminé, essai 1, 118.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.271665081312473733501898597623396"}
+{"utc": "2026-12-01T22:15:28+00:00", "message": "  lecture 1/347"}
+{"utc": "2026-12-01T22:15:29+00:00", "message": "  lecture 26/347"}
+{"utc": "2026-12-01T22:15:29+00:00", "message": "  lecture 51/347"}
+{"utc": "2026-12-01T22:15:30+00:00", "message": "  lecture 76/347"}
+{"utc": "2026-12-01T22:15:30+00:00", "message": "  lecture 101/347"}
+{"utc": "2026-12-01T22:15:31+00:00", "message": "  lecture 126/347"}
+{"utc": "2026-12-01T22:15:31+00:00", "message": "  lecture 151/347"}
+{"utc": "2026-12-01T22:15:32+00:00", "message": "  lecture 176/347"}
+{"utc": "2026-12-01T22:15:32+00:00", "message": "  lecture 201/347"}
+{"utc": "2026-12-01T22:15:33+00:00", "message": "  lecture 226/347"}
+{"utc": "2026-12-01T22:15:33+00:00", "message": "  lecture 251/347"}
+{"utc": "2026-12-01T22:15:34+00:00", "message": "  lecture 276/347"}
+{"utc": "2026-12-01T22:15:34+00:00", "message": "  lecture 301/347"}
+{"utc": "2026-12-01T22:15:35+00:00", "message": "  lecture 326/347"}
+{"utc": "2026-12-01T22:15:44+00:00", "message": "PATIENT_OK C120 part=train dicom=347 enregistrees=347 npy_octets=90964096 libre_octets=64694341632"}
+{"utc": "2026-12-01T22:15:44+00:00", "message": "Patient C241 (train), série 1.2.840.113713.4.100.1.2.689648218118981057242176988822189, 366 coupes annoncées"}
+{"utc": "2026-12-01T22:15:44+00:00", "message": "  espace libre avant téléchargement : 64694341632 octets, besoin estimé 531416220 octets"}
+{"utc": "2026-12-01T22:15:50+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:15:57+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:16:03+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:16:08+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:16:14+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:16:19+00:00", "message": "  reçu 126 Mo"}
+{"utc": "2026-12-01T22:16:19+00:00", "message": "  téléchargement terminé, essai 1, 127.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.689648218118981057242176988822189"}
+{"utc": "2026-12-01T22:16:32+00:00", "message": "  lecture 1/366"}
+{"utc": "2026-12-01T22:16:32+00:00", "message": "  lecture 26/366"}
+{"utc": "2026-12-01T22:16:33+00:00", "message": "  lecture 51/366"}
+{"utc": "2026-12-01T22:16:33+00:00", "message": "  lecture 76/366"}
+{"utc": "2026-12-01T22:16:34+00:00", "message": "  lecture 101/366"}
+{"utc": "2026-12-01T22:16:34+00:00", "message": "  lecture 126/366"}
+{"utc": "2026-12-01T22:16:35+00:00", "message": "  lecture 151/366"}
+{"utc": "2026-12-01T22:16:35+00:00", "message": "  lecture 176/366"}
+{"utc": "2026-12-01T22:16:36+00:00", "message": "  lecture 201/366"}
+{"utc": "2026-12-01T22:16:36+00:00", "message": "  lecture 226/366"}
+{"utc": "2026-12-01T22:16:37+00:00", "message": "  lecture 251/366"}
+{"utc": "2026-12-01T22:16:37+00:00", "message": "  lecture 276/366"}
+{"utc": "2026-12-01T22:16:37+00:00", "message": "  lecture 301/366"}
+{"utc": "2026-12-01T22:16:38+00:00", "message": "  lecture 326/366"}
+{"utc": "2026-12-01T22:16:38+00:00", "message": "  lecture 351/366"}
+{"utc": "2026-12-01T22:16:47+00:00", "message": "PATIENT_OK C241 part=train dicom=366 enregistrees=366 npy_octets=95944832 libre_octets=64403148800"}
+{"utc": "2026-12-01T22:16:47+00:00", "message": "Patient C145 (train), série 1.2.840.113713.4.100.1.2.332029262210606042701376029452792, 316 coupes annoncées"}
+{"utc": "2026-12-01T22:16:47+00:00", "message": "  espace libre avant téléchargement : 64403148800 octets, besoin estimé 465674112 octets"}
+{"utc": "2026-12-01T22:17:03+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:17:16+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:17:21+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:17:31+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:17:33+00:00", "message": "  téléchargement terminé, essai 1, 88.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.332029262210606042701376029452792"}
+{"utc": "2026-12-01T22:17:43+00:00", "message": "  lecture 1/316"}
+{"utc": "2026-12-01T22:17:44+00:00", "message": "  lecture 26/316"}
+{"utc": "2026-12-01T22:17:44+00:00", "message": "  lecture 51/316"}
+{"utc": "2026-12-01T22:17:45+00:00", "message": "  lecture 76/316"}
+{"utc": "2026-12-01T22:17:45+00:00", "message": "  lecture 101/316"}
+{"utc": "2026-12-01T22:17:45+00:00", "message": "  lecture 126/316"}
+{"utc": "2026-12-01T22:17:46+00:00", "message": "  lecture 151/316"}
+{"utc": "2026-12-01T22:17:46+00:00", "message": "  lecture 176/316"}
+{"utc": "2026-12-01T22:17:47+00:00", "message": "  lecture 201/316"}
+{"utc": "2026-12-01T22:17:47+00:00", "message": "  lecture 226/316"}
+{"utc": "2026-12-01T22:17:48+00:00", "message": "  lecture 251/316"}
+{"utc": "2026-12-01T22:17:48+00:00", "message": "  lecture 276/316"}
+{"utc": "2026-12-01T22:17:49+00:00", "message": "  lecture 301/316"}
+{"utc": "2026-12-01T22:17:56+00:00", "message": "PATIENT_OK C145 part=train dicom=316 enregistrees=316 npy_octets=82837632 libre_octets=64151965696"}
+{"utc": "2026-12-01T22:17:56+00:00", "message": "Patient C004 (train), série 1.2.840.113713.4.100.1.2.387637025611714728906566427473627, 361 coupes annoncées"}
+{"utc": "2026-12-01T22:17:56+00:00", "message": "  espace libre avant téléchargement : 64151965696 octets, besoin estimé 524840908 octets"}
+{"utc": "2026-12-01T22:18:07+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:18:17+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:18:23+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:18:29+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:18:35+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:18:40+00:00", "message": "  téléchargement terminé, essai 1, 120.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.387637025611714728906566427473627"}
+{"utc": "2026-12-01T22:18:53+00:00", "message": "  lecture 1/361"}
+{"utc": "2026-12-01T22:18:54+00:00", "message": "  lecture 26/361"}
+{"utc": "2026-12-01T22:18:54+00:00", "message": "  lecture 51/361"}
+{"utc": "2026-12-01T22:18:55+00:00", "message": "  lecture 76/361"}
+{"utc": "2026-12-01T22:18:56+00:00", "message": "  lecture 101/361"}
+{"utc": "2026-12-01T22:18:56+00:00", "message": "  lecture 126/361"}
+{"utc": "2026-12-01T22:18:57+00:00", "message": "  lecture 151/361"}
+{"utc": "2026-12-01T22:18:57+00:00", "message": "  lecture 176/361"}
+{"utc": "2026-12-01T22:18:58+00:00", "message": "  lecture 201/361"}
+{"utc": "2026-12-01T22:18:59+00:00", "message": "  lecture 226/361"}
+{"utc": "2026-12-01T22:19:00+00:00", "message": "  lecture 251/361"}
+{"utc": "2026-12-01T22:19:00+00:00", "message": "  lecture 276/361"}
+{"utc": "2026-12-01T22:19:01+00:00", "message": "  lecture 301/361"}
+{"utc": "2026-12-01T22:19:02+00:00", "message": "  lecture 326/361"}
+{"utc": "2026-12-01T22:19:02+00:00", "message": "  lecture 351/361"}
+{"utc": "2026-12-01T22:19:12+00:00", "message": "PATIENT_OK C004 part=train dicom=361 enregistrees=361 npy_octets=94634112 libre_octets=63865290752"}
+{"utc": "2026-12-01T22:19:12+00:00", "message": "Patient C052 (train), série 1.2.840.113713.4.100.1.2.232787806510266700534236637653576, 342 coupes annoncées"}
+{"utc": "2026-12-01T22:19:12+00:00", "message": "  espace libre avant téléchargement : 63865290752 octets, besoin estimé 499853944 octets"}
+{"utc": "2026-12-01T22:19:19+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:19:24+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:19:31+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:19:38+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:19:46+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:19:49+00:00", "message": "  téléchargement terminé, essai 1, 116.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.232787806510266700534236637653576"}
+{"utc": "2026-12-01T22:20:01+00:00", "message": "  lecture 1/342"}
+{"utc": "2026-12-01T22:20:01+00:00", "message": "  lecture 26/342"}
+{"utc": "2026-12-01T22:20:02+00:00", "message": "  lecture 51/342"}
+{"utc": "2026-12-01T22:20:02+00:00", "message": "  lecture 76/342"}
+{"utc": "2026-12-01T22:20:02+00:00", "message": "  lecture 101/342"}
+{"utc": "2026-12-01T22:20:03+00:00", "message": "  lecture 126/342"}
+{"utc": "2026-12-01T22:20:03+00:00", "message": "  lecture 151/342"}
+{"utc": "2026-12-01T22:20:04+00:00", "message": "  lecture 176/342"}
+{"utc": "2026-12-01T22:20:04+00:00", "message": "  lecture 201/342"}
+{"utc": "2026-12-01T22:20:05+00:00", "message": "  lecture 226/342"}
+{"utc": "2026-12-01T22:20:05+00:00", "message": "  lecture 251/342"}
+{"utc": "2026-12-01T22:20:06+00:00", "message": "  lecture 276/342"}
+{"utc": "2026-12-01T22:20:06+00:00", "message": "  lecture 301/342"}
+{"utc": "2026-12-01T22:20:07+00:00", "message": "  lecture 326/342"}
+{"utc": "2026-12-01T22:20:15+00:00", "message": "PATIENT_OK C052 part=train dicom=342 enregistrees=342 npy_octets=89653376 libre_octets=63593668608"}
+{"utc": "2026-12-01T22:20:15+00:00", "message": "Patient C126 (train), série 1.2.840.113713.4.100.1.2.401720868913971533839814544661951, 309 coupes annoncées"}
+{"utc": "2026-12-01T22:20:15+00:00", "message": "  espace libre avant téléchargement : 63593664512 octets, besoin estimé 456463924 octets"}
+{"utc": "2026-12-01T22:20:23+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:20:28+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:20:32+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:20:37+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:20:37+00:00", "message": "  téléchargement terminé, essai 1, 88.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.401720868913971533839814544661951"}
+{"utc": "2026-12-01T22:20:47+00:00", "message": "  lecture 1/309"}
+{"utc": "2026-12-01T22:20:48+00:00", "message": "  lecture 26/309"}
+{"utc": "2026-12-01T22:20:48+00:00", "message": "  lecture 51/309"}
+{"utc": "2026-12-01T22:20:49+00:00", "message": "  lecture 76/309"}
+{"utc": "2026-12-01T22:20:49+00:00", "message": "  lecture 101/309"}
+{"utc": "2026-12-01T22:20:49+00:00", "message": "  lecture 126/309"}
+{"utc": "2026-12-01T22:20:50+00:00", "message": "  lecture 151/309"}
+{"utc": "2026-12-01T22:20:50+00:00", "message": "  lecture 176/309"}
+{"utc": "2026-12-01T22:20:51+00:00", "message": "  lecture 201/309"}
+{"utc": "2026-12-01T22:20:51+00:00", "message": "  lecture 226/309"}
+{"utc": "2026-12-01T22:20:52+00:00", "message": "  lecture 251/309"}
+{"utc": "2026-12-01T22:20:52+00:00", "message": "  lecture 276/309"}
+{"utc": "2026-12-01T22:20:53+00:00", "message": "  lecture 301/309"}
+{"utc": "2026-12-01T22:21:00+00:00", "message": "PATIENT_OK C126 part=train dicom=309 enregistrees=309 npy_octets=81002624 libre_octets=63347990528"}
+{"utc": "2026-12-01T22:21:00+00:00", "message": "Patient C169 (train), série 1.2.840.113713.4.100.1.2.817087157107384678169403456420070, 277 coupes annoncées"}
+{"utc": "2026-12-01T22:21:00+00:00", "message": "  espace libre avant téléchargement : 63347990528 octets, besoin estimé 414366184 octets"}
+{"utc": "2026-12-01T22:21:05+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:21:09+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:21:13+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:21:16+00:00", "message": "  téléchargement terminé, essai 1, 78.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.817087157107384678169403456420070"}
+{"utc": "2026-12-01T22:21:26+00:00", "message": "  lecture 1/277"}
+{"utc": "2026-12-01T22:21:26+00:00", "message": "  lecture 26/277"}
+{"utc": "2026-12-01T22:21:27+00:00", "message": "  lecture 51/277"}
+{"utc": "2026-12-01T22:21:28+00:00", "message": "  lecture 76/277"}
+{"utc": "2026-12-01T22:21:28+00:00", "message": "  lecture 101/277"}
+{"utc": "2026-12-01T22:21:28+00:00", "message": "  lecture 126/277"}
+{"utc": "2026-12-01T22:21:29+00:00", "message": "  lecture 151/277"}
+{"utc": "2026-12-01T22:21:29+00:00", "message": "  lecture 176/277"}
+{"utc": "2026-12-01T22:21:30+00:00", "message": "  lecture 201/277"}
+{"utc": "2026-12-01T22:21:30+00:00", "message": "  lecture 226/277"}
+{"utc": "2026-12-01T22:21:31+00:00", "message": "  lecture 251/277"}
+{"utc": "2026-12-01T22:21:31+00:00", "message": "  lecture 276/277"}
+{"utc": "2026-12-01T22:21:38+00:00", "message": "PATIENT_OK C169 part=train dicom=277 enregistrees=277 npy_octets=72614016 libre_octets=63127412736"}
+{"utc": "2026-12-01T22:21:38+00:00", "message": "Patient C202 (train), série 1.2.840.113713.4.100.1.2.236648402011131374007078475951842, 326 coupes annoncées"}
+{"utc": "2026-12-01T22:21:38+00:00", "message": "  espace libre avant téléchargement : 63127412736 octets, besoin estimé 478803596 octets"}
+{"utc": "2026-12-01T22:21:43+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:21:47+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:21:50+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:21:54+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:21:58+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:21:59+00:00", "message": "  téléchargement terminé, essai 1, 108.4 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.236648402011131374007078475951842"}
+{"utc": "2026-12-01T22:22:10+00:00", "message": "  lecture 1/326"}
+{"utc": "2026-12-01T22:22:11+00:00", "message": "  lecture 26/326"}
+{"utc": "2026-12-01T22:22:12+00:00", "message": "  lecture 51/326"}
+{"utc": "2026-12-01T22:22:12+00:00", "message": "  lecture 76/326"}
+{"utc": "2026-12-01T22:22:13+00:00", "message": "  lecture 101/326"}
+{"utc": "2026-12-01T22:22:13+00:00", "message": "  lecture 126/326"}
+{"utc": "2026-12-01T22:22:14+00:00", "message": "  lecture 151/326"}
+{"utc": "2026-12-01T22:22:15+00:00", "message": "  lecture 176/326"}
+{"utc": "2026-12-01T22:22:15+00:00", "message": "  lecture 201/326"}
+{"utc": "2026-12-01T22:22:16+00:00", "message": "  lecture 226/326"}
+{"utc": "2026-12-01T22:22:16+00:00", "message": "  lecture 251/326"}
+{"utc": "2026-12-01T22:22:17+00:00", "message": "  lecture 276/326"}
+{"utc": "2026-12-01T22:22:18+00:00", "message": "  lecture 301/326"}
+{"utc": "2026-12-01T22:22:18+00:00", "message": "  lecture 326/326"}
+{"utc": "2026-12-01T22:22:26+00:00", "message": "PATIENT_OK C202 part=train dicom=326 enregistrees=326 npy_octets=85459072 libre_octets=62868451328"}
+{"utc": "2026-12-01T22:22:26+00:00", "message": "Patient C078 (train), série 1.2.840.113713.4.100.1.2.245323006311577624324595603322226, 309 coupes annoncées"}
+{"utc": "2026-12-01T22:22:26+00:00", "message": "  espace libre avant téléchargement : 62868451328 octets, besoin estimé 456463944 octets"}
+{"utc": "2026-12-01T22:22:31+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:22:36+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:22:41+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:22:45+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:22:47+00:00", "message": "  téléchargement terminé, essai 1, 87.9 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.245323006311577624324595603322226"}
+{"utc": "2026-12-01T22:22:57+00:00", "message": "  lecture 1/309"}
+{"utc": "2026-12-01T22:22:58+00:00", "message": "  lecture 26/309"}
+{"utc": "2026-12-01T22:22:58+00:00", "message": "  lecture 51/309"}
+{"utc": "2026-12-01T22:22:59+00:00", "message": "  lecture 76/309"}
+{"utc": "2026-12-01T22:22:59+00:00", "message": "  lecture 101/309"}
+{"utc": "2026-12-01T22:23:00+00:00", "message": "  lecture 126/309"}
+{"utc": "2026-12-01T22:23:00+00:00", "message": "  lecture 151/309"}
+{"utc": "2026-12-01T22:23:01+00:00", "message": "  lecture 176/309"}
+{"utc": "2026-12-01T22:23:01+00:00", "message": "  lecture 201/309"}
+{"utc": "2026-12-01T22:23:02+00:00", "message": "  lecture 226/309"}
+{"utc": "2026-12-01T22:23:02+00:00", "message": "  lecture 251/309"}
+{"utc": "2026-12-01T22:23:03+00:00", "message": "  lecture 276/309"}
+{"utc": "2026-12-01T22:23:03+00:00", "message": "  lecture 301/309"}
+{"utc": "2026-12-01T22:23:11+00:00", "message": "PATIENT_OK C078 part=train dicom=309 enregistrees=309 npy_octets=81002624 libre_octets=62623051776"}
+{"utc": "2026-12-01T22:23:11+00:00", "message": "Patient C179 (train), série 1.2.840.113713.4.100.1.2.339094857613126590639222050560955, 334 coupes annoncées"}
+{"utc": "2026-12-01T22:23:11+00:00", "message": "  espace libre avant téléchargement : 62623051776 octets, besoin estimé 489332616 octets"}
+{"utc": "2026-12-01T22:23:17+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:23:24+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:23:31+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:23:38+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:23:45+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:23:46+00:00", "message": "  téléchargement terminé, essai 1, 107.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.339094857613126590639222050560955"}
+{"utc": "2026-12-01T22:23:57+00:00", "message": "  lecture 1/334"}
+{"utc": "2026-12-01T22:23:58+00:00", "message": "  lecture 26/334"}
+{"utc": "2026-12-01T22:23:58+00:00", "message": "  lecture 51/334"}
+{"utc": "2026-12-01T22:23:59+00:00", "message": "  lecture 76/334"}
+{"utc": "2026-12-01T22:23:59+00:00", "message": "  lecture 101/334"}
+{"utc": "2026-12-01T22:24:00+00:00", "message": "  lecture 126/334"}
+{"utc": "2026-12-01T22:24:00+00:00", "message": "  lecture 151/334"}
+{"utc": "2026-12-01T22:24:01+00:00", "message": "  lecture 176/334"}
+{"utc": "2026-12-01T22:24:02+00:00", "message": "  lecture 201/334"}
+{"utc": "2026-12-01T22:24:02+00:00", "message": "  lecture 226/334"}
+{"utc": "2026-12-01T22:24:03+00:00", "message": "  lecture 251/334"}
+{"utc": "2026-12-01T22:24:03+00:00", "message": "  lecture 276/334"}
+{"utc": "2026-12-01T22:24:04+00:00", "message": "  lecture 301/334"}
+{"utc": "2026-12-01T22:24:04+00:00", "message": "  lecture 326/334"}
+{"utc": "2026-12-01T22:24:12+00:00", "message": "PATIENT_OK C179 part=train dicom=334 enregistrees=334 npy_octets=87556224 libre_octets=62357528576"}
+{"utc": "2026-12-01T22:24:12+00:00", "message": "Patient C092 (train), série 1.2.840.113713.4.100.1.2.235167672013352608114397927682546, 296 coupes annoncées"}
+{"utc": "2026-12-01T22:24:12+00:00", "message": "  espace libre avant téléchargement : 62357524480 octets, besoin estimé 439364300 octets"}
+{"utc": "2026-12-01T22:24:24+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:24:31+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:24:41+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:24:50+00:00", "message": "  téléchargement terminé, essai 1, 81.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.235167672013352608114397927682546"}
+{"utc": "2026-12-01T22:24:59+00:00", "message": "  lecture 1/296"}
+{"utc": "2026-12-01T22:25:00+00:00", "message": "  lecture 26/296"}
+{"utc": "2026-12-01T22:25:00+00:00", "message": "  lecture 51/296"}
+{"utc": "2026-12-01T22:25:01+00:00", "message": "  lecture 76/296"}
+{"utc": "2026-12-01T22:25:01+00:00", "message": "  lecture 101/296"}
+{"utc": "2026-12-01T22:25:02+00:00", "message": "  lecture 126/296"}
+{"utc": "2026-12-01T22:25:02+00:00", "message": "  lecture 151/296"}
+{"utc": "2026-12-01T22:25:03+00:00", "message": "  lecture 176/296"}
+{"utc": "2026-12-01T22:25:03+00:00", "message": "  lecture 201/296"}
+{"utc": "2026-12-01T22:25:03+00:00", "message": "  lecture 226/296"}
+{"utc": "2026-12-01T22:25:04+00:00", "message": "  lecture 251/296"}
+{"utc": "2026-12-01T22:25:04+00:00", "message": "  lecture 276/296"}
+{"utc": "2026-12-01T22:25:12+00:00", "message": "PATIENT_OK C092 part=train dicom=296 enregistrees=296 npy_octets=77594752 libre_octets=62122434560"}
+{"utc": "2026-12-01T22:25:12+00:00", "message": "Patient C016 (train), série 1.2.840.113713.4.100.1.2.207579364412972853520932542751981, 319 coupes annoncées"}
+{"utc": "2026-12-01T22:25:12+00:00", "message": "  espace libre avant téléchargement : 62122434560 octets, besoin estimé 469602208 octets"}
+{"utc": "2026-12-01T22:25:19+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:25:27+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:25:35+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:25:44+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:25:55+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:25:55+00:00", "message": "  téléchargement terminé, essai 1, 105.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.207579364412972853520932542751981"}
+{"utc": "2026-12-01T22:26:07+00:00", "message": "  lecture 1/319"}
+{"utc": "2026-12-01T22:26:08+00:00", "message": "  lecture 26/319"}
+{"utc": "2026-12-01T22:26:09+00:00", "message": "  lecture 51/319"}
+{"utc": "2026-12-01T22:26:09+00:00", "message": "  lecture 76/319"}
+{"utc": "2026-12-01T22:26:10+00:00", "message": "  lecture 101/319"}
+{"utc": "2026-12-01T22:26:11+00:00", "message": "  lecture 126/319"}
+{"utc": "2026-12-01T22:26:11+00:00", "message": "  lecture 151/319"}
+{"utc": "2026-12-01T22:26:12+00:00", "message": "  lecture 176/319"}
+{"utc": "2026-12-01T22:26:12+00:00", "message": "  lecture 201/319"}
+{"utc": "2026-12-01T22:26:13+00:00", "message": "  lecture 226/319"}
+{"utc": "2026-12-01T22:26:13+00:00", "message": "  lecture 251/319"}
+{"utc": "2026-12-01T22:26:14+00:00", "message": "  lecture 276/319"}
+{"utc": "2026-12-01T22:26:14+00:00", "message": "  lecture 301/319"}
+{"utc": "2026-12-01T22:26:23+00:00", "message": "PATIENT_OK C016 part=train dicom=319 enregistrees=319 npy_octets=83624064 libre_octets=61869027328"}
+{"utc": "2026-12-01T22:26:24+00:00", "message": "Patient C019 (train), série 1.2.840.113713.4.100.1.2.739921031148706242333597318058430, 257 coupes annoncées"}
+{"utc": "2026-12-01T22:26:24+00:00", "message": "  espace libre avant téléchargement : 61869027328 octets, besoin estimé 388060940 octets"}
+{"utc": "2026-12-01T22:26:35+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:26:44+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:26:52+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:26:56+00:00", "message": "  téléchargement terminé, essai 1, 72.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.739921031148706242333597318058430"}
+{"utc": "2026-12-01T22:27:06+00:00", "message": "  lecture 1/257"}
+{"utc": "2026-12-01T22:27:06+00:00", "message": "  lecture 26/257"}
+{"utc": "2026-12-01T22:27:07+00:00", "message": "  lecture 51/257"}
+{"utc": "2026-12-01T22:27:07+00:00", "message": "  lecture 76/257"}
+{"utc": "2026-12-01T22:27:08+00:00", "message": "  lecture 101/257"}
+{"utc": "2026-12-01T22:27:08+00:00", "message": "  lecture 126/257"}
+{"utc": "2026-12-01T22:27:09+00:00", "message": "  lecture 151/257"}
+{"utc": "2026-12-01T22:27:09+00:00", "message": "  lecture 176/257"}
+{"utc": "2026-12-01T22:27:10+00:00", "message": "  lecture 201/257"}
+{"utc": "2026-12-01T22:27:10+00:00", "message": "  lecture 226/257"}
+{"utc": "2026-12-01T22:27:11+00:00", "message": "  lecture 251/257"}
+{"utc": "2026-12-01T22:27:17+00:00", "message": "PATIENT_OK C019 part=train dicom=257 enregistrees=257 npy_octets=67371136 libre_octets=61664284672"}
+{"utc": "2026-12-01T22:27:17+00:00", "message": "Patient C077 (train), série 1.2.840.113713.4.100.1.2.176586985013246272417163250480792, 386 coupes annoncées"}
+{"utc": "2026-12-01T22:27:17+00:00", "message": "  espace libre avant téléchargement : 61664284672 octets, besoin estimé 557730276 octets"}
+{"utc": "2026-12-01T22:27:26+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:27:33+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:27:40+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:27:48+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:27:54+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:28:00+00:00", "message": "  reçu 126 Mo"}
+{"utc": "2026-12-01T22:28:02+00:00", "message": "  téléchargement terminé, essai 1, 131.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.176586985013246272417163250480792"}
+{"utc": "2026-12-01T22:28:16+00:00", "message": "  lecture 1/386"}
+{"utc": "2026-12-01T22:28:16+00:00", "message": "  lecture 26/386"}
+{"utc": "2026-12-01T22:28:17+00:00", "message": "  lecture 51/386"}
+{"utc": "2026-12-01T22:28:17+00:00", "message": "  lecture 76/386"}
+{"utc": "2026-12-01T22:28:18+00:00", "message": "  lecture 101/386"}
+{"utc": "2026-12-01T22:28:18+00:00", "message": "  lecture 126/386"}
+{"utc": "2026-12-01T22:28:19+00:00", "message": "  lecture 151/386"}
+{"utc": "2026-12-01T22:28:20+00:00", "message": "  lecture 176/386"}
+{"utc": "2026-12-01T22:28:20+00:00", "message": "  lecture 201/386"}
+{"utc": "2026-12-01T22:28:21+00:00", "message": "  lecture 226/386"}
+{"utc": "2026-12-01T22:28:21+00:00", "message": "  lecture 251/386"}
+{"utc": "2026-12-01T22:28:22+00:00", "message": "  lecture 276/386"}
+{"utc": "2026-12-01T22:28:22+00:00", "message": "  lecture 301/386"}
+{"utc": "2026-12-01T22:28:23+00:00", "message": "  lecture 326/386"}
+{"utc": "2026-12-01T22:28:23+00:00", "message": "  lecture 351/386"}
+{"utc": "2026-12-01T22:28:24+00:00", "message": "  lecture 376/386"}
+{"utc": "2026-12-01T22:28:33+00:00", "message": "PATIENT_OK C077 part=train dicom=386 enregistrees=386 npy_octets=101187712 libre_octets=61357543424"}
+{"utc": "2026-12-01T22:28:33+00:00", "message": "Patient C151 (train), série 1.2.840.113713.4.100.1.2.132983281411746817430108757832565, 297 coupes annoncées"}
+{"utc": "2026-12-01T22:28:33+00:00", "message": "  espace libre avant téléchargement : 61357543424 octets, besoin estimé 440679564 octets"}
+{"utc": "2026-12-01T22:28:40+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:28:47+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:28:55+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:29:04+00:00", "message": "  téléchargement terminé, essai 1, 83.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.132983281411746817430108757832565"}
+{"utc": "2026-12-01T22:29:14+00:00", "message": "  lecture 1/297"}
+{"utc": "2026-12-01T22:29:15+00:00", "message": "  lecture 26/297"}
+{"utc": "2026-12-01T22:29:15+00:00", "message": "  lecture 51/297"}
+{"utc": "2026-12-01T22:29:16+00:00", "message": "  lecture 76/297"}
+{"utc": "2026-12-01T22:29:16+00:00", "message": "  lecture 101/297"}
+{"utc": "2026-12-01T22:29:17+00:00", "message": "  lecture 126/297"}
+{"utc": "2026-12-01T22:29:17+00:00", "message": "  lecture 151/297"}
+{"utc": "2026-12-01T22:29:18+00:00", "message": "  lecture 176/297"}
+{"utc": "2026-12-01T22:29:18+00:00", "message": "  lecture 201/297"}
+{"utc": "2026-12-01T22:29:19+00:00", "message": "  lecture 226/297"}
+{"utc": "2026-12-01T22:29:19+00:00", "message": "  lecture 251/297"}
+{"utc": "2026-12-01T22:29:20+00:00", "message": "  lecture 276/297"}
+{"utc": "2026-12-01T22:29:27+00:00", "message": "PATIENT_OK C151 part=train dicom=297 enregistrees=297 npy_octets=77856896 libre_octets=61121654784"}
+{"utc": "2026-12-01T22:29:27+00:00", "message": "Patient C181 (train), série 1.2.840.113713.4.100.1.2.246583417713371497727438570553618, 307 coupes annoncées"}
+{"utc": "2026-12-01T22:29:27+00:00", "message": "  espace libre avant téléchargement : 61121654784 octets, besoin estimé 453823588 octets"}
+{"utc": "2026-12-01T22:29:41+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:29:50+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:29:57+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:30:03+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:30:04+00:00", "message": "  téléchargement terminé, essai 1, 86.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.246583417713371497727438570553618"}
+{"utc": "2026-12-01T22:30:15+00:00", "message": "  lecture 1/307"}
+{"utc": "2026-12-01T22:30:15+00:00", "message": "  lecture 26/307"}
+{"utc": "2026-12-01T22:30:16+00:00", "message": "  lecture 51/307"}
+{"utc": "2026-12-01T22:30:17+00:00", "message": "  lecture 76/307"}
+{"utc": "2026-12-01T22:30:18+00:00", "message": "  lecture 101/307"}
+{"utc": "2026-12-01T22:30:18+00:00", "message": "  lecture 126/307"}
+{"utc": "2026-12-01T22:30:19+00:00", "message": "  lecture 151/307"}
+{"utc": "2026-12-01T22:30:20+00:00", "message": "  lecture 176/307"}
+{"utc": "2026-12-01T22:30:20+00:00", "message": "  lecture 201/307"}
+{"utc": "2026-12-01T22:30:21+00:00", "message": "  lecture 226/307"}
+{"utc": "2026-12-01T22:30:21+00:00", "message": "  lecture 251/307"}
+{"utc": "2026-12-01T22:30:22+00:00", "message": "  lecture 276/307"}
+{"utc": "2026-12-01T22:30:22+00:00", "message": "  lecture 301/307"}
+{"utc": "2026-12-01T22:30:30+00:00", "message": "PATIENT_OK C181 part=train dicom=307 enregistrees=307 npy_octets=80478336 libre_octets=60877832192"}
+{"utc": "2026-12-01T22:30:30+00:00", "message": "Patient C299 (train), série 1.2.840.113713.4.100.1.2.326060746112352143140519514537624, 349 coupes annoncées"}
+{"utc": "2026-12-01T22:30:30+00:00", "message": "  espace libre avant téléchargement : 60877832192 octets, besoin estimé 509077904 octets"}
+{"utc": "2026-12-01T22:30:39+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:30:45+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:30:52+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:30:58+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:31:02+00:00", "message": "  téléchargement terminé, essai 1, 99.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.326060746112352143140519514537624"}
+{"utc": "2026-12-01T22:31:14+00:00", "message": "  lecture 1/349"}
+{"utc": "2026-12-01T22:31:15+00:00", "message": "  lecture 26/349"}
+{"utc": "2026-12-01T22:31:15+00:00", "message": "  lecture 51/349"}
+{"utc": "2026-12-01T22:31:16+00:00", "message": "  lecture 76/349"}
+{"utc": "2026-12-01T22:31:16+00:00", "message": "  lecture 101/349"}
+{"utc": "2026-12-01T22:31:17+00:00", "message": "  lecture 126/349"}
+{"utc": "2026-12-01T22:31:17+00:00", "message": "  lecture 151/349"}
+{"utc": "2026-12-01T22:31:18+00:00", "message": "  lecture 176/349"}
+{"utc": "2026-12-01T22:31:18+00:00", "message": "  lecture 201/349"}
+{"utc": "2026-12-01T22:31:19+00:00", "message": "  lecture 226/349"}
+{"utc": "2026-12-01T22:31:20+00:00", "message": "  lecture 251/349"}
+{"utc": "2026-12-01T22:31:20+00:00", "message": "  lecture 276/349"}
+{"utc": "2026-12-01T22:31:21+00:00", "message": "  lecture 301/349"}
+{"utc": "2026-12-01T22:31:21+00:00", "message": "  lecture 326/349"}
+{"utc": "2026-12-01T22:31:31+00:00", "message": "PATIENT_OK C299 part=train dicom=349 enregistrees=349 npy_octets=91488384 libre_octets=60600774656"}
+{"utc": "2026-12-01T22:31:31+00:00", "message": "Patient C072 (train), série 1.2.840.113713.4.100.1.2.291645947012841557435962551591665, 329 coupes annoncées"}
+{"utc": "2026-12-01T22:31:31+00:00", "message": "  espace libre avant téléchargement : 60600774656 octets, besoin estimé 482767224 octets"}
+{"utc": "2026-12-01T22:31:40+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:31:47+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:31:53+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:32:00+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:32:05+00:00", "message": "  téléchargement terminé, essai 1, 89.4 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.291645947012841557435962551591665"}
+{"utc": "2026-12-01T22:32:17+00:00", "message": "  lecture 1/329"}
+{"utc": "2026-12-01T22:32:18+00:00", "message": "  lecture 26/329"}
+{"utc": "2026-12-01T22:32:19+00:00", "message": "  lecture 51/329"}
+{"utc": "2026-12-01T22:32:20+00:00", "message": "  lecture 76/329"}
+{"utc": "2026-12-01T22:32:20+00:00", "message": "  lecture 101/329"}
+{"utc": "2026-12-01T22:32:21+00:00", "message": "  lecture 126/329"}
+{"utc": "2026-12-01T22:32:22+00:00", "message": "  lecture 151/329"}
+{"utc": "2026-12-01T22:32:22+00:00", "message": "  lecture 176/329"}
+{"utc": "2026-12-01T22:32:23+00:00", "message": "  lecture 201/329"}
+{"utc": "2026-12-01T22:32:24+00:00", "message": "  lecture 226/329"}
+{"utc": "2026-12-01T22:32:25+00:00", "message": "  lecture 251/329"}
+{"utc": "2026-12-01T22:32:25+00:00", "message": "  lecture 276/329"}
+{"utc": "2026-12-01T22:32:26+00:00", "message": "  lecture 301/329"}
+{"utc": "2026-12-01T22:32:27+00:00", "message": "  lecture 326/329"}
+{"utc": "2026-12-01T22:32:35+00:00", "message": "PATIENT_OK C072 part=train dicom=329 enregistrees=329 npy_octets=86245504 libre_octets=60338786304"}
+{"utc": "2026-12-01T22:32:35+00:00", "message": "Patient C217 (train), série 1.2.840.113713.4.100.1.2.112558442412884266710380921940986, 339 coupes annoncées"}
+{"utc": "2026-12-01T22:32:35+00:00", "message": "  espace libre avant téléchargement : 60338786304 octets, besoin estimé 495940572 octets"}
+{"utc": "2026-12-01T22:32:50+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:32:53+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:33:01+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:33:09+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:33:13+00:00", "message": "  téléchargement terminé, essai 1, 94.3 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.112558442412884266710380921940986"}
+{"utc": "2026-12-01T22:33:26+00:00", "message": "  lecture 1/339"}
+{"utc": "2026-12-01T22:33:27+00:00", "message": "  lecture 26/339"}
+{"utc": "2026-12-01T22:33:27+00:00", "message": "  lecture 51/339"}
+{"utc": "2026-12-01T22:33:28+00:00", "message": "  lecture 76/339"}
+{"utc": "2026-12-01T22:33:28+00:00", "message": "  lecture 101/339"}
+{"utc": "2026-12-01T22:33:29+00:00", "message": "  lecture 126/339"}
+{"utc": "2026-12-01T22:33:29+00:00", "message": "  lecture 151/339"}
+{"utc": "2026-12-01T22:33:30+00:00", "message": "  lecture 176/339"}
+{"utc": "2026-12-01T22:33:31+00:00", "message": "  lecture 201/339"}
+{"utc": "2026-12-01T22:33:31+00:00", "message": "  lecture 226/339"}
+{"utc": "2026-12-01T22:33:32+00:00", "message": "  lecture 251/339"}
+{"utc": "2026-12-01T22:33:32+00:00", "message": "  lecture 276/339"}
+{"utc": "2026-12-01T22:33:33+00:00", "message": "  lecture 301/339"}
+{"utc": "2026-12-01T22:33:34+00:00", "message": "  lecture 326/339"}
+{"utc": "2026-12-01T22:33:44+00:00", "message": "PATIENT_OK C217 part=train dicom=339 enregistrees=339 npy_octets=88866944 libre_octets=60069654528"}
+{"utc": "2026-12-01T22:33:44+00:00", "message": "Patient C137 (train), série 1.2.840.113713.4.100.1.2.349139919125394140217433255301784, 308 coupes annoncées"}
+{"utc": "2026-12-01T22:33:44+00:00", "message": "  espace libre avant téléchargement : 60069654528 octets, besoin estimé 455143264 octets"}
+{"utc": "2026-12-01T22:33:58+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:34:02+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:34:10+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:34:17+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:34:18+00:00", "message": "  téléchargement terminé, essai 1, 86.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.349139919125394140217433255301784"}
+{"utc": "2026-12-01T22:34:29+00:00", "message": "  lecture 1/308"}
+{"utc": "2026-12-01T22:34:30+00:00", "message": "  lecture 26/308"}
+{"utc": "2026-12-01T22:34:30+00:00", "message": "  lecture 51/308"}
+{"utc": "2026-12-01T22:34:31+00:00", "message": "  lecture 76/308"}
+{"utc": "2026-12-01T22:34:32+00:00", "message": "  lecture 101/308"}
+{"utc": "2026-12-01T22:34:32+00:00", "message": "  lecture 126/308"}
+{"utc": "2026-12-01T22:34:33+00:00", "message": "  lecture 151/308"}
+{"utc": "2026-12-01T22:34:33+00:00", "message": "  lecture 176/308"}
+{"utc": "2026-12-01T22:34:34+00:00", "message": "  lecture 201/308"}
+{"utc": "2026-12-01T22:34:35+00:00", "message": "  lecture 226/308"}
+{"utc": "2026-12-01T22:34:35+00:00", "message": "  lecture 251/308"}
+{"utc": "2026-12-01T22:34:36+00:00", "message": "  lecture 276/308"}
+{"utc": "2026-12-01T22:34:36+00:00", "message": "  lecture 301/308"}
+{"utc": "2026-12-01T22:34:45+00:00", "message": "PATIENT_OK C137 part=train dicom=308 enregistrees=308 npy_octets=80740480 libre_octets=59825057792"}
+{"utc": "2026-12-01T22:34:45+00:00", "message": "Patient C255 (train), série 1.2.840.113713.4.100.1.2.149464017511213564735252932001975, 303 coupes annoncées"}
+{"utc": "2026-12-01T22:34:45+00:00", "message": "  espace libre avant téléchargement : 59825057792 octets, besoin estimé 448570380 octets"}
+{"utc": "2026-12-01T22:34:56+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:35:04+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:35:12+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:35:21+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:35:21+00:00", "message": "  téléchargement terminé, essai 1, 84.7 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.149464017511213564735252932001975"}
+{"utc": "2026-12-01T22:35:32+00:00", "message": "  lecture 1/303"}
+{"utc": "2026-12-01T22:35:32+00:00", "message": "  lecture 26/303"}
+{"utc": "2026-12-01T22:35:33+00:00", "message": "  lecture 51/303"}
+{"utc": "2026-12-01T22:35:34+00:00", "message": "  lecture 76/303"}
+{"utc": "2026-12-01T22:35:35+00:00", "message": "  lecture 101/303"}
+{"utc": "2026-12-01T22:35:35+00:00", "message": "  lecture 126/303"}
+{"utc": "2026-12-01T22:35:36+00:00", "message": "  lecture 151/303"}
+{"utc": "2026-12-01T22:35:37+00:00", "message": "  lecture 176/303"}
+{"utc": "2026-12-01T22:35:38+00:00", "message": "  lecture 201/303"}
+{"utc": "2026-12-01T22:35:39+00:00", "message": "  lecture 226/303"}
+{"utc": "2026-12-01T22:35:39+00:00", "message": "  lecture 251/303"}
+{"utc": "2026-12-01T22:35:40+00:00", "message": "  lecture 276/303"}
+{"utc": "2026-12-01T22:35:40+00:00", "message": "  lecture 301/303"}
+{"utc": "2026-12-01T22:35:48+00:00", "message": "PATIENT_OK C255 part=train dicom=303 enregistrees=303 npy_octets=79429760 libre_octets=59584126976"}
+{"utc": "2026-12-01T22:35:48+00:00", "message": "Patient C074 (train), série 1.2.840.113713.4.100.1.2.372687643115073970094127169016616, 278 coupes annoncées"}
+{"utc": "2026-12-01T22:35:48+00:00", "message": "  espace libre avant téléchargement : 59584126976 octets, besoin estimé 415686904 octets"}
+{"utc": "2026-12-01T22:35:58+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:36:06+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:36:14+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:36:21+00:00", "message": "  téléchargement terminé, essai 1, 78.8 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.372687643115073970094127169016616"}
+{"utc": "2026-12-01T22:36:30+00:00", "message": "  lecture 1/278"}
+{"utc": "2026-12-01T22:36:31+00:00", "message": "  lecture 26/278"}
+{"utc": "2026-12-01T22:36:31+00:00", "message": "  lecture 51/278"}
+{"utc": "2026-12-01T22:36:32+00:00", "message": "  lecture 76/278"}
+{"utc": "2026-12-01T22:36:32+00:00", "message": "  lecture 101/278"}
+{"utc": "2026-12-01T22:36:33+00:00", "message": "  lecture 126/278"}
+{"utc": "2026-12-01T22:36:33+00:00", "message": "  lecture 151/278"}
+{"utc": "2026-12-01T22:36:33+00:00", "message": "  lecture 176/278"}
+{"utc": "2026-12-01T22:36:34+00:00", "message": "  lecture 201/278"}
+{"utc": "2026-12-01T22:36:34+00:00", "message": "  lecture 226/278"}
+{"utc": "2026-12-01T22:36:35+00:00", "message": "  lecture 251/278"}
+{"utc": "2026-12-01T22:36:35+00:00", "message": "  lecture 276/278"}
+{"utc": "2026-12-01T22:36:42+00:00", "message": "PATIENT_OK C074 part=train dicom=278 enregistrees=278 npy_octets=72876160 libre_octets=59363278848"}
+{"utc": "2026-12-01T22:36:42+00:00", "message": "Patient C293 (validation), série 1.2.840.113713.4.100.1.2.105409765612986503104902314463143, 322 coupes annoncées"}
+{"utc": "2026-12-01T22:36:42+00:00", "message": "  espace libre avant téléchargement : 59363278848 octets, besoin estimé 473563312 octets"}
+{"utc": "2026-12-01T22:36:50+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:36:58+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:37:33+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:37:43+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:37:44+00:00", "message": "  téléchargement terminé, essai 1, 87.2 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.105409765612986503104902314463143"}
+{"utc": "2026-12-01T22:37:54+00:00", "message": "  lecture 1/322"}
+{"utc": "2026-12-01T22:37:54+00:00", "message": "  lecture 26/322"}
+{"utc": "2026-12-01T22:37:55+00:00", "message": "  lecture 51/322"}
+{"utc": "2026-12-01T22:37:55+00:00", "message": "  lecture 76/322"}
+{"utc": "2026-12-01T22:37:56+00:00", "message": "  lecture 101/322"}
+{"utc": "2026-12-01T22:37:56+00:00", "message": "  lecture 126/322"}
+{"utc": "2026-12-01T22:37:57+00:00", "message": "  lecture 151/322"}
+{"utc": "2026-12-01T22:37:57+00:00", "message": "  lecture 176/322"}
+{"utc": "2026-12-01T22:37:58+00:00", "message": "  lecture 201/322"}
+{"utc": "2026-12-01T22:37:58+00:00", "message": "  lecture 226/322"}
+{"utc": "2026-12-01T22:37:59+00:00", "message": "  lecture 251/322"}
+{"utc": "2026-12-01T22:37:59+00:00", "message": "  lecture 276/322"}
+{"utc": "2026-12-01T22:38:00+00:00", "message": "  lecture 301/322"}
+{"utc": "2026-12-01T22:38:08+00:00", "message": "PATIENT_OK C293 part=validation dicom=322 enregistrees=322 npy_octets=84410496 libre_octets=59107614720"}
+{"utc": "2026-12-01T22:38:08+00:00", "message": "Patient C174 (validation), série 1.2.840.113713.4.100.1.2.405066569211980138322394804860952, 321 coupes annoncées"}
+{"utc": "2026-12-01T22:38:08+00:00", "message": "  espace libre avant téléchargement : 59107614720 octets, besoin estimé 472250900 octets"}
+{"utc": "2026-12-01T22:38:18+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:38:25+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:38:32+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:38:39+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:38:41+00:00", "message": "  téléchargement terminé, essai 1, 90.1 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.405066569211980138322394804860952"}
+{"utc": "2026-12-01T22:38:50+00:00", "message": "  lecture 1/321"}
+{"utc": "2026-12-01T22:38:51+00:00", "message": "  lecture 26/321"}
+{"utc": "2026-12-01T22:38:51+00:00", "message": "  lecture 51/321"}
+{"utc": "2026-12-01T22:38:52+00:00", "message": "  lecture 76/321"}
+{"utc": "2026-12-01T22:38:52+00:00", "message": "  lecture 101/321"}
+{"utc": "2026-12-01T22:38:52+00:00", "message": "  lecture 126/321"}
+{"utc": "2026-12-01T22:38:53+00:00", "message": "  lecture 151/321"}
+{"utc": "2026-12-01T22:38:53+00:00", "message": "  lecture 176/321"}
+{"utc": "2026-12-01T22:38:54+00:00", "message": "  lecture 201/321"}
+{"utc": "2026-12-01T22:38:54+00:00", "message": "  lecture 226/321"}
+{"utc": "2026-12-01T22:38:55+00:00", "message": "  lecture 251/321"}
+{"utc": "2026-12-01T22:38:55+00:00", "message": "  lecture 276/321"}
+{"utc": "2026-12-01T22:38:55+00:00", "message": "  lecture 301/321"}
+{"utc": "2026-12-01T22:39:03+00:00", "message": "PATIENT_OK C174 part=validation dicom=321 enregistrees=321 npy_octets=84148352 libre_octets=58852196352"}
+{"utc": "2026-12-01T22:39:03+00:00", "message": "Patient C272 (validation), série 1.2.840.113713.4.100.1.2.230044194411027820514731145260408, 276 coupes annoncées"}
+{"utc": "2026-12-01T22:39:03+00:00", "message": "  espace libre avant téléchargement : 58852196352 octets, besoin estimé 413055888 octets"}
+{"utc": "2026-12-01T22:39:19+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:39:21+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:39:26+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:39:32+00:00", "message": "  téléchargement terminé, essai 1, 75.6 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.230044194411027820514731145260408"}
+{"utc": "2026-12-01T22:39:41+00:00", "message": "  lecture 1/276"}
+{"utc": "2026-12-01T22:39:41+00:00", "message": "  lecture 26/276"}
+{"utc": "2026-12-01T22:39:42+00:00", "message": "  lecture 51/276"}
+{"utc": "2026-12-01T22:39:42+00:00", "message": "  lecture 76/276"}
+{"utc": "2026-12-01T22:39:43+00:00", "message": "  lecture 101/276"}
+{"utc": "2026-12-01T22:39:43+00:00", "message": "  lecture 126/276"}
+{"utc": "2026-12-01T22:39:43+00:00", "message": "  lecture 151/276"}
+{"utc": "2026-12-01T22:39:44+00:00", "message": "  lecture 176/276"}
+{"utc": "2026-12-01T22:39:44+00:00", "message": "  lecture 201/276"}
+{"utc": "2026-12-01T22:39:45+00:00", "message": "  lecture 226/276"}
+{"utc": "2026-12-01T22:39:45+00:00", "message": "  lecture 251/276"}
+{"utc": "2026-12-01T22:39:45+00:00", "message": "  lecture 276/276"}
+{"utc": "2026-12-01T22:39:52+00:00", "message": "PATIENT_OK C272 part=validation dicom=276 enregistrees=276 npy_octets=72351872 libre_octets=58632941568"}
+{"utc": "2026-12-01T22:39:52+00:00", "message": "Patient C162 (validation), série 1.2.840.113713.4.100.1.2.285597639013755363124422854570376, 343 coupes annoncées"}
+{"utc": "2026-12-01T22:39:52+00:00", "message": "  espace libre avant téléchargement : 58632941568 octets, besoin estimé 501164036 octets"}
+{"utc": "2026-12-01T22:39:57+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:40:17+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:40:35+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:40:38+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:40:42+00:00", "message": "  reçu 105 Mo"}
+{"utc": "2026-12-01T22:40:46+00:00", "message": "  téléchargement terminé, essai 1, 121.0 Mo, url=https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.285597639013755363124422854570376"}
+{"utc": "2026-12-01T22:40:59+00:00", "message": "  lecture 1/343"}
+{"utc": "2026-12-01T22:40:59+00:00", "message": "  lecture 26/343"}
+{"utc": "2026-12-01T22:41:00+00:00", "message": "  lecture 51/343"}
+{"utc": "2026-12-01T22:41:00+00:00", "message": "  lecture 76/343"}
+{"utc": "2026-12-01T22:41:01+00:00", "message": "  lecture 101/343"}
+{"utc": "2026-12-01T22:41:01+00:00", "message": "  lecture 126/343"}
+{"utc": "2026-12-01T22:41:02+00:00", "message": "  lecture 151/343"}
+{"utc": "2026-12-01T22:41:02+00:00", "message": "  lecture 176/343"}
+{"utc": "2026-12-01T22:41:03+00:00", "message": "  lecture 201/343"}
+{"utc": "2026-12-01T22:41:03+00:00", "message": "  lecture 226/343"}
+{"utc": "2026-12-01T22:41:04+00:00", "message": "  lecture 251/343"}
+{"utc": "2026-12-01T22:41:04+00:00", "message": "  lecture 276/343"}
+{"utc": "2026-12-01T22:41:05+00:00", "message": "  lecture 301/343"}
+{"utc": "2026-12-01T22:41:05+00:00", "message": "  lecture 326/343"}
+{"utc": "2026-12-01T22:41:14+00:00", "message": "PATIENT_OK C162 part=validation dicom=343 enregistrees=343 npy_octets=89915520 libre_octets=58360225792"}
+{"utc": "2026-12-01T22:41:14+00:00", "message": "Patient C261 (validation), série 1.2.840.113713.4.100.1.2.427796375412129674226212968163704, 329 coupes annoncées"}
+{"utc": "2026-12-01T22:41:14+00:00", "message": "  espace libre avant téléchargement : 58360225792 octets, besoin estimé 482757044 octets"}
+{"utc": "2026-12-01T22:41:22+00:00", "message": "  reçu 21 Mo"}
+{"utc": "2026-12-01T22:41:28+00:00", "message": "  reçu 42 Mo"}
+{"utc": "2026-12-01T22:41:34+00:00", "message": "  reçu 63 Mo"}
+{"utc": "2026-12-01T22:41:40+00:00", "message": "  reçu 84 Mo"}
+{"utc": "2026-12-01T22:43:57+00:00", "message": "  essai 1/3 échoué : IncompleteRead(507683 bytes read)"}
+{"utc": "2026-12-01T22:44:02+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:44:12+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:44:27+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.427796375412129674226212968163704 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.427796375412129674226212968163704)"}
+{"utc": "2026-12-01T22:44:27+00:00", "message": "  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:44:32+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:44:42+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:44:57+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.427796375412129674226212968163704 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.427796375412129674226212968163704)"}
+{"utc": "2026-12-01T22:44:57+00:00", "message": "PATIENT_ECHEC C261 : téléchargement impossible pour C261"}
+{"utc": "2026-12-01T22:44:57+00:00", "message": "Patient C095 (validation), série 1.2.840.113713.4.100.1.2.255599314712439552039996309944048, 322 coupes annoncées"}
+{"utc": "2026-12-01T22:44:57+00:00", "message": "  espace libre avant téléchargement : 58360221696 octets, besoin estimé 473547144 octets"}
+{"utc": "2026-12-01T22:44:57+00:00", "message": "  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:45:02+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:45:12+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:45:27+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.255599314712439552039996309944048 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.255599314712439552039996309944048)"}
+{"utc": "2026-12-01T22:45:27+00:00", "message": "  essai 1/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:45:32+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:45:43+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:45:58+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.255599314712439552039996309944048 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.255599314712439552039996309944048)"}
+{"utc": "2026-12-01T22:45:58+00:00", "message": "PATIENT_ECHEC C095 : téléchargement impossible pour C095"}
+{"utc": "2026-12-01T22:45:58+00:00", "message": "Patient C218 (validation), série 1.2.840.113713.4.100.1.2.216458163011462804912983277370039, 357 coupes annoncées"}
+{"utc": "2026-12-01T22:45:58+00:00", "message": "  espace libre avant téléchargement : 58360221696 octets, besoin estimé 519579792 octets"}
+{"utc": "2026-12-01T22:45:58+00:00", "message": "  essai 1/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:46:03+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:46:25+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:46:40+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.216458163011462804912983277370039 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.216458163011462804912983277370039)"}
+{"utc": "2026-12-01T22:46:42+00:00", "message": "  essai 1/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:46:47+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:46:57+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11001] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:47:12+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.216458163011462804912983277370039 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.216458163011462804912983277370039)"}
+{"utc": "2026-12-01T22:47:12+00:00", "message": "PATIENT_ECHEC C218 : téléchargement impossible pour C218"}
+{"utc": "2026-12-01T22:47:12+00:00", "message": "Patient C249 (validation), série 1.2.840.113713.4.100.1.2.252280333311533171303489466001860, 350 coupes annoncées"}
+{"utc": "2026-12-01T22:47:12+00:00", "message": "  espace libre avant téléchargement : 58360213504 octets, besoin estimé 510368768 octets"}
+{"utc": "2026-12-01T22:47:40+00:00", "message": "  essai 1/3 échoué : IncompleteRead(933667 bytes read)"}
+{"utc": "2026-12-01T22:47:45+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:47:55+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:48:10+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.252280333311533171303489466001860 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.252280333311533171303489466001860)"}
+{"utc": "2026-12-01T22:48:10+00:00", "message": "  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:48:15+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:48:25+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:48:40+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.252280333311533171303489466001860 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.252280333311533171303489466001860)"}
+{"utc": "2026-12-01T22:48:40+00:00", "message": "PATIENT_ECHEC C249 : téléchargement impossible pour C249"}
+{"utc": "2026-12-01T22:48:41+00:00", "message": "Patient C232 (validation), série 1.2.840.113713.4.100.1.2.207960908311125684618760964262783, 353 coupes annoncées"}
+{"utc": "2026-12-01T22:48:41+00:00", "message": "  espace libre avant téléchargement : 58360213504 octets, besoin estimé 514323588 octets"}
+{"utc": "2026-12-01T22:48:41+00:00", "message": "  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:48:46+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:48:56+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:49:11+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.207960908311125684618760964262783 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.207960908311125684618760964262783)"}
+{"utc": "2026-12-01T22:49:32+00:00", "message": "  essai 1/3 échoué : <urlopen error [WinError 10060] Une tentative de connexion a échoué car le parti connecté n’a pas répondu convenablement au-delà d’une certaine durée ou une connexion établie a échoué car l’hôte de connexion n’a pas répondu>"}
+{"utc": "2026-12-01T22:49:37+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:49:47+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:50:02+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.207960908311125684618760964262783 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.207960908311125684618760964262783)"}
+{"utc": "2026-12-01T22:50:02+00:00", "message": "PATIENT_ECHEC C232 : téléchargement impossible pour C232"}
+{"utc": "2026-12-01T22:50:02+00:00", "message": "Patient C189 (validation), série 1.2.840.113713.4.100.1.2.170051883012379717522769045761786, 307 coupes annoncées"}
+{"utc": "2026-12-01T22:50:02+00:00", "message": "  espace libre avant téléchargement : 58360209408 octets, besoin estimé 453824664 octets"}
+{"utc": "2026-12-01T22:50:02+00:00", "message": "  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:50:07+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:50:17+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:50:32+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.170051883012379717522769045761786 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.170051883012379717522769045761786)"}
+{"utc": "2026-12-01T22:50:32+00:00", "message": "  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:50:37+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:50:47+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:51:02+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.170051883012379717522769045761786 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.170051883012379717522769045761786)"}
+{"utc": "2026-12-01T22:51:02+00:00", "message": "PATIENT_ECHEC C189 : téléchargement impossible pour C189"}
+{"utc": "2026-12-01T22:51:02+00:00", "message": "Patient C102 (validation), série 1.2.840.113713.4.100.1.2.400368885912156405624347045442292, 299 coupes annoncées"}
+{"utc": "2026-12-01T22:51:02+00:00", "message": "  espace libre avant téléchargement : 58360205312 octets, besoin estimé 443309964 octets"}
+{"utc": "2026-12-01T22:51:02+00:00", "message": "  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:51:07+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:51:17+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:51:32+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.400368885912156405624347045442292 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.400368885912156405624347045442292)"}
+{"utc": "2026-12-01T22:51:32+00:00", "message": "  essai 1/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:51:37+00:00", "message": "  essai 2/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:51:47+00:00", "message": "  essai 3/3 échoué : <urlopen error [Errno 11002] getaddrinfo failed>"}
+{"utc": "2026-12-01T22:52:03+00:00", "message": "  URL non retenue : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.400368885912156405624347045442292 (téléchargement impossible après 3 essais : https://services.cancerimagingarchive.net/nbia-api/services/v2/getImage?SeriesInstanceUID=1.2.840.113713.4.100.1.2.400368885912156405624347045442292)"}
+{"utc": "2026-12-01T22:52:03+00:00", "message": "PATIENT_ECHEC C102 : téléchargement impossible pour C102"}
+{"utc": "2026-12-01T22:52:03+00:00", "message": "Patient C099 (validation), série 1.2.840.113713.4.100.1.2.147348386611240432106134934163270, 332 coupes annoncées"}
+{"utc": "2026-12-01T22:52:03+00:00", "message": "  espace libre avant téléchargement : 58360201216 octets, besoin estimé 486694188 octets"}

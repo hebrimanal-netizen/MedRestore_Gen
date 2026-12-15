@@ -1,0 +1,3 @@
+Dossier de journaux Version C. Aucun entraînement n'a été lancé.
+Les historiques CSV et les tests CPU seront écrits ici après exécution.
+Aucun fichier de Version A ou B n'est stocké dans ce dossier.

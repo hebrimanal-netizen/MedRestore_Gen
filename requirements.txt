@@ -1,0 +1,46 @@
+# Direct dependencies of medrestore/, src/, scripts/cloud/, and docs/rapport_pfe/.
+# Lower bounds are the ones already declared in this repository
+# (the previous requirements.txt and requirements-cloud.txt).
+# Versions measured on the preparation machine (Windows, Python 3.11.9,
+# 15 December 2026) are comments, not pins. See AUDIT_COMPLET_MEDRESTORE_GEN.md.
+
+numpy>=1.26
+# measured: 2.4.6
+
+pydicom>=2.4
+# measured: 3.0.2
+
+pillow>=10
+# measured: 12.3.0
+
+matplotlib>=3.8
+# measured: 3.11.2
+
+PyYAML>=6
+# measured: 6.0.3
+
+scikit-image>=0.22
+# measured: 0.26.0
+# radon / iradon in medrestore/simuler_bruit.py
+
+scipy>=1.11
+# measured: 1.17.1
+# required by skimage.transform.radon and iradon; also listed in requirements-cloud.txt
+
+# PyTorch is intentionally not installed by a bare name.
+# A plain "pip install torch" may not match the device.
+# Measured locally: torch 2.13.0+cpu, CUDA unavailable.
+# scripts/cloud/installer_pytorch.sh documents torch==2.13.0 and torchvision==0.28.0
+# for Linux wheels cu126, cu130, or cu132.
+# The Version B checkpoint file metadata records torch 2.14.1+cu130.
+# See docs/CLOUD_GPU_SETUP.md.
+
+# Optional. Imported only when those tools are used.
+# kaggle: scripts/cloud/envoyer_kaggle.py and the sealed-test evaluator.
+# python-docx: docs/rapport_pfe/generer_rapport.py
+kaggle
+python-docx
+
+# tqdm is not imported by this repository's modules.
+# It remains declared in requirements-cloud.txt (tqdm>=4.66) because the
+# remote environment file already listed it and the Kaggle client uses it.

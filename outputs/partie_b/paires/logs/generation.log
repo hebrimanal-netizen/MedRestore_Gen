@@ -1,0 +1,135 @@
+LANCEUR_DEBUT 06/12/2026 12:13:16,24
+C_LIBRE 264699904
+F_LIBRE 51596742656
+COMPLET_DEBUT patients=99 coupes=32073 reste_octets=16816300032 F_LIBRE=51596742656
+PATIENT_DEBUT C219 N=344 split=train schema=lignes_index
+PATIENT_ECRITURE C219 doses=[25, 10] octets=180363264 F_LIBRE=51596738560
+LANCEUR_FIN code=-1073741818 06/12/2026 12:15:34,95
+LANCEUR_DEBUT 06/12/2026 12:28:10,08
+C_LIBRE 252280832
+F_LIBRE 51596722176
+COMPLET_DEBUT patients=99 coupes=32073 reste_octets=16816300032 F_LIBRE=51596722176
+PATIENT_DEBUT C219 N=344 split=train schema=lignes_index
+PATIENT_ECRITURE C219 doses=[25, 10] octets=180363264 F_LIBRE=51596722176
+PART_ORPHELIN_SUPPRIME F:\MedRestore_Gen\outputs\partie_b\paires\y\dose25\C219.npy.part
+PART_ORPHELIN_SUPPRIME F:\MedRestore_Gen\outputs\partie_b\paires\y\dose10\C219.npy.part
+PATIENT_FIN C219 N=344
+C219_172_COMPARAISON début
+C219_172_OK chaînes .12g identiques au CSV du prototype
+PATIENT_OK C219 1/99
+PATIENT_DEBUT C180 N=347 split=train schema=lignes_index
+PATIENT_ECRITURE C180 doses=[25, 10] octets=181936128 F_LIBRE=51416268800
+Traceback (most recent call last):
+  File "F:\MedRestore_Gen\medrestore\generer_paires.py", line 1728, in <module>
+    main()
+  File "F:\MedRestore_Gen\medrestore\generer_paires.py", line 1721, in main
+    executer_complet("je-confirme-les-32073-coupes", libre_f)
+  File "F:\MedRestore_Gen\medrestore\generer_paires.py", line 1491, in executer_complet
+    generer_un_patient(meta)
+  File "F:\MedRestore_Gen\medrestore\generer_paires.py", line 1620, in generer_un_patient
+    produit = simuler_coupe(coupe, meta["pas_par_index"][index]["pas_cm"], patient, index)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\MedRestore_Gen\medrestore\generer_paires.py", line 720, in simuler_coupe
+    f_hat = reconstruire(sinogramme, theta)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\MedRestore_Gen\medrestore\generer_paires.py", line 623, in reconstruire
+    return iradon(
+           ^^^^^^^
+  File "C:\Users\info\AppData\Local\Programs\Python\Python311\Lib\site-packages\skimage\transform\radon_transform.py", line 300, in iradon
+    projection = fft(img, axis=0) * fourier_filter
+                 ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 5.62 MiB for an array with shape (1024, 360) and data type complex128
+LANCEUR_FIN code=1 06/12/2026 13:19:57,73
+LANCEUR_DEBUT 06/12/2026 15:39:50,44
+C_LIBRE 3345543168
+F_LIBRE 53810995200
+COMPLET_DEBUT patients=99 coupes=32073 reste_octets=16635936768 F_LIBRE=53810995200
+PATIENT_DEBUT C219 N=344 split=train schema=lignes_index
+PATIENT_REPRISE C219 volumes valides, non recalculés
+C219_172_COMPARAISON début
+C219_172_OK chaînes .12g identiques au CSV du prototype
+PATIENT_OK C219 1/99
+PATIENT_DEBUT C180 N=347 split=train schema=lignes_index
+PATIENT_ECRITURE C180 doses=[25, 10] octets=181936128 F_LIBRE=53810995200
+PATIENT_FIN C180 N=347
+PATIENT_OK C180 2/99
+PATIENT_DEBUT C267 N=333 split=train schema=lignes_index
+PATIENT_ECRITURE C267 doses=[25, 10] octets=174596096 F_LIBRE=53628952576
+PATIENT_FIN C267 N=333
+PATIENT_OK C267 3/99
+PATIENT_DEBUT C027 N=298 split=train schema=lignes_index
+PATIENT_ECRITURE C027 doses=[25, 10] octets=156246016 F_LIBRE=53454249984
+PATIENT_FIN C027 N=298
+PATIENT_OK C027 4/99
+PATIENT_DEBUT C115 N=287 split=train schema=lignes_index
+PATIENT_ECRITURE C115 doses=[25, 10] octets=150478848 F_LIBRE=53297901568
+LANCEUR_DEBUT 06/12/2026 17:17:57,05
+C_LIBRE 10186788864
+F_LIBRE 53206421504
+COMPLET_DEBUT patients=99 coupes=32073 reste_octets=16123158528 F_LIBRE=53206421504
+PATIENT_DEBUT C219 N=344 split=train schema=lignes_index
+PATIENT_REPRISE C219 volumes valides, non recalculés
+C219_172_COMPARAISON début
+C219_172_OK chaînes .12g identiques au CSV du prototype
+PATIENT_OK C219 1/99
+PATIENT_DEBUT C180 N=347 split=train schema=lignes_index
+PATIENT_REPRISE C180 volumes valides, non recalculés
+PATIENT_OK C180 2/99
+PATIENT_DEBUT C267 N=333 split=train schema=lignes_index
+PATIENT_REPRISE C267 volumes valides, non recalculés
+PATIENT_OK C267 3/99
+PATIENT_DEBUT C027 N=298 split=train schema=lignes_index
+PATIENT_REPRISE C027 volumes valides, non recalculés
+PATIENT_OK C027 4/99
+PATIENT_DEBUT C115 N=287 split=train schema=lignes_index
+PATIENT_ECRITURE C115 doses=[25, 10] octets=150478848 F_LIBRE=53206417408
+PART_ORPHELIN_SUPPRIME F:\MedRestore_Gen\outputs\partie_b\paires\y\dose25\C115.npy.part
+PART_ORPHELIN_SUPPRIME F:\MedRestore_Gen\outputs\partie_b\paires\y\dose10\C115.npy.part
+PATIENT_FIN C115 N=287
+PATIENT_OK C115 5/99
+PATIENT_DEBUT C098 N=299 split=train schema=lignes_index
+PATIENT_ECRITURE C098 doses=[25, 10] octets=156770304 F_LIBRE=53206339584
+PATIENT_FIN C098 N=299
+PATIENT_OK C098 6/99
+PATIENT_DEBUT C002 N=280 split=train schema=lignes_index
+PATIENT_ECRITURE C002 doses=[25, 10] octets=146808832 F_LIBRE=53049475072
+PATIENT_FIN C002 N=280
+PATIENT_OK C002 7/99
+PATIENT_DEBUT C224 N=332 split=train schema=lignes_index
+PATIENT_ECRITURE C224 doses=[25, 10] octets=174071808 F_LIBRE=52902588416
+LANCEUR_DEBUT 06/12/2026 18:56:01,22
+C_LIBRE 7083851776
+F_LIBRE 52729040896
+COMPLET_DEBUT patients=99 coupes=32073 reste_octets=15669100544 F_LIBRE=52729040896
+PATIENT_DEBUT C219 N=344 split=train schema=lignes_index
+PATIENT_REPRISE C219 volumes valides, non recalculés
+C219_172_COMPARAISON début
+C219_172_OK chaînes .12g identiques au CSV du prototype
+PATIENT_OK C219 1/99
+PATIENT_DEBUT C180 N=347 split=train schema=lignes_index
+PATIENT_REPRISE C180 volumes valides, non recalculés
+PATIENT_OK C180 2/99
+PATIENT_DEBUT C267 N=333 split=train schema=lignes_index
+PATIENT_REPRISE C267 volumes valides, non recalculés
+PATIENT_OK C267 3/99
+PATIENT_DEBUT C027 N=298 split=train schema=lignes_index
+PATIENT_REPRISE C027 volumes valides, non recalculés
+PATIENT_OK C027 4/99
+PATIENT_DEBUT C115 N=287 split=train schema=lignes_index
+PATIENT_REPRISE C115 volumes valides, non recalculés
+PATIENT_OK C115 5/99
+PATIENT_DEBUT C098 N=299 split=train schema=lignes_index
+PATIENT_REPRISE C098 volumes valides, non recalculés
+PATIENT_OK C098 6/99
+PATIENT_DEBUT C002 N=280 split=train schema=lignes_index
+PATIENT_REPRISE C002 volumes valides, non recalculés
+PATIENT_OK C002 7/99
+PATIENT_DEBUT C224 N=332 split=train schema=lignes_index
+PATIENT_ECRITURE C224 doses=[25, 10] octets=174071808 F_LIBRE=52729040896
+PART_ORPHELIN_SUPPRIME F:\MedRestore_Gen\outputs\partie_b\paires\y\dose25\C224.npy.part
+PART_ORPHELIN_SUPPRIME F:\MedRestore_Gen\outputs\partie_b\paires\y\dose10\C224.npy.part
+PATIENT_FIN C224 N=332
+PATIENT_OK C224 8/99
+PATIENT_DEBUT C050 N=394 split=train schema=lignes_index
+PATIENT_ECRITURE C050 doses=[25, 10] octets=206577664 F_LIBRE=52728938496
+LANCEUR_FIN code=-1073741818 06/12/2026 19:44:18,10

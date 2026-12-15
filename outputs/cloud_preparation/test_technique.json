@@ -1,0 +1,26 @@
+{
+  "cuda_disponible": false,
+  "precision_mixte_executee": false,
+  "precision_message": "La précision mixte demande un GPU CUDA, absent ici.",
+  "test_bloque": true,
+  "nan_bloque": true,
+  "essai_refuse_comme_entrainement": true,
+  "graine_differente_refusee": true,
+  "fumee_refusee": true,
+  "perte_un_pas": 1.9030694961547852,
+  "patient_lot": "C002",
+  "split_lot": "train",
+  "forme": [
+    1,
+    1,
+    128,
+    128
+  ],
+  "coupes_train": 14411,
+  "coupes_validation": 1500,
+  "patients_test": 15,
+  "espace_suffisant_1gio": true,
+  "espace_libre_octets": 42209800192,
+  "empreintes_identiques": true,
+  "entrainement_complet": false
+}

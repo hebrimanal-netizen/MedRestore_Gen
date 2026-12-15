@@ -1,0 +1,56 @@
+{
+  "dose25": {
+    "chemin": "F:\\MedRestore_Gen\\outputs\\partie_b\\paires\\y\\dose25\\C268.npy.part",
+    "taille_os_stat": 128,
+    "mtime_utc": "2026-12-07T06:59:22.4303143Z",
+    "ctime_utc": "2026-12-07T06:59:22.4303143Z",
+    "attributs": "0x20",
+    "octets_lus": 128,
+    "sha256": "69FB8E95C7D670212F5437D37A0E07B94807635AB7785BA52C4BC8A184CEE293",
+    "version_npy": [
+      1,
+      0
+    ],
+    "entete_shape": [
+      370,
+      256,
+      256
+    ],
+    "entete_dtype": "<f4",
+    "entete_fortran": false,
+    "offset_donnees": 128,
+    "taille_attendue_si_complet": 96993408,
+    "donnees_presentes_octets": 0,
+    "conclusion": "en-tete NPY lisible mais aucune donnee de coupe : fichier incomplet/invalide"
+  },
+  "dose10": {
+    "chemin": "F:\\MedRestore_Gen\\outputs\\partie_b\\paires\\y\\dose10\\C268.npy.part",
+    "taille_os_stat": 128,
+    "mtime_utc": "2026-12-07T06:59:22.4303143Z",
+    "ctime_utc": "2026-12-07T06:59:22.4303143Z",
+    "attributs": "0x20",
+    "octets_lus": 128,
+    "sha256": "69FB8E95C7D670212F5437D37A0E07B94807635AB7785BA52C4BC8A184CEE293",
+    "version_npy": [
+      1,
+      0
+    ],
+    "entete_shape": [
+      370,
+      256,
+      256
+    ],
+    "entete_dtype": "<f4",
+    "entete_fortran": false,
+    "offset_donnees": 128,
+    "taille_attendue_si_complet": 96993408,
+    "donnees_presentes_octets": 0,
+    "conclusion": "en-tete NPY lisible mais aucune donnee de coupe : fichier incomplet/invalide"
+  },
+  "verrou": {
+    "chemin": "F:\\MedRestore_Gen\\outputs\\partie_b\\paires\\verrous\\C268.lock",
+    "taille": 6,
+    "mtime_utc": "2026-12-07T06:59:22.4135877Z",
+    "contenu_repr": "b'6520\\r\\n'"
+  }
+}

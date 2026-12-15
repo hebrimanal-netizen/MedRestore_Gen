@@ -1,0 +1,51 @@
+PARALLELE_DEBUT workers=1 reste_octets=14527143936 F_LIBRE=51655041024
+PATIENT_DEBUT C219 N=344 pid=9144
+PATIENT_REPRISE C219 protégé, volumes valides, non recalculé
+PATIENT_DEBUT C180 N=347 pid=9144
+PATIENT_REPRISE C180 protégé, volumes valides, non recalculé
+PATIENT_DEBUT C267 N=333 pid=9144
+PATIENT_REPRISE C267 protégé, volumes valides, non recalculé
+PATIENT_DEBUT C027 N=298 pid=9144
+PATIENT_REPRISE C027 protégé, volumes valides, non recalculé
+PATIENT_DEBUT C115 N=287 pid=9144
+PATIENT_REPRISE C115 protégé, volumes valides, non recalculé
+PATIENT_DEBUT C098 N=299 pid=9144
+PATIENT_REPRISE C098 protégé, volumes valides, non recalculé
+PATIENT_DEBUT C002 N=280 pid=9144
+PATIENT_REPRISE C002 protégé, volumes valides, non recalculé
+PATIENT_DEBUT C224 N=332 pid=9144
+PATIENT_REPRISE C224 protégé, volumes valides, non recalculé
+EXCLU_EN_ATTENTE C158 non lancé, non terminé, non compté
+PARENT_PROTEGES 8 volumes confirmés, non recalculés
+PATIENT_DEBUT C050 N=394 pid=9144
+PATIENT_REPRISE C050 volumes valides, non recalculés
+PARENT_OK C050 skip 9/99
+PATIENT_DEBUT C182 N=274 pid=9144
+PATIENT_REPRISE C182 volumes valides, non recalculés
+PARENT_OK C182 skip 10/99
+PATIENT_DEBUT C238 N=229 pid=9144
+PATIENT_REPRISE C238 volumes valides, non recalculés
+PARENT_OK C238 skip 11/99
+PATIENT_DEBUT C030 N=303 pid=9144
+PATIENT_REPRISE C030 volumes valides, non recalculés
+PARENT_OK C030 skip 12/99
+PATIENT_DEBUT C160 N=315 pid=9144
+PATIENT_REPRISE C160 volumes valides, non recalculés
+PARENT_OK C160 skip 13/99
+PATIENT_DEBUT C266 N=331 pid=9144
+PATIENT_REPRISE C266 volumes valides, non recalculés
+PARENT_OK C266 skip 14/99
+PATIENT_DEBUT C268 N=370 pid=9144
+PART_NON_FINI C268.npy.part octets=128 recalcul integral, un .part n'est pas un volume fini
+PART_NON_FINI C268.npy.part octets=128 recalcul integral, un .part n'est pas un volume fini
+PATIENT_ECRITURE C268 doses=[25, 10] octets=193994752 F_LIBRE=51654967296
+PART_ORPHELIN_SUPPRIME F:\MedRestore_Gen\outputs\partie_b\paires\y\dose25\C268.npy.part
+PART_ORPHELIN_SUPPRIME F:\MedRestore_Gen\outputs\partie_b\paires\y\dose10\C268.npy.part
+PATIENT_FIN C268 N=370
+PARENT_OK C268 ecrit 15/99
+PATIENT_DEBUT C155 N=274 pid=9144
+PATIENT_ECRITURE C155 doses=[25, 10] octets=143663104 F_LIBRE=51454152704
+PATIENT_FIN C155 N=274
+PARENT_OK C155 ecrit 16/99
+PATIENT_DEBUT C130 N=379 pid=9144
+PATIENT_ECRITURE C130 doses=[25, 10] octets=198713344 F_LIBRE=51310407680

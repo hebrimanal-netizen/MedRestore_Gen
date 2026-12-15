@@ -1,0 +1,8 @@
+$env:TEMP = 'F:\MedRestore_Gen\temp'
+$env:TMP = 'F:\MedRestore_Gen\temp'
+$env:TMPDIR = 'F:\MedRestore_Gen\temp'
+$env:MPLCONFIGDIR = 'F:\MedRestore_Gen\temp'
+$env:PYTHONUNBUFFERED = '1'
+$env:PYTHONDONTWRITEBYTECODE = '1'
+Set-Location 'F:\MedRestore_Gen'
+Start-Process -FilePath 'C:\Users\info\AppData\Local\Programs\Python\Python311\python.exe' -ArgumentList @('-u', 'F:\MedRestore_Gen\medrestore\generer_echantillon_100.py', '--generer') -WorkingDirectory 'F:\MedRestore_Gen' -WindowStyle Hidden -RedirectStandardOutput 'F:\MedRestore_Gen\outputs\partie_b\echantillon_100\logs\generer_20261209_111246.log' -RedirectStandardError 'F:\MedRestore_Gen\outputs\partie_b\echantillon_100\logs\generer_20261209_111246.err.log'
