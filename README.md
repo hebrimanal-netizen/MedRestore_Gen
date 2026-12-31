@@ -214,8 +214,8 @@ Les trois nombres sont arrondis sans décimale. Ils **ne mesurent pas la même c
 | Version | PSNR de synthèse | Nature réelle de la valeur |
 |---|---:|---|
 | A | 31 dB | moyenne de validation, ensemble K=5 |
-| B | 34 dB | maximum observé sur une coupe |
-| C | 31 dB | moyenne des deux maxima de dose, pas moyenne globale |
+| B | 34 dB | maximum observé  |
+| C | 31 dB | moyenne des deux maxima de dose |
 
 ### Version A
 
